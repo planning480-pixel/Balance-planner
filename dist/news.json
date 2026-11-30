@@ -1,28 +1,35 @@
 {
-  "week": "48/2569",
-  "range": "23 – 29 พ.ย. 2569",
-  "url": "https://claude.ai/artifact/A6aFeSRLYqU44TJZ1k3X69",
-  "items": [
-    {
-      "cat": "รถยนต์",
-      "icon": "car",
-      "title": "ค่ายรถญี่ปุ่น–จีนยืนยันลงทุนไทยต่อ ขานรับภาษีสรรพสามิต EV นำเข้า 35%",
-      "date": "23 พ.ย. 69",
-      "url": "https://www.nationthailand.com/business/automobile/40073821"
-    },
-    {
-      "cat": "น้ำมัน",
-      "icon": "fuel",
-      "title": "โครงสร้างราคาน้ำมัน 24 พ.ย.: ภาษีดีเซล 6.92 บ. E20 0.358 B20 0.431 บ./ลิตร",
-      "date": "24 พ.ย. 69",
-      "url": "https://www.thansettakij.com/economy/energy/674483"
-    },
-    {
-      "cat": "น้ำมัน",
-      "icon": "fuel",
-      "title": "ราคาน้ำมัน 25 พ.ย.: หน้าโรงกลั่นดีเซลลดเหลือ 29.56 บ. ภาษีสรรพสามิตคงเดิม",
-      "date": "25 พ.ย. 69",
-      "url": "https://www.thansettakij.com/economy/energy/674552"
-    }
-  ]
+ "week": "48/2569",
+ "range": "23 – 29 พ.ย. 2569",
+ "url": "https://claude.ai/artifact/A6aFeSRLYqU44TJZ1k3X69",
+ "items": [
+  {
+   "cat": "รถยนต์",
+   "icon": "car",
+   "title": "ร่างเกณฑ์ภาษีรถ PHEV ใหม่ ต้องติด ADAS อย่างน้อย 2 ระบบ เริ่ม 1 ม.ค. 70",
+   "date": "29 พ.ย. 69",
+   "url": "https://www.thansettakij.com/economy/674880"
+  },
+  {
+   "cat": "ยาสูบ",
+   "icon": "smoke",
+   "title": "คอลัมน์จี้คลังร่วมกำหนดนโยบายบุหรี่ให้ความร้อน (HTP) ชี้ตลาดไหลลงใต้ดิน",
+   "date": "28 พ.ย. 69",
+   "url": "https://www.naewna.com/n/todays-columns/business-columns/203494/"
+  },
+  {
+   "cat": "น้ำมัน",
+   "icon": "fuel",
+   "title": "ภาษีสรรพสามิตน้ำมัน 24–25 พ.ย. คงเดิม ดีเซล 6.92 บ./ลิตร",
+   "date": "25 พ.ย. 69",
+   "url": "https://www.thansettakij.com/economy/energy/674552"
+  },
+  {
+   "cat": "ปราบปราม",
+   "icon": "shield",
+   "title": "ปีงบ 69 สรรพสามิตดำเนินคดียาสูบ 24,321 คดี ยึดกว่า 6.2 ล้านซอง",
+   "date": "28 พ.ย. 69",
+   "url": "https://www.naewna.com/n/todays-columns/political-columns/here-at-naewna/202037/"
+  }
+ ]
 }

@@ -163,7 +163,7 @@
     <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 no-print">
       <div class="flex items-baseline gap-3">
         <h1 id="main-section-heading" class="font-heading text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">บทความ</h1>
-        <span class="text-sm text-slate-500 font-medium">รอบสัปดาห์ที่ 23 – 29 พฤศจิกายน 2569 (ข่าวถึง 25 พ.ย.)</span>
+        <span class="text-sm text-slate-500 font-medium">รอบสัปดาห์ที่ 23 – 29 พฤศจิกายน 2569</span>
       </div>
 
       <!-- Filter & Pager Controls (Matching Policy Watch Screenshot) -->
@@ -173,8 +173,10 @@
           <div class="pw-select-pill relative flex items-center min-w-[220px] sm:min-w-[250px]">
             <select id="category-select" class="w-full appearance-none bg-transparent py-1.5 pl-4 pr-9 text-sm font-medium text-slate-800 focus:outline-none cursor-pointer">
               <option value="all">ทั้งหมด (ทุกพิกัดที่มีข่าว)</option>
-              <option value="auto">รถยนต์ / EV (อันดับ 1 ร่วม)</option>
-              <option value="oil">น้ำมัน (อันดับ 1 ร่วม)</option>
+              <option value="auto">รถยนต์ / EV / PHEV (อันดับ 1)</option>
+              <option value="tobacco">ยาสูบ (อันดับ 2)</option>
+              <option value="oil">น้ำมัน (อันดับ 3 ร่วม)</option>
+              <option value="enforcement">ปราบปราม / จับกุม (อันดับ 3 ร่วม)</option>
               <option value="zero">หมวดที่ไม่มีข่าวในสัปดาห์นี้ (0 ข่าว)</option>
             </select>
             <svg class="w-4 h-4 text-[#F26522] absolute right-3.5 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
@@ -222,17 +224,17 @@
       <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3.5">
         <div class="bg-white rounded-xl p-4 border border-slate-200/80 shadow-sm flex items-start justify-between">
           <div>
-            <p class="text-xs font-medium text-slate-500">พิกัดที่มีข่าวมากที่สุด (อันดับ 1 ร่วม)</p>
-            <p class="font-heading text-lg font-bold text-slate-900 mt-0.5">รถยนต์ • น้ำมัน</p>
-            <p class="text-xs text-emerald-700 font-medium mt-1">ค่ายรถยืนยันลงทุน หนุนภาษี EV 35% • โครงสร้างราคาน้ำมัน 24–25 พ.ย. (อย่างละ 1 ข่าว)</p>
+            <p class="text-xs font-medium text-slate-500">พิกัดที่มีข่าวมากที่สุด</p>
+            <p class="font-heading text-lg font-bold text-slate-900 mt-0.5">รถยนต์ (3 ข่าว)</p>
+            <p class="text-xs text-emerald-700 font-medium mt-1">ร่างเกณฑ์ PHEV ต้องติด ADAS • 6 ค่ายรถยืนยันลงทุน • รถเก่าแลกรถใหม่</p>
           </div>
           <span class="w-9 h-9 rounded-lg bg-orange-50 text-[#F26522] border-orange-200 flex items-center justify-center font-heading font-bold text-sm border">#1</span>
         </div>
         <div class="bg-white rounded-xl p-4 border border-slate-200/80 shadow-sm flex items-start justify-between">
           <div>
             <p class="text-xs font-medium text-slate-500">ตัวเลขเด่นประจำสัปดาห์</p>
-            <p class="font-heading text-base font-bold text-slate-900 mt-0.5">6 ค่ายรถยืนยันใช้ไทยเป็นฐานผลิต</p>
-            <p class="text-xs text-amber-700 font-medium mt-1">Toyota • Isuzu • Mitsubishi • BYD • MG • Great Wall Motor</p>
+            <p class="font-heading text-base font-bold text-slate-900 mt-0.5">ปีงบ 69 คดียาสูบ 24,321 คดี</p>
+            <p class="text-xs text-amber-700 font-medium mt-1">ยึดกว่า 6.2 ล้านซอง (ประมาณ 124 ล้านมวน) • สมาคมการค้ายาสูบไทย 28 พ.ย.</p>
           </div>
           <span class="w-9 h-9 rounded-lg bg-amber-50 text-amber-700 border-amber-200 flex items-center justify-center font-heading font-bold text-sm border">#2</span>
         </div>
@@ -247,8 +249,8 @@
         <div class="bg-white rounded-xl p-4 border border-slate-200/80 shadow-sm flex items-start justify-between">
           <div>
             <p class="text-xs font-medium text-slate-500">พิกัดที่มีข่าวน้อยที่สุด (0 ข่าว)</p>
-            <p class="font-heading text-sm font-bold text-slate-700 mt-0.5">ยาสูบ • สุรา • เบียร์ • เครื่องดื่ม • จักรยานยนต์ • แบตเตอรี่ • เอทานอล • น้ำหอม • ปราบปราม • รายได้</p>
-            <p class="text-xs text-slate-400 mt-1">ไม่มีข่าวเฉพาะหมวดในรอบสัปดาห์นี้ (ข่าวถึง 25 พ.ย.)</p>
+            <p class="font-heading text-sm font-bold text-slate-700 mt-0.5">สุรา • เบียร์ • เครื่องดื่ม • จักรยานยนต์ • แบตเตอรี่ • เอทานอล • น้ำหอม • รายได้</p>
+            <p class="text-xs text-slate-400 mt-1">ไม่มีข่าวเฉพาะหมวดในรอบสัปดาห์นี้</p>
           </div>
           <span class="w-9 h-9 rounded-lg bg-slate-100 text-slate-500 flex items-center justify-center font-heading font-bold text-xs border border-slate-200">0 ข่าว</span>
         </div>
@@ -318,10 +320,10 @@
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
                 </svg>
-                <span>พิกัดที่มีข่าวมากที่สุด: รถยนต์ EV • น้ำมัน</span>
+                <span>พิกัดที่มีข่าวมากที่สุด: รถยนต์ (EV/PHEV)</span>
               </div>
               <p class="text-xs sm:text-sm text-slate-700 mt-1.5 leading-relaxed">
-                สัปดาห์นี้มีข่าวที่ตรวจสอบแล้ว 2 ข่าว อย่างละ 1 ข่าว: <strong>รถยนต์ EV</strong> ค่ายรถญี่ปุ่น–จีน 6 รายยืนยันลงทุนในไทยต่อและเห็นด้วยกับภาษีสรรพสามิต EV นำเข้า 35% (23 พ.ย. 69) และ <strong>น้ำมัน</strong> โครงสร้างราคา 24–25 พ.ย. 69 ภาษีสรรพสามิตคงเดิมทุกชนิด กองทุนน้ำมันติดลบ 109,481 ล้านบาท
+                สัปดาห์นี้มีข่าวที่ตรวจสอบแล้ว 6 ข่าว <strong>รถยนต์</strong> มากสุด 3 ข่าว: ร่างเกณฑ์ภาษีรถ PHEV ต้องติด ADAS (29 พ.ย.), 6 ค่ายรถยืนยันลงทุนและขานรับภาษี EV นำเข้า 35% (23 พ.ย.) และโครงการรถเก่าแลกรถใหม่ (26 พ.ย.) รองลงมาคือ <strong>ยาสูบ</strong> 2 ข่าว และ <strong>น้ำมัน</strong> / <strong>การปราบปราม</strong> อย่างละ 1 ข่าว
               </p>
             </div>
 
@@ -333,7 +335,7 @@
                 <span>พิกัดที่มีข่าวน้อยที่สุด (0 ข่าวในรอบสัปดาห์)</span>
               </div>
               <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
-                ได้แก่ <strong>ยาสูบ, สุรา/สถานบริการ, เบียร์, เครื่องดื่ม/ภาษีความหวาน, รถจักรยานยนต์, แบตเตอรี่, เอทานอล และน้ำหอม</strong> รวมถึงการปราบปราม/จับกุมและผลการจัดเก็บรายได้ ซึ่งไม่พบรายงานข่าวเฉพาะหมวดที่เกี่ยวกับกรมสรรพสามิตเผยแพร่ในรอบวันที่ 23 – 25 พ.ย. 2569 (จัดทำ 27 พ.ย. 2569)
+                ได้แก่ <strong>สุรา/สถานบริการ, เบียร์, เครื่องดื่ม/ภาษีความหวาน, รถจักรยานยนต์, แบตเตอรี่, เอทานอล และน้ำหอม</strong> รวมถึงผลการจัดเก็บรายได้ ซึ่งไม่พบรายงานข่าวเฉพาะหมวดที่เกี่ยวกับกรมสรรพสามิตเผยแพร่ในรอบวันที่ 23 – 29 พ.ย. 2569
               </p>
             </div>
 
@@ -361,31 +363,54 @@
             <tbody class="divide-y divide-slate-200 bg-white">
               <tr class="hover:bg-orange-50/40 transition-colors">
                 <td class="py-3 px-4 font-heading font-semibold text-slate-900">
-                  <span class="inline-block w-2 h-2 rounded-full bg-[#F26522] mr-1.5"></span>1. รถยนต์ (EV)
+                  <span class="inline-block w-2 h-2 rounded-full bg-[#F26522] mr-1.5"></span>1. รถยนต์ (EV/PHEV)
                 </td>
-                <td class="py-3 px-4"><span class="bg-orange-100 text-[#D94E0F] font-semibold px-2.5 py-0.5 rounded-full text-xs">มากที่สุด (อันดับ 1 ร่วม)</span></td>
-                <td class="py-3 px-4 text-slate-700">23 พ.ย. 69 Toyota, Isuzu, Mitsubishi, BYD, MG และ Great Wall Motor ยืนยันใช้ไทยเป็นฐานผลิตต่อ และเห็นด้วยกับภาษีสรรพสามิตรถ BEV/REEV นำเข้า 35% ที่มีผล 1 ม.ค. 2570</td>
+                <td class="py-3 px-4"><span class="bg-orange-100 text-[#D94E0F] font-semibold px-2.5 py-0.5 rounded-full text-xs">มากที่สุด (3 ข่าว)</span></td>
+                <td class="py-3 px-4 text-slate-700">ร่างเกณฑ์ภาษีรถ PHEV ต้องติด ADAS อย่างน้อย 2 จาก 6 ระบบ มีผล 1 ม.ค. 70 (29 พ.ย.) • 6 ค่ายรถยืนยันใช้ไทยเป็นฐานผลิต ขานรับภาษี EV นำเข้า 35% (23 พ.ย.) • รถเก่าแลกรถใหม่ยังไม่สรุป รถใหม่ต้องรองรับ E20/B20 (26 พ.ย.)</td>
                 <td class="py-3 px-4 space-x-1.5 whitespace-nowrap">
-                  <a href="https://www.nationthailand.com/business/automobile/40073821" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">Nation Thailand</a>
+                  <a href="https://www.thansettakij.com/economy/674880" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ฐานเศรษฐกิจ</a> •
+                  <a href="https://www.nationthailand.com/business/automobile/40073821" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">Nation Thailand</a> •
+                  <a href="https://www.ryt9.com/s/iq/12859552" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">InfoQuest</a>
                 </td>
               </tr>
               <tr class="hover:bg-orange-50/40 transition-colors">
                 <td class="py-3 px-4 font-heading font-semibold text-slate-900">
-                  <span class="inline-block w-2 h-2 rounded-full bg-[#F26522] mr-1.5"></span>1. น้ำมัน
+                  <span class="inline-block w-2 h-2 rounded-full bg-[#F26522] mr-1.5"></span>2. ยาสูบ
                 </td>
-                <td class="py-3 px-4"><span class="bg-orange-100 text-[#D94E0F] font-semibold px-2.5 py-0.5 rounded-full text-xs">มากที่สุด (อันดับ 1 ร่วม)</span></td>
-                <td class="py-3 px-4 text-slate-700">โครงสร้างราคา 24–25 พ.ย. 69: ภาษีสรรพสามิตคงเดิม ดีเซล 6.92 บาท/ลิตร แก๊สโซฮอล์ 95/91 6.75 บาท E20 0.358 บาท B20 0.431 บาท ราคาหน้าโรงกลั่นดีเซลลดเหลือ 29.56 บาท กองทุนน้ำมันติดลบ 109,481 ล้านบาท</td>
+                <td class="py-3 px-4"><span class="bg-amber-100 text-amber-800 font-semibold px-2.5 py-0.5 rounded-full text-xs">อันดับ 2 (2 ข่าว)</span></td>
+                <td class="py-3 px-4 text-slate-700">สมาคมการค้ายาสูบไทยขอบคุณการปราบบุหรี่เถื่อน ปีงบ 69 สรรพสามิตดำเนินคดียาสูบ 24,321 คดี (28 พ.ย.) • คอลัมน์จี้คลังร่วมกำหนดนโยบาย HTP (28 พ.ย.)</td>
+                <td class="py-3 px-4 space-x-1.5 whitespace-nowrap">
+                  <a href="https://www.naewna.com/n/todays-columns/political-columns/here-at-naewna/202037/" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">แนวหน้า (สมาคมฯ)</a> •
+                  <a href="https://www.naewna.com/n/todays-columns/business-columns/203494/" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">แนวหน้า (HTP)</a>
+                </td>
+              </tr>
+              <tr class="hover:bg-orange-50/40 transition-colors">
+                <td class="py-3 px-4 font-heading font-semibold text-slate-900">
+                  <span class="inline-block w-2 h-2 rounded-full bg-[#F26522] mr-1.5"></span>3. น้ำมัน
+                </td>
+                <td class="py-3 px-4"><span class="bg-sky-100 text-sky-800 font-semibold px-2.5 py-0.5 rounded-full text-xs">อันดับ 3 ร่วม (1 ข่าว)</span></td>
+                <td class="py-3 px-4 text-slate-700">โครงสร้างราคา 24–25 พ.ย. 69: ภาษีสรรพสามิตคงเดิม ดีเซล 6.92 บาท/ลิตร E20 0.358 บาท B20 0.431 บาท ราคาหน้าโรงกลั่นดีเซลลดเหลือ 29.56 บาท กองทุนน้ำมันติดลบ 109,481 ล้านบาท</td>
                 <td class="py-3 px-4 space-x-1.5 whitespace-nowrap">
                   <a href="https://www.thansettakij.com/economy/energy/674483" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ฐานเศรษฐกิจ (24 พ.ย.)</a> •
                   <a href="https://www.thansettakij.com/economy/energy/674552" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ฐานเศรษฐกิจ (25 พ.ย.)</a>
                 </td>
               </tr>
+              <tr class="hover:bg-orange-50/40 transition-colors">
+                <td class="py-3 px-4 font-heading font-semibold text-slate-900">
+                  <span class="inline-block w-2 h-2 rounded-full bg-[#F26522] mr-1.5"></span>3. การปราบปราม / จับกุม
+                </td>
+                <td class="py-3 px-4"><span class="bg-sky-100 text-sky-800 font-semibold px-2.5 py-0.5 rounded-full text-xs">อันดับ 3 ร่วม (1 ข่าว)</span></td>
+                <td class="py-3 px-4 text-slate-700">ปีงบ 69 สรรพสามิตยึดยาสูบกว่า 6.2 ล้านซอง (ประมาณ 124 ล้านมวน) ศุลกากรยึด 104 ล้านมวน โทษขายบุหรี่ไม่เสียภาษีปรับ 5–15 เท่าของมูลค่าภาษี</td>
+                <td class="py-3 px-4 space-x-1.5 whitespace-nowrap">
+                  <a href="https://www.naewna.com/n/todays-columns/political-columns/here-at-naewna/202037/" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">แนวหน้า</a>
+                </td>
+              </tr>
               <tr class="bg-slate-50/80 text-slate-500">
                 <td class="py-3 px-4 font-heading font-medium">
-                  <span class="inline-block w-2 h-2 rounded-full bg-slate-300 mr-1.5"></span>2. ยาสูบ, สุรา, เบียร์, เครื่องดื่ม, รถจักรยานยนต์, แบตเตอรี่, เอทานอล, น้ำหอม, การปราบปราม, ผลการจัดเก็บรายได้
+                  <span class="inline-block w-2 h-2 rounded-full bg-slate-300 mr-1.5"></span>4. สุรา, เบียร์, เครื่องดื่ม, รถจักรยานยนต์, แบตเตอรี่, เอทานอล, น้ำหอม, ผลการจัดเก็บรายได้
                 </td>
                 <td class="py-3 px-4"><span class="bg-slate-200 text-slate-600 font-medium px-2.5 py-0.5 rounded-full text-xs">น้อยที่สุด (0 ข่าว)</span></td>
-                <td class="py-3 px-4">ไม่มีรายงานข่าวความเคลื่อนไหวเฉพาะพิกัดที่เผยแพร่ในรอบสัปดาห์นี้ (ข่าวถึง 25 พ.ย.)</td>
+                <td class="py-3 px-4">ไม่มีรายงานข่าวความเคลื่อนไหวเฉพาะพิกัดที่เผยแพร่ในรอบสัปดาห์นี้</td>
                 <td class="py-3 px-4">-</td>
               </tr>
             </tbody>
@@ -425,7 +450,7 @@
             <h2 class="font-heading text-xl sm:text-2xl font-bold text-[#0F2537] mt-1">สรุปข่าวกรมสรรพสามิตรายสัปดาห์แยกตามพิกัดสินค้า</h2>
           </div>
           <div class="text-xs text-slate-600 sm:text-right">
-            <p class="font-semibold text-slate-800">รอบวันที่ 23 – 29 พฤศจิกายน 2569 (ข่าวถึง 25 พ.ย.)</p>
+            <p class="font-semibold text-slate-800">รอบวันที่ 23 – 29 พฤศจิกายน 2569</p>
             <p>สถานะตารางอัตโนมัติ: อัปเดตทุกวันจันทร์ เวลา ~08:00 น.</p>
           </div>
         </div>
@@ -435,13 +460,16 @@
           <h3 class="font-heading font-bold text-sm text-[#0F2537] uppercase tracking-wide">1. สรุปสาระสำคัญแยกตามพิกัดสินค้าสรรพสามิต (เฉพาะหมวดที่มีข่าว)</h3>
           <ul class="space-y-2 list-disc pl-5">
             <li>
-              <strong>พิกัดรถยนต์ (EV):</strong> รองนายกฯ และ รมว.คลัง หารือผู้บริหารค่ายรถยนต์ที่ทำเนียบรัฐบาล 23 พ.ย. 69 ค่าย Toyota, Isuzu, Mitsubishi, BYD, MG และ Great Wall Motor ยืนยันใช้ไทยเป็นฐานการผลิตต่อ และเห็นด้วยกับภาษีสรรพสามิตรถ BEV/REEV นำเข้า 35% ที่มีผล 1 ม.ค. 2570 ค่ายรถขอให้รัฐส่งเสริมการลงทุนและขยายสถานีชาร์จ พร้อมหนุนการพัฒนา E20 และ B20 ต่อ (<a href="https://www.nationthailand.com/business/automobile/40073821" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">Nation Thailand</a>)
+              <strong>พิกัดรถยนต์ (PHEV/EV):</strong> 29 พ.ย. 69 กรมสรรพสามิตยกร่างประกาศเกณฑ์ภาษีรถยนต์ PHEV ต้องติด ADAS อย่างน้อย 2 จาก 6 ระบบ และยื่น ECO Sticker มีผล 1 ม.ค. 2570 (<a href="https://www.thansettakij.com/economy/674880" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ฐานเศรษฐกิจ</a>) • 23 พ.ย. 69 Toyota, Isuzu, Mitsubishi, BYD, MG และ Great Wall Motor ยืนยันใช้ไทยเป็นฐานผลิตต่อ เห็นด้วยกับภาษี BEV/REEV นำเข้า 35% (<a href="https://www.nationthailand.com/business/automobile/40073821" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">Nation Thailand</a>) • 26 พ.ย. 69 รมว.คลังระบุโครงการรถเก่าแลกรถใหม่ยังไม่สรุป รถใหม่ต้องรองรับ E20/B20 (<a href="https://www.ryt9.com/s/iq/12859552" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">InfoQuest</a>)
             </li>
             <li>
-              <strong>พิกัดน้ำมัน:</strong> โครงสร้างราคาน้ำมัน 24–25 พ.ย. 69 ภาษีสรรพสามิตคงเดิมทุกชนิด ดีเซล 6.92 บาท/ลิตร แก๊สโซฮอล์ 95/91 6.75 บาท ขณะที่ E20 0.358 บาท และ B20 0.431 บาท ยังอยู่ในมาตรการลดภาษี ราคาหน้าโรงกลั่นดีเซลลดจาก 30.40 เหลือ 29.56 บาท กองทุนน้ำมันฯ ติดลบ 109,481 ล้านบาท (ณ 15 พ.ย. 69) (<a href="https://www.thansettakij.com/economy/energy/674483" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ฐานเศรษฐกิจ 24 พ.ย.</a>, <a href="https://www.thansettakij.com/economy/energy/674552" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ฐานเศรษฐกิจ 25 พ.ย.</a>)
+              <strong>พิกัดยาสูบ &amp; การปราบปราม:</strong> 28 พ.ย. 69 สมาคมการค้ายาสูบไทยขอบคุณการปราบบุหรี่เถื่อน ปีงบ 69 สรรพสามิตดำเนินคดียาสูบ 24,321 คดี ยึดกว่า 6.2 ล้านซอง (ประมาณ 124 ล้านมวน) ศุลกากรยึด 104 ล้านมวน (<a href="https://www.naewna.com/n/todays-columns/political-columns/here-at-naewna/202037/" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">แนวหน้า</a>) และคอลัมน์แวดวงการเงินจี้คลังร่วมกำหนดนโยบาย HTP (<a href="https://www.naewna.com/n/todays-columns/business-columns/203494/" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">แนวหน้า</a>)
+            </li>
+            <li>
+              <strong>พิกัดน้ำมัน:</strong> โครงสร้างราคา 24–25 พ.ย. 69 ภาษีสรรพสามิตคงเดิม ดีเซล 6.92 บาท/ลิตร แก๊สโซฮอล์ 95/91 6.75 บาท E20 0.358 บาท B20 0.431 บาท ราคาหน้าโรงกลั่นดีเซลลดจาก 30.40 เหลือ 29.56 บาท กองทุนน้ำมันฯ ติดลบ 109,481 ล้านบาท (ณ 15 พ.ย. 69) (<a href="https://www.thansettakij.com/economy/energy/674483" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ฐานเศรษฐกิจ 24 พ.ย.</a>, <a href="https://www.thansettakij.com/economy/energy/674552" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ฐานเศรษฐกิจ 25 พ.ย.</a>)
             </li>
           </ul>
-          <p class="text-[11px] text-slate-500 italic">หมายเหตุ: ฉบับนี้รวบรวมข่าวถึงวันที่ 25 พ.ย. 2569 พิกัดยาสูบ, สุรา, เบียร์, เครื่องดื่ม, รถจักรยานยนต์, แบตเตอรี่, เอทานอล, น้ำหอม รวมถึงการปราบปรามและผลการจัดเก็บรายได้ ไม่มีรายงานข่าวเฉพาะหมวดที่เผยแพร่ในรอบสัปดาห์นี้</p>
+          <p class="text-[11px] text-slate-500 italic">หมายเหตุ: พิกัดสุรา, เบียร์, เครื่องดื่ม, รถจักรยานยนต์, แบตเตอรี่, เอทานอล, น้ำหอม และผลการจัดเก็บรายได้ ไม่มีรายงานข่าวเฉพาะหมวดที่เผยแพร่ในรอบ 23 – 29 พ.ย. 2569</p>
         </div>
 
         <!-- Statistical Summary Box -->
@@ -450,11 +478,11 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <div>
               <span class="font-semibold text-[#D94E0F]">• พิกัดที่มีข่าวมากที่สุด:</span>
-              <span><strong>รถยนต์ EV</strong> และ <strong>น้ำมัน</strong> (อย่างละ 1 ข่าว)</span>
+              <span><strong>รถยนต์</strong> (3 ข่าว) รองลงมา <strong>ยาสูบ</strong> (2 ข่าว) และ <strong>น้ำมัน</strong> / <strong>การปราบปราม</strong> (อย่างละ 1 ข่าว)</span>
             </div>
             <div>
               <span class="font-semibold text-slate-700">• พิกัดที่มีข่าวน้อยที่สุด:</span>
-              <span><strong>ยาสูบ, สุรา, เบียร์, เครื่องดื่ม, รถจักรยานยนต์, แบตเตอรี่, เอทานอล, น้ำหอม</strong> รวมถึงการปราบปรามและผลการจัดเก็บรายได้ (0 ข่าว)</span>
+              <span><strong>สุรา, เบียร์, เครื่องดื่ม, รถจักรยานยนต์, แบตเตอรี่, เอทานอล, น้ำหอม</strong> และผลการจัดเก็บรายได้ (0 ข่าว)</span>
             </div>
           </div>
         </div>
@@ -535,7 +563,7 @@
         <span>• ระบบประมวลผลข่าวสารกรมสรรพสามิตรายสัปดาห์</span>
       </div>
       <div>
-        <span>ข้อมูลอ้างอิงจาก: Nation Thailand และฐานเศรษฐกิจ</span>
+        <span>ข้อมูลอ้างอิงจาก: ฐานเศรษฐกิจ, Nation Thailand, InfoQuest และแนวหน้า</span>
       </div>
     </div>
   </footer>
@@ -555,37 +583,77 @@
       {
         "id": "all",
         "name": "ทั้งหมด",
-        "count": 2,
+        "count": 6,
         "hasNews": true
       },
       {
         "id": "auto",
-        "name": "รถยนต์ (EV)",
-        "count": 1,
-        "rank": "อันดับ 1 (ร่วม)",
+        "name": "รถยนต์ (EV/PHEV)",
+        "count": 3,
+        "rank": "อันดับ 1",
+        "hasNews": true
+      },
+      {
+        "id": "tobacco",
+        "name": "ยาสูบ",
+        "count": 2,
+        "rank": "อันดับ 2",
         "hasNews": true
       },
       {
         "id": "oil",
         "name": "น้ำมัน",
         "count": 1,
-        "rank": "อันดับ 1 (ร่วม)",
+        "rank": "อันดับ 3 (ร่วม)",
+        "hasNews": true
+      },
+      {
+        "id": "enforcement",
+        "name": "ปราบปราม/จับกุม",
+        "count": 1,
+        "rank": "อันดับ 3 (ร่วม)",
         "hasNews": true
       },
       {
         "id": "zero",
-        "name": "ยาสูบ • สุรา • เบียร์ • เครื่องดื่ม • จักรยานยนต์ • แบตเตอรี่ • เอทานอล • น้ำหอม • ปราบปราม • รายได้",
+        "name": "สุรา • เบียร์ • เครื่องดื่ม • จักรยานยนต์ • แบตเตอรี่ • เอทานอล • น้ำหอม • รายได้",
         "count": 0,
         "rank": "0 ข่าว (น้อยสุด)",
         "hasNews": false
       }
     ];
 
-    // Verified Weekly Articles Data (23 – 29 พ.ย. 2569; ข่าวถึง 25 พ.ย.)
+    // Verified Weekly Articles Data (23 – 29 พ.ย. 2569)
     const ARTICLES = [
       {
-        "id": "art-ev-carmakers-reaffirm",
+        "id": "art-phev-adas-draft",
         "isHero": true,
+        "categories": [
+          "auto"
+        ],
+        "categoryLabel": "พิกัดรถยนต์ (PHEV)",
+        "date": "29 พฤศจิกายน 2569",
+        "image": "img/auto.jpg",
+        "posterTopLine": "ร่างเกณฑ์ภาษีรถ PHEV ใหม่",
+        "posterBottomLine": "ต้องติด ADAS อย่างน้อย 2 จาก 6 ระบบ",
+        "posterBadgeText": "1 ม.ค. 70",
+        "title": "สรรพสามิตคลอดร่างประกาศเกณฑ์ภาษีรถยนต์ PHEV ใหม่ บังคับติดระบบ ADAS อย่างน้อย 2 จาก 6 ระบบ ดีเดย์ 1 ม.ค. 2570",
+        "summary": "ฐานเศรษฐกิจรายงานอ้างแหล่งข่าวกระทรวงการคลังว่า กรมสรรพสามิตยกร่างประกาศกำหนดหลักเกณฑ์ เงื่อนไข และลักษณะของรถยนต์ PHEV (รถยนต์นั่งและรถยนต์โดยสารไม่เกิน 10 คน) ตามร่างกฎกระทรวงพิกัดอัตราภาษีที่ ครม. อนุมัติเมื่อ 3 พ.ย. 2569 และผ่านการตรวจพิจารณาของสำนักงานคณะกรรมการกฤษฎีกาแล้ว",
+        "bullets": [
+          "รถ PHEV ต้องติดตั้งระบบช่วยเหลือผู้ขับขี่ขั้นสูง (ADAS) อย่างน้อย 2 จาก 6 ระบบที่กำหนด เช่น ระบบเบรกฉุกเฉินขั้นสูง (AEB) และระบบเตือนการออกหรือเปลี่ยนช่องจราจร (LDW) มีผล 1 ม.ค. 2570",
+          "ผู้ประกอบการต้องยื่น ECO Sticker ที่แสดงจำนวนระบบ ADAS ผ่าน www.car.go.th พร้อมแบบรับรองตนเอง และแจ้งราคาขายปลีกแนะนำและโครงสร้างราคา",
+          "รถผลิตในประเทศยื่นเอกสารต่อสำนักงานสรรพสามิตก่อนนำรถออกจากโรงงาน หากยังไม่ครบใช้ ECO Sticker ชั่วคราวแล้วยื่นฉบับจริงภายใน 45 วัน ขยายเวลาได้แต่รวมแล้วไม่เกิน 90 วัน ส่วนรถผลิตในเขตปลอดอากรและรถนำเข้า CBU ยื่นต่อกรมศุลกากรและชำระภาษีก่อนนำรถออก"
+        ],
+        "sources": [
+          {
+            "name": "ฐานเศรษฐกิจ",
+            "url": "https://www.thansettakij.com/economy/674880"
+          }
+        ]
+      },
+      {
+        "id": "art-ev-carmakers-reaffirm",
+        "isHero": false,
         "categories": [
           "auto"
         ],
@@ -606,6 +674,85 @@
           {
             "name": "Nation Thailand",
             "url": "https://www.nationthailand.com/business/automobile/40073821"
+          }
+        ]
+      },
+      {
+        "id": "art-auto-trade-in-1126",
+        "isHero": false,
+        "categories": [
+          "auto"
+        ],
+        "categoryLabel": "พิกัดรถยนต์ (รถเก่าแลกรถใหม่)",
+        "date": "26 พฤศจิกายน 2569",
+        "image": "img/auto.jpg",
+        "posterTopLine": "รถเก่าแลกรถใหม่ ยังไม่สรุป",
+        "posterBottomLine": "รถใหม่ต้องรองรับ E20/B20",
+        "posterBadgeText": "E20/B20",
+        "title": "รมว.คลังระบุโครงการรถเก่าแลกรถใหม่ยังไม่ได้ข้อสรุป ข้อเสนอเงินดาวน์คนละครึ่งอยู่ระหว่างพิจารณา รถใหม่ต้องรองรับ E20/B20",
+        "summary": "ดร.เอกนิติ นิติทัณฑ์ประภาศ รองนายกรัฐมนตรีและรัฐมนตรีว่าการกระทรวงการคลัง เปิดเผยเมื่อ 26 พ.ย. 2569 ว่ากรมสรรพสามิตกำลังหารือร่วมกับกระทรวงคมนาคมเพื่อขับเคลื่อนโครงการรถเก่าแลกรถใหม่ ภายใต้เงื่อนไขลดมลพิษและการเปลี่ยนผ่านด้านพลังงานของประเทศ",
+        "bullets": [
+          "ข้อเสนอของภาคเอกชนเรื่อง \"เงินดาวน์คนละครึ่ง\" ยังอยู่ระหว่างการพิจารณาร่วมกันระหว่างภาครัฐและเอกชน",
+          "อาจใช้เงินส่วนที่เหลือจาก พ.ร.ก. กู้เงินเพื่อการเปลี่ยนผ่านด้านพลังงานมาสนับสนุนบางส่วน แต่ทั้งหมดยังอยู่ระหว่างพิจารณา โดยรัฐมีงบประมาณจำกัด จึงมีภาคเอกชนเสนอเข้ามาช่วย",
+          "รถใหม่ในโครงการต้องรองรับน้ำมัน E20 และ B20 เพื่อลดค่าครองชีพและช่วยเกษตรกรปาล์มน้ำมัน อ้อย และมันสำปะหลัง พร้อมเป้าหมายนำรถเก่าที่ก่อมลพิษ PM2.5 ออกจากระบบ"
+        ],
+        "sources": [
+          {
+            "name": "InfoQuest (RYT9)",
+            "url": "https://www.ryt9.com/s/iq/12859552"
+          }
+        ]
+      },
+      {
+        "id": "art-tobacco-assoc-1128",
+        "isHero": false,
+        "categories": [
+          "tobacco",
+          "enforcement"
+        ],
+        "categoryLabel": "พิกัดยาสูบ & การปราบปราม",
+        "date": "28 พฤศจิกายน 2569",
+        "image": "img/tobacco.jpg",
+        "posterTopLine": "ปีงบ 69 สรรพสามิตยึดบุหรี่เถื่อน",
+        "posterBottomLine": "กว่า 6.2 ล้านซอง",
+        "posterBadgeText": "24,321 คดี",
+        "title": "สมาคมการค้ายาสูบไทยขอบคุณสรรพสามิต–ศุลกากรเข้มปราบบุหรี่เถื่อน ปีงบ 69 สรรพสามิตดำเนินคดียาสูบ 24,321 คดี เตือนร้านค้าโทษปรับสูงสุด 15 เท่า",
+        "summary": "แนวหน้ารายงานแถลงการณ์ของสมาคมการค้ายาสูบไทยที่ขอบคุณกรมสรรพสามิตและกรมศุลกากรในการปราบปรามบุหรี่ผิดกฎหมายช่วงปีงบประมาณ 2569 โดย น.ส.ธัญญศรัณ แสงทอง ผู้อำนวยการบริหารสมาคมฯ ระบุว่าการขายบุหรี่เถื่อนกระทบร้านค้ารายย่อยที่ขายสินค้าถูกกฎหมายและแบกต้นทุนภาษี",
+        "bullets": [
+          "ปีงบ 2569 กรมสรรพสามิตดำเนินคดียาสูบ 24,321 คดี (61.9% ของคดีสรรพสามิตทั้งหมด) ตรวจยึดของกลางกว่า 6.2 ล้านซอง (ประมาณ 124 ล้านมวน) ขณะที่กรมศุลกากรจับกุมบุหรี่ลักลอบนำเข้าได้สูงถึง 104 ล้านมวน",
+          "นอกจากชายแดนใต้ สมาคมฯ ชี้ด่านศุลกากรช่องจอม (ครอบคลุมนครราชสีมา บุรีรัมย์ สุรินทร์) เป็นเส้นทางลักลอบสำคัญในภาคอีสาน",
+          "โทษขายบุหรี่ไม่เสียภาษี: จำคุกไม่เกิน 1 เดือน หรือปรับ 5–15 เท่าของมูลค่าภาษี (ไม่ต่ำกว่า 800 บาท) หรือทั้งจำทั้งปรับ สมาคมฯ ขอให้รัฐพิจารณาเพิ่มโทษและขยายผลสืบสวนถึงขบวนการ"
+        ],
+        "sources": [
+          {
+            "name": "แนวหน้า",
+            "url": "https://www.naewna.com/n/todays-columns/political-columns/here-at-naewna/202037/"
+          }
+        ]
+      },
+      {
+        "id": "art-htp-column-1128",
+        "isHero": false,
+        "categories": [
+          "tobacco"
+        ],
+        "categoryLabel": "พิกัดยาสูบ (บุหรี่ให้ความร้อน)",
+        "date": "28 พฤศจิกายน 2569",
+        "image": "img/tobacco.jpg",
+        "posterTopLine": "คอลัมน์จี้คลังร่วมกำหนด",
+        "posterBottomLine": "นโยบายบุหรี่ให้ความร้อน (HTP)",
+        "posterBadgeText": "HTP",
+        "title": "คอลัมน์แวดวงการเงินชี้นโยบายแบนบุหรี่ให้ความร้อน (HTP) ทำตลาดไหลลงใต้ดิน จี้กระทรวงการคลังร่วมกำหนดนโยบายยาสูบ",
+        "summary": "คอลัมน์แวดวงการเงิน (บทความแสดงความเห็น) ของแนวหน้า ระบุว่า HTP ถูกลักลอบนำเข้าจากญี่ปุ่นและเกาหลีและขายในตลาดใต้ดินโดยรัฐเก็บภาษีไม่ได้ จึงเสนอให้กระทรวงการคลังชั่งน้ำหนักทั้งรายได้ภาษี การค้า เกษตรกร และการบังคับใช้กฎหมาย ไม่ใช่ให้ฝ่ายสาธารณสุขเดินหน้าฝ่ายเดียว",
+        "bullets": [
+          "ผู้เขียนยกการปรับโครงสร้างภาษีสรรพสามิตรถยนต์ไฟฟ้าที่ ดร.พรชัย ฐีระเวช อธิบดีกรมสรรพสามิต และทีมงานผลักดัน เป็นตัวอย่างการใช้นโยบายภาษีเพื่อจูงใจ",
+          "ระบุว่าคณะกรรมาธิการการสาธารณสุข สภาผู้แทนราษฎร ซึ่งมีนายสกลธี ภัททิยกุล เป็นประธาน เริ่มหารือประเด็น HTP แล้ว",
+          "เป็นบทความแสดงความเห็นของผู้เขียน ไม่ได้ระบุตัวเลขรายได้ภาษี ปริมาณ หรือราคาสินค้า"
+        ],
+        "sources": [
+          {
+            "name": "แนวหน้า",
+            "url": "https://www.naewna.com/n/todays-columns/business-columns/203494/"
           }
         ]
       },
@@ -1599,7 +1746,7 @@
                 <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
             </div>
-            <h3 class="font-heading text-lg font-bold text-slate-800">พิกัดยาสูบ, สุรา, เบียร์, เครื่องดื่ม, รถจักรยานยนต์, แบตเตอรี่, เอทานอล และน้ำหอม ไม่มีข่าวเฉพาะเจาะจงในสัปดาห์นี้</h3>
+            <h3 class="font-heading text-lg font-bold text-slate-800">พิกัดสุรา, เบียร์, เครื่องดื่ม, รถจักรยานยนต์, แบตเตอรี่, เอทานอล, น้ำหอม และผลการจัดเก็บรายได้ ไม่มีข่าวเฉพาะเจาะจงในสัปดาห์นี้</h3>
             <p class="text-sm text-slate-600 max-w-xl mx-auto">
               ตามเกณฑ์ของ Excise Weekly Insight Update หมวดสินค้าใดที่ไม่มีความเคลื่อนไหวหรือข่าวจากสำนักข่าวในรอบสัปดาห์จะไม่นำมาสรุปเนื้อหาย่อย แต่บันทึกไว้ในสถิติว่าเป็นกลุ่มพิกัดที่มีข่าวน้อยที่สุด (0 ข่าว)
             </p>
@@ -1906,20 +2053,8 @@
           datasets: [
             {
               label: "จำนวนข่าวที่ตรวจสอบแล้วในรอบสัปดาห์",
-              data: [0, 1, 1, 0, 0, 0, 0, 0, 0, 0, 0],
-              backgroundColor: [
-                "#CBD5E1",
-                "#F26522",
-                "#F26522",
-                "#CBD5E1",
-                "#CBD5E1",
-                "#CBD5E1",
-                "#CBD5E1",
-                "#CBD5E1",
-                "#CBD5E1",
-                "#CBD5E1",
-                "#CBD5E1"
-              ],
+              data: [2, 3, 1, 0, 0, 0, 0, 0, 0, 0, 1],
+              backgroundColor: ["#F26522", "#F26522", "#F26522", "#CBD5E1", "#CBD5E1", "#CBD5E1", "#CBD5E1", "#CBD5E1", "#CBD5E1", "#CBD5E1", "#F26522"],
               borderRadius: 6,
               barPercentage: 0.68
             }
@@ -1966,10 +2101,13 @@
     // Copy Executive Summary to Clipboard
     function copyExecutiveSummary() {
       const summaryText = [
-        "Excise Weekly Insight Update สัปดาห์ที่ 48/2569 (รอบวันที่ 23 – 29 พฤศจิกายน 2569 ข่าวถึง 25 พ.ย.)",
-        "1. รถยนต์ EV: 23 พ.ย. 69 Toyota, Isuzu, Mitsubishi, BYD, MG และ Great Wall Motor ยืนยันใช้ไทยเป็นฐานผลิตต่อ เห็นด้วยกับภาษีสรรพสามิตรถ BEV/REEV นำเข้า 35% มีผล 1 ม.ค. 2570 [อ้างอิง: Nation Thailand]",
-        "2. น้ำมัน: ภาษีสรรพสามิต 24–25 พ.ย. 69 คงเดิม ดีเซล 6.92 บ./ลิตร, E20 0.358 บ., B20 0.431 บ. ราคาหน้าโรงกลั่นดีเซลลดเหลือ 29.56 บ. กองทุนน้ำมันติดลบ 109,481 ล้านบาท [อ้างอิง: ฐานเศรษฐกิจ]",
-        "• สถิติ: ข่าวมากสุดคือ รถยนต์ EV และน้ำมัน (อย่างละ 1 ข่าว) | 0 ข่าว: ยาสูบ, สุรา, เบียร์, เครื่องดื่ม, รถจักรยานยนต์, แบตเตอรี่, เอทานอล, น้ำหอม, ปราบปราม, รายได้",
+        "Excise Weekly Insight Update สัปดาห์ที่ 48/2569 (รอบวันที่ 23 – 29 พฤศจิกายน 2569)",
+        "1. รถยนต์ PHEV: 29 พ.ย. 69 สรรพสามิตยกร่างประกาศเกณฑ์ภาษีรถ PHEV ต้องติด ADAS อย่างน้อย 2 จาก 6 ระบบ มีผล 1 ม.ค. 2570 [อ้างอิง: ฐานเศรษฐกิจ]",
+        "2. รถยนต์ EV: 23 พ.ย. 69 Toyota, Isuzu, Mitsubishi, BYD, MG และ Great Wall Motor ยืนยันใช้ไทยเป็นฐานผลิตต่อ เห็นด้วยกับภาษี BEV/REEV นำเข้า 35% [อ้างอิง: Nation Thailand]",
+        "3. รถเก่าแลกรถใหม่: 26 พ.ย. 69 รมว.คลังระบุยังไม่สรุป ข้อเสนอเงินดาวน์คนละครึ่งอยู่ระหว่างพิจารณา รถใหม่ต้องรองรับ E20/B20 [อ้างอิง: InfoQuest]",
+        "4. ยาสูบ/ปราบปราม: 28 พ.ย. 69 สมาคมการค้ายาสูบไทยขอบคุณการปราบบุหรี่เถื่อน ปีงบ 69 สรรพสามิตดำเนินคดียาสูบ 24,321 คดี ยึดกว่า 6.2 ล้านซอง และคอลัมน์จี้คลังทบทวนนโยบาย HTP [อ้างอิง: แนวหน้า]",
+        "5. น้ำมัน: ภาษีสรรพสามิต 24–25 พ.ย. 69 คงเดิม ดีเซล 6.92 บ./ลิตร, E20 0.358 บ., B20 0.431 บ. กองทุนน้ำมันติดลบ 109,481 ล้านบาท [อ้างอิง: ฐานเศรษฐกิจ]",
+        "• สถิติ: ข่าวมากสุดคือ รถยนต์ (3 ข่าว) รองลงมา ยาสูบ (2) | 0 ข่าว: สุรา, เบียร์, เครื่องดื่ม, รถจักรยานยนต์, แบตเตอรี่, เอทานอล, น้ำหอม, รายได้",
         "อ่านฉบับเต็ม: https://claude.ai/artifact/A6aFeSRLYqU44TJZ1k3X69"
       ].join("\n");
 
