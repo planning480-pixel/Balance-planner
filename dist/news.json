@@ -1,35 +1,35 @@
 {
- "week": "48/2569",
- "range": "23 – 29 พ.ย. 2569",
- "url": "https://claude.ai/artifact/A6aFeSRLYqU44TJZ1k3X69",
- "items": [
-  {
-   "cat": "รถยนต์",
-   "icon": "car",
-   "title": "ร่างเกณฑ์ภาษีรถ PHEV ใหม่ ต้องติด ADAS อย่างน้อย 2 ระบบ เริ่ม 1 ม.ค. 70",
-   "date": "29 พ.ย. 69",
-   "url": "https://www.thansettakij.com/economy/674880"
-  },
-  {
-   "cat": "ยาสูบ",
-   "icon": "smoke",
-   "title": "คอลัมน์จี้คลังร่วมกำหนดนโยบายบุหรี่ให้ความร้อน (HTP) ชี้ตลาดไหลลงใต้ดิน",
-   "date": "28 พ.ย. 69",
-   "url": "https://www.naewna.com/n/todays-columns/business-columns/203494/"
-  },
-  {
-   "cat": "น้ำมัน",
-   "icon": "fuel",
-   "title": "ภาษีสรรพสามิตน้ำมัน 24–25 พ.ย. คงเดิม ดีเซล 6.92 บ./ลิตร",
-   "date": "25 พ.ย. 69",
-   "url": "https://www.thansettakij.com/economy/energy/674552"
-  },
-  {
-   "cat": "ปราบปราม",
-   "icon": "shield",
-   "title": "ปีงบ 69 สรรพสามิตดำเนินคดียาสูบ 24,321 คดี ยึดกว่า 6.2 ล้านซอง",
-   "date": "28 พ.ย. 69",
-   "url": "https://www.naewna.com/n/todays-columns/political-columns/here-at-naewna/202037/"
-  }
- ]
+  "week": "49/2569",
+  "range": "30 พ.ย. – 6 ธ.ค. 2569",
+  "url": "https://claude.ai/artifact/A6aFeSRLYqU44TJZ1k3X69",
+  "items": [
+    {
+      "cat": "ยาสูบ",
+      "icon": "smoke",
+      "title": "สรรพสามิต–ตชด.–ทหาร ยึดบุหรี่เถื่อน 308,320 ซองที่ ตาพระยา สระแก้ว",
+      "date": "6 ธ.ค. 69",
+      "url": "https://www.dailynews.co.th/news/6417627/"
+    },
+    {
+      "cat": "รายได้ & นโยบาย",
+      "icon": "box",
+      "title": "สรรพสามิตเปิดแผน BALANCE 2570–2574 เป้ารายได้ปีงบ 70 ที่ 611,220 ล้านบาท",
+      "date": "4 ธ.ค. 69",
+      "url": "https://www.thansettakij.com/economy/675259"
+    },
+    {
+      "cat": "รถยนต์",
+      "icon": "car",
+      "title": "รถเก่าแลกใหม่ช่วยไทยพลัส เป้า 150,000 คัน รัฐลด 40,000 + ค่ายรถ 40,000 บาท",
+      "date": "5 ธ.ค. 69",
+      "url": "https://thaipublica.org/2026/12/chuay-thai-plus-ev-motorcycle-vehicle-trade-in-registration/"
+    },
+    {
+      "cat": "น้ำมัน",
+      "icon": "fuel",
+      "title": "ภาษีสรรพสามิตน้ำมันคงเดิม ดีเซล 6.92 บ. กองทุนน้ำมันติดลบ 109,394 ล้านบาท",
+      "date": "3 ธ.ค. 69",
+      "url": "https://www.thansettakij.com/economy/energy/675170"
+    }
+  ]
 }
