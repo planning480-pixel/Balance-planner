@@ -14,7 +14,8 @@ const LIB_DEFAULT = {
       { title: 'แผนยุทธศาสตร์กรมสรรพสามิต ปีงบประมาณ พ.ศ. 2569', sub: 'Diamond of SMART Excise', url: 'https://www.excise.go.th/excise2017/ABOUT_US/STATEGICS/strategy2569-2233/index.htm', cover: 'lib/plan-2569.jpg', land: true }] },
     { id: 'budget', name: 'เอกสารงบประมาณรายจ่ายประจำปี', color: '#D97706', items: [
       { title: 'ร่าง พ.ร.บ. งบประมาณรายจ่ายประจำปี พ.ศ. 2570', sub: 'สำนักงบประมาณ', url: 'https://www.bb.go.th/topic3.php?catID=1538&gid=860&mid=544#', cover: 'lib/budget-2570.jpg' }] },
-    { id: 'action', name: 'แผนปฏิบัติราชการ', color: '#DB2777', items: [] },
+    { id: 'action', name: 'แผนปฏิบัติราชการ', color: '#DB2777', items: [
+      { title: 'แผนปฏิบัติราชการกรมสรรพสามิต ระยะ 5 ปี (พ.ศ. 2566 - 2570)', sub: 'พ.ศ. 2566–2570', url: 'https://excise.go.th/cs/groups/public/documents/document/dwnt/njq4/~edisp/uatucm648019.pdf', cover: 'lib/action-2566-2570.jpg', pv: 3 }] },
     { id: 'risk', name: 'แผนการบริหารความเสี่ยง', color: '#B42318', items: [
       { title: 'การบริหารความเสี่ยงประจำปีงบประมาณ 2568', sub: 'กรมสรรพสามิต', url: 'https://excise.go.th/excise2017/download/risk2568/index.htm', cover: 'lib/risk-2568.jpg', land: true },
       { title: 'การบริหารความเสี่ยงประจำปีงบประมาณ 2569', sub: 'กรมสรรพสามิต', url: 'https://excise.go.th/excise2017/ABOUT_US/STATEGICS/2-10-2568-1/index.htm', cover: 'lib/risk-2569.jpg', land: true }] }
