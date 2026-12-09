@@ -56,7 +56,17 @@ function planPatch(o) {
   if (!o || !Array.isArray(o.kpis)) return o;
   const kpis = o.kpis.map((k) => (k.no || !PLAN_PATCH[k.id] ? k : Object.assign({}, k, PLAN_PATCH[k.id]))).sort((a, b) => (a.no || 99) - (b.no || 99));
   const pillars = (o.pillars || []).map((p) => (p.code === 'E' && p.name_en === 'Excellent Operation System' ? Object.assign({}, p, { name_en: 'Excellence Operating System' }) : p));
-  return Object.assign({}, o, { kpis, pillars });
+  return Object.assign({}, o, { kpis, pillars }, o.library ? { library: libPatch(o.library) } : {});
+}
+/* คลังแผน: เพิ่มแผนยุทธศาสตร์ 2568/2569 (แผนระดับ 3) และหมวดแผนการบริหารความเสี่ยง ครั้งเดียว (libv 2) */
+function libPatch(L) {
+  if (!L?.groups || (L.libv || 0) >= 2 || typeof LIB_DEFAULT === 'undefined') return L;
+  const groups = L.groups.map((g) => Object.assign({}, g, { items: [...(g.items || [])] }));
+  const def = (id) => LIB_DEFAULT.groups.find((g) => g.id === id);
+  const l3 = groups.find((g) => g.id === 'l3'), d3 = def('l3');
+  if (l3 && d3) d3.items.filter((it) => it.land && !l3.items.some((x) => x.url === it.url)).forEach((it) => l3.items.push(Object.assign({}, it)));
+  if (!groups.some((g) => g.id === 'risk') && def('risk')) groups.push(JSON.parse(JSON.stringify(def('risk'))));
+  return Object.assign({}, L, { groups, libv: 2 });
 }
 const cfg = () => S.cfg || { pillars: [], strategies: [], kpis: [], units: [], planLevels: [], challenges: [], risks: [], vision: '' };
 const pillarOf = (code) => cfg().pillars.find((p) => p.code === code);

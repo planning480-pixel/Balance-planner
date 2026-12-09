@@ -9,10 +9,15 @@ const LIB_DEFAULT = {
       { title: 'แผนการปฏิรูปประเทศ', sub: 'ฉบับปรับปรุง', url: 'https://www.nesdc.go.th/nscr/cr/', cover: 'lib/reform.jpg' },
       { title: 'นโยบายและแผนระดับชาติว่าด้วยความมั่นคงแห่งชาติ', sub: 'พ.ศ. 2566–2570', url: 'https://www.nsc.go.th/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%A7-3/', cover: 'lib/security.jpg' }] },
     { id: 'l3', name: 'แผนระดับ 3', color: '#7C3AED', items: [
-      { title: 'แผนยุทธศาสตร์กรมสรรพสามิต', sub: 'พ.ศ. 2570–2574 (ร่าง)', url: 'plan-2570-2574.pdf', cover: 'plan/p-1.jpg' }] },
+      { title: 'แผนยุทธศาสตร์กรมสรรพสามิต', sub: 'พ.ศ. 2570–2574 (ร่าง)', url: 'plan-2570-2574.pdf', cover: 'plan/p-1.jpg' },
+      { title: 'แผนยุทธศาสตร์กรมสรรพสามิต ปีงบประมาณ พ.ศ. 2568', sub: 'ปีงบประมาณ พ.ศ. 2568', url: 'https://excise.go.th/excise2017/strategy/index.htm', cover: 'lib/plan-2568.jpg', land: true },
+      { title: 'แผนยุทธศาสตร์กรมสรรพสามิต ปีงบประมาณ พ.ศ. 2569', sub: 'Diamond of SMART Excise', url: 'https://www.excise.go.th/excise2017/ABOUT_US/STATEGICS/strategy2569-2233/index.htm', cover: 'lib/plan-2569.jpg', land: true }] },
     { id: 'budget', name: 'เอกสารงบประมาณรายจ่ายประจำปี', color: '#D97706', items: [
       { title: 'ร่าง พ.ร.บ. งบประมาณรายจ่ายประจำปี พ.ศ. 2570', sub: 'สำนักงบประมาณ', url: 'https://www.bb.go.th/topic3.php?catID=1538&gid=860&mid=544#', cover: 'lib/budget-2570.jpg' }] },
-    { id: 'action', name: 'แผนปฏิบัติราชการ', color: '#DB2777', items: [] }
+    { id: 'action', name: 'แผนปฏิบัติราชการ', color: '#DB2777', items: [] },
+    { id: 'risk', name: 'แผนการบริหารความเสี่ยง', color: '#B42318', items: [
+      { title: 'การบริหารความเสี่ยงประจำปีงบประมาณ 2568', sub: 'กรมสรรพสามิต', url: 'https://excise.go.th/excise2017/download/risk2568/index.htm', cover: 'lib/risk-2568.jpg', land: true },
+      { title: 'การบริหารความเสี่ยงประจำปีงบประมาณ 2569', sub: 'กรมสรรพสามิต', url: 'https://excise.go.th/excise2017/ABOUT_US/STATEGICS/2-10-2568-1/index.htm', cover: 'lib/risk-2569.jpg', land: true }] }
   ]
 };
 /* ปกมาตรฐาน: ใช้เมื่อรายการยังไม่ได้ใส่รูปปกเอง (จับคู่จากคำในชื่อ) */
@@ -29,9 +34,10 @@ function libCard(it, g) {
   const inner = `<span class="lib-cov">${libCover(it, g)}</span>
     <span class="lib-b"><b class="lib-t">${esc(it.title || 'ไม่มีชื่อ')}</b>${it.sub ? `<span class="lib-s">${esc(it.sub)}</span>` : ''}<i class="lib-bar" style="background:${esc(g.color)}"></i></span>
     <span class="lib-x">${ic(libOk(it.url) ? 'external' : 'lock', 'ic-sm')}</span>`;
+  const land = it.land ? ' lib-land' : '';
   return libOk(it.url)
-    ? `<a class="lib-card" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer" title="${esc(it.title)} (เปิดแท็บใหม่)">${inner}</a>`
-    : `<button type="button" class="lib-card lib-nolink" data-lib-nolink title="${esc(it.title)}">${inner}</button>`;
+    ? `<a class="lib-card${land}" href="${esc(it.url)}" target="_blank" rel="noopener noreferrer" title="${esc(it.title)} (เปิดแท็บใหม่)">${inner}</a>`
+    : `<button type="button" class="lib-card lib-nolink${land}" data-lib-nolink title="${esc(it.title)}">${inner}</button>`;
 }
 function libBody() {
   const q = (S.libQ || '').trim().toLowerCase();
