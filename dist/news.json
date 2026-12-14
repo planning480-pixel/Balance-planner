@@ -1,35 +1,35 @@
 {
-  "week": "49/2569",
-  "range": "30 พ.ย. – 6 ธ.ค. 2569",
+  "week": "50/2569",
+  "range": "7 – 13 ธ.ค. 2569",
   "url": "https://claude.ai/artifact/A6aFeSRLYqU44TJZ1k3X69",
   "items": [
     {
       "cat": "ยาสูบ",
       "icon": "smoke",
-      "title": "สรรพสามิต–ตชด.–ทหาร ยึดบุหรี่เถื่อน 308,320 ซองที่ ตาพระยา สระแก้ว",
-      "date": "6 ธ.ค. 69",
-      "url": "https://www.dailynews.co.th/news/6417627/"
-    },
-    {
-      "cat": "รายได้ & นโยบาย",
-      "icon": "box",
-      "title": "สรรพสามิตเปิดแผน BALANCE 2570–2574 เป้ารายได้ปีงบ 70 ที่ 611,220 ล้านบาท",
-      "date": "4 ธ.ค. 69",
-      "url": "https://www.thansettakij.com/economy/675259"
+      "title": "ครม. ไฟเขียวแสตมป์ยาสูบ–ไพ่โฉมใหม่ เพิ่ม QR Code รหัส 13 หลัก",
+      "date": "8 ธ.ค. 69",
+      "url": "https://www.thairath.co.th/news/politic/2977089"
     },
     {
       "cat": "รถยนต์",
       "icon": "car",
-      "title": "รถเก่าแลกใหม่ช่วยไทยพลัส เป้า 150,000 คัน รัฐลด 40,000 + ค่ายรถ 40,000 บาท",
-      "date": "5 ธ.ค. 69",
-      "url": "https://thaipublica.org/2026/12/chuay-thai-plus-ev-motorcycle-vehicle-trade-in-registration/"
+      "title": "ภาษี EV นำเข้า 35% เริ่ม 1 ม.ค. ผู้ซื้อเร่งจองช่วง Motor Expo",
+      "date": "7 ธ.ค. 69",
+      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise"
     },
     {
       "cat": "น้ำมัน",
       "icon": "fuel",
-      "title": "ภาษีสรรพสามิตน้ำมันคงเดิม ดีเซล 6.92 บ. กองทุนน้ำมันติดลบ 109,394 ล้านบาท",
-      "date": "3 ธ.ค. 69",
-      "url": "https://www.thansettakij.com/economy/energy/675170"
+      "title": "พลังงานโต้ข้อเสนอลดภาษีดีเซล ชี้รัฐสูญรายได้ราว 1.05 แสนล้าน",
+      "date": "9 ธ.ค. 69",
+      "url": "https://www.thansettakij.com/economy/energy/675540"
+    },
+    {
+      "cat": "ปราบปราม",
+      "icon": "shield",
+      "title": "ทลายจุดพักบุหรี่เถื่อนตาพระยา 308,320 ซอง ค่าปรับ 290 ล้านบาท",
+      "date": "11 ธ.ค. 69",
+      "url": "https://www.kaohoon.com/news/general/888532"
     }
   ]
 }

@@ -163,7 +163,7 @@
     <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 mb-6 no-print">
       <div class="flex items-baseline gap-3">
         <h1 id="main-section-heading" class="font-heading text-3xl sm:text-4xl font-bold text-slate-900 tracking-tight">บทความ</h1>
-        <span class="text-sm text-slate-500 font-medium">รอบสัปดาห์ที่ 30 พฤศจิกายน – 6 ธันวาคม 2569</span>
+        <span class="text-sm text-slate-500 font-medium">รอบสัปดาห์ที่ 7 – 13 ธันวาคม 2569</span>
       </div>
 
       <!-- Filter & Pager Controls (Matching Policy Watch Screenshot) -->
@@ -173,12 +173,11 @@
           <div class="pw-select-pill relative flex items-center min-w-[220px] sm:min-w-[250px]">
             <select id="category-select" class="w-full appearance-none bg-transparent py-1.5 pl-4 pr-9 text-sm font-medium text-slate-800 focus:outline-none cursor-pointer">
               <option value="all">ทั้งหมด (ทุกพิกัดที่มีข่าว)</option>
-              <option value="tobacco">ยาสูบ (อันดับ 1)</option>
+              <option value="tobacco">ยาสูบ (อันดับ 1 ร่วม)</option>
+              <option value="auto">รถยนต์ (อันดับ 1 ร่วม)</option>
+              <option value="oil">น้ำมัน (อันดับ 1 ร่วม)</option>
               <option value="enforcement">ปราบปราม / จับกุม (อันดับ 2 ร่วม)</option>
-              <option value="revenue">รายได้ &amp; นโยบาย (อันดับ 2 ร่วม)</option>
-              <option value="auto">รถยนต์ (อันดับ 2 ร่วม)</option>
               <option value="motorcycle">รถจักรยานยนต์ EV (อันดับ 2 ร่วม)</option>
-              <option value="oil">น้ำมัน (อันดับ 2 ร่วม)</option>
               <option value="zero">หมวดที่ไม่มีข่าวในสัปดาห์นี้ (0 ข่าว)</option>
             </select>
             <svg class="w-4 h-4 text-[#F26522] absolute right-3.5 pointer-events-none" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
@@ -194,7 +193,7 @@
               <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
             </svg>
           </button>
-          <span id="page-indicator-text" class="font-medium text-xs sm:text-sm px-1">สัปดาห์ 49/2569</span>
+          <span id="page-indicator-text" class="font-medium text-xs sm:text-sm px-1">สัปดาห์ 50/2569</span>
           <button id="btn-next-view" type="button" title="สลับมุมมองถัดไป" class="pw-arrow-btn border border-[#F26522] text-[#F26522] hover:bg-[#F26522] hover:text-white">
             <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
               <path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7" />
@@ -227,31 +226,31 @@
         <div class="bg-white rounded-xl p-4 border border-slate-200/80 shadow-sm flex items-start justify-between">
           <div>
             <p class="text-xs font-medium text-slate-500">พิกัดที่มีข่าวมากที่สุด</p>
-            <p class="font-heading text-lg font-bold text-slate-900 mt-0.5">ยาสูบ (2 ข่าว)</p>
-            <p class="text-xs text-emerald-700 font-medium mt-1">ยึดบุหรี่เถื่อน 308,320 ซองที่ตาพระยา • นักวิชาการหนุนภาษีบุหรี่อัตราเดียว</p>
+            <p class="font-heading text-base font-bold text-slate-900 mt-0.5">ยาสูบ • รถยนต์ • น้ำมัน (2 ข่าว)</p>
+            <p class="text-xs text-emerald-700 font-medium mt-1">ทลายบุหรี่เถื่อนตาพระยา • เร่งซื้อ EV ก่อนภาษี 35% • ข้อเสนอลดภาษีดีเซล</p>
           </div>
           <span class="w-9 h-9 rounded-lg bg-orange-50 text-[#F26522] border-orange-200 flex items-center justify-center font-heading font-bold text-sm border">#1</span>
         </div>
         <div class="bg-white rounded-xl p-4 border border-slate-200/80 shadow-sm flex items-start justify-between">
           <div>
             <p class="text-xs font-medium text-slate-500">ตัวเลขเด่นประจำสัปดาห์</p>
-            <p class="font-heading text-base font-bold text-slate-900 mt-0.5">เป้ารายได้ปีงบ 70: 611,220 ล้านบาท</p>
-            <p class="text-xs text-amber-700 font-medium mt-1">แผนยุทธศาสตร์ BALANCE 2570–2574 • EXCISE STRATEGY DEMO DAY (4 ธ.ค.)</p>
+            <p class="font-heading text-base font-bold text-slate-900 mt-0.5">ค่าปรับบุหรี่เถื่อน 290,437,440 บาท</p>
+            <p class="text-xs text-amber-700 font-medium mt-1">ยึด 308,320 ซอง • ความเสียหายทางภาษี 19,362,496 บาท (11 ธ.ค.)</p>
           </div>
           <span class="w-9 h-9 rounded-lg bg-amber-50 text-amber-700 border-amber-200 flex items-center justify-center font-heading font-bold text-sm border">#2</span>
         </div>
         <div class="bg-white rounded-xl p-4 border border-slate-200/80 shadow-sm flex items-start justify-between">
           <div>
             <p class="text-xs font-medium text-slate-500">ตัวเลขเด่นประจำสัปดาห์</p>
-            <p class="font-heading text-base font-bold text-slate-900 mt-0.5">รถเก่าแลกใหม่ ลด 80,000 บาท</p>
-            <p class="text-xs text-sky-700 font-medium mt-1">รัฐ 40,000 + ค่ายรถ 40,000 • เป้า 150,000 คัน • จยย.ไฟฟ้า 17,000 บาท/คัน</p>
+            <p class="font-heading text-base font-bold text-slate-900 mt-0.5">ลดภาษีดีเซล: รัฐสูญราว 1.05 แสนล้าน</p>
+            <p class="text-xs text-sky-700 font-medium mt-1">พลังงานโต้ข้อเสนอ (9 ธ.ค.) • กองทุนน้ำมันติดลบ 109,670 ล้านบาท</p>
           </div>
           <span class="w-9 h-9 rounded-lg bg-sky-50 text-sky-700 border-sky-200 flex items-center justify-center font-heading font-bold text-sm border">#3</span>
         </div>
         <div class="bg-white rounded-xl p-4 border border-slate-200/80 shadow-sm flex items-start justify-between">
           <div>
             <p class="text-xs font-medium text-slate-500">พิกัดที่มีข่าวน้อยที่สุด (0 ข่าว)</p>
-            <p class="font-heading text-sm font-bold text-slate-700 mt-0.5">สุรา • เบียร์ • เครื่องดื่ม • แบตเตอรี่ • เอทานอล • น้ำหอม</p>
+            <p class="font-heading text-sm font-bold text-slate-700 mt-0.5">สุรา • เบียร์ • เครื่องดื่ม • แบตเตอรี่ • เอทานอล • น้ำหอม • รายได้</p>
             <p class="text-xs text-slate-400 mt-1">ไม่มีข่าวเฉพาะหมวดในรอบสัปดาห์นี้</p>
           </div>
           <span class="w-9 h-9 rounded-lg bg-slate-100 text-slate-500 flex items-center justify-center font-heading font-bold text-xs border border-slate-200">0 ข่าว</span>
@@ -288,7 +287,7 @@
               Statistical Overview • ภาพรวมรายสัปดาห์
             </span>
             <h2 class="font-heading text-2xl sm:text-3xl font-bold text-slate-900 mt-2">
-              สรุปสถิติความถี่ข่าวแยกตามพิกัดสินค้าสรรพสามิต (30 พ.ย. – 6 ธ.ค. 2569)
+              สรุปสถิติความถี่ข่าวแยกตามพิกัดสินค้าสรรพสามิต (7 – 13 ธ.ค. 2569)
             </h2>
             <p class="text-sm text-slate-600 mt-1">
               วิเคราะห์สัดส่วนการรายงานข่าวจากสำนักข่าวชั้นนำในประเทศไทย ครอบคลุม 11 พิกัดสินค้าหลักของกรมสรรพสามิต
@@ -322,10 +321,10 @@
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
                   <path stroke-linecap="round" stroke-linejoin="round" d="M13 7h8m0 0v8m0-8l-8 8-4-4-6 6" />
                 </svg>
-                <span>พิกัดที่มีข่าวมากที่สุด: ยาสูบ</span>
+                <span>พิกัดที่มีข่าวมากที่สุด: ยาสูบ • รถยนต์ • น้ำมัน</span>
               </div>
               <p class="text-xs sm:text-sm text-slate-700 mt-1.5 leading-relaxed">
-                สัปดาห์นี้มีข่าวที่ตรวจสอบแล้ว 6 ข่าว <strong>ยาสูบ</strong> มากสุด 2 ข่าว: สรรพสามิตสระแก้ว–ตชด. ยึดบุหรี่เถื่อน 308,320 ซองที่ อ.ตาพระยา (3–6 ธ.ค.) และนักวิชาการหนุนภาษีบุหรี่อัตราเดียว (1 ธ.ค.) รองลงมาคือ <strong>การปราบปราม</strong>, <strong>รายได้ &amp; นโยบาย</strong> (แผน BALANCE เป้า 611,220 ล้านบาท), <strong>รถยนต์</strong> (รถเก่าแลกใหม่), <strong>รถจักรยานยนต์</strong> (EV 17,000 บาท/คัน) และ <strong>น้ำมัน</strong> อย่างละ 1 ข่าว
+                สัปดาห์นี้มีข่าวที่ตรวจสอบแล้ว 6 ข่าว <strong>ยาสูบ</strong> (ผลทลายบุหรี่เถื่อนตาพระยา ค่าปรับ 290 ล้านบาท • แสตมป์ QR Code), <strong>รถยนต์</strong> (เร่งซื้อ EV ก่อนภาษี 35% • ช่วยไทยพลัส) และ <strong>น้ำมัน</strong> (ข้อเสนอลดภาษีดีเซล • โครงสร้างราคา) อย่างละ 2 ข่าว รองลงมาคือ <strong>การปราบปราม</strong> และ <strong>รถจักรยานยนต์</strong> อย่างละ 1 ข่าว
               </p>
             </div>
 
@@ -337,7 +336,7 @@
                 <span>พิกัดที่มีข่าวน้อยที่สุด (0 ข่าวในรอบสัปดาห์)</span>
               </div>
               <p class="text-xs sm:text-sm text-slate-600 mt-1.5 leading-relaxed">
-                ได้แก่ <strong>สุรา/สถานบริการ, เบียร์, เครื่องดื่ม/ภาษีความหวาน, แบตเตอรี่, เอทานอล และน้ำหอม</strong> ซึ่งไม่พบรายงานข่าวเฉพาะหมวดที่เกี่ยวกับกรมสรรพสามิตเผยแพร่ในรอบวันที่ 30 พ.ย. – 6 ธ.ค. 2569 (แบตเตอรี่ถูกกล่าวถึงเพียงในฐานะหัวข้อศึกษาของแผน BALANCE)
+                ได้แก่ <strong>สุรา/สถานบริการ, เบียร์, เครื่องดื่ม/ภาษีความหวาน, แบตเตอรี่, เอทานอล, น้ำหอม และผลการจัดเก็บรายได้</strong> ซึ่งไม่พบรายงานข่าวเฉพาะหมวดที่เกี่ยวกับกรมสรรพสามิตเผยแพร่ในรอบวันที่ 7 – 13 ธ.ค. 2569
               </p>
             </div>
 
@@ -367,12 +366,35 @@
                 <td class="py-3 px-4 font-heading font-semibold text-slate-900">
                   <span class="inline-block w-2 h-2 rounded-full bg-[#F26522] mr-1.5"></span>1. ยาสูบ
                 </td>
-                <td class="py-3 px-4"><span class="bg-orange-100 text-[#D94E0F] font-semibold px-2.5 py-0.5 rounded-full text-xs">มากที่สุด (2 ข่าว)</span></td>
-                <td class="py-3 px-4 text-slate-700">สรรพสามิตสระแก้ว–ตชด.–ทหาร ยึดบุหรี่ต่างประเทศไม่เสียภาษี 308,320 ซอง พร้อมรถ 4 คัน ที่ อ.ตาพระยา (3–6 ธ.ค.) • นักวิชาการหนุนภาษีบุหรี่อัตราเดียว ผู้สูบยาเส้นเพิ่มเป็น 7.5 ล้านคน คลังตั้งเป้าเสร็จ ม.ค. 70 (1 ธ.ค.)</td>
+                <td class="py-3 px-4"><span class="bg-orange-100 text-[#D94E0F] font-semibold px-2.5 py-0.5 rounded-full text-xs">มากที่สุด ร่วม (2 ข่าว)</span></td>
+                <td class="py-3 px-4 text-slate-700">อธิบดีเปิดผลทลายจุดพักบุหรี่เถื่อน อ.ตาพระยา ยึด 308,320 ซอง ประมาณการค่าปรับ 290,437,440 บาท (11 ธ.ค.) • ครม. เห็นชอบแสตมป์ยาสูบ–ไพ่โฉมใหม่ เพิ่ม QR Code และรหัส 13 หลัก (8 ธ.ค.)</td>
                 <td class="py-3 px-4 space-x-1.5 whitespace-nowrap">
-                  <a href="https://www.dailynews.co.th/news/6417627/" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">เดลินิวส์</a> •
-                  <a href="https://mgronline.com/local/detail/9690000115717" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ผู้จัดการ (ยึด)</a> •
-                  <a href="https://mgronline.com/politics/detail/9690000114152" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ผู้จัดการ (อัตราเดียว)</a>
+                  <a href="https://www.kaohoon.com/news/general/888532" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ข่าวหุ้น</a> •
+                  <a href="https://www.thairath.co.th/news/politic/2977089" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ไทยรัฐออนไลน์</a>
+                </td>
+              </tr>
+              <tr class="hover:bg-orange-50/40 transition-colors">
+                <td class="py-3 px-4 font-heading font-semibold text-slate-900">
+                  <span class="inline-block w-2 h-2 rounded-full bg-[#F26522] mr-1.5"></span>1. รถยนต์
+                </td>
+                <td class="py-3 px-4"><span class="bg-orange-100 text-[#D94E0F] font-semibold px-2.5 py-0.5 rounded-full text-xs">มากที่สุด ร่วม (2 ข่าว)</span></td>
+                <td class="py-3 px-4 text-slate-700">ภาษีสรรพสามิต EV นำเข้า 35% มีผล 1 ม.ค. ผู้บริโภคเร่งซื้อ ยอดขายรถยนต์นั่ง BEV เกือบเท่าตัวในเดือน ต.ค. (7 ธ.ค.) • ช่วยไทยพลัส ยังไม่เข้า ครม. 8 ธ.ค. รถเก่าแลกใหม่ลด 80,000 บาท กรอบ 150,000 คัน</td>
+                <td class="py-3 px-4 space-x-1.5 whitespace-nowrap">
+                  <a href="https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">The Star (Bloomberg)</a> •
+                  <a href="https://www.thansettakij.com/economy/675486" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ฐานเศรษฐกิจ</a>
+                </td>
+              </tr>
+              <tr class="hover:bg-orange-50/40 transition-colors">
+                <td class="py-3 px-4 font-heading font-semibold text-slate-900">
+                  <span class="inline-block w-2 h-2 rounded-full bg-[#F26522] mr-1.5"></span>1. น้ำมัน
+                </td>
+                <td class="py-3 px-4"><span class="bg-orange-100 text-[#D94E0F] font-semibold px-2.5 py-0.5 rounded-full text-xs">มากที่สุด ร่วม (2 ข่าว)</span></td>
+                <td class="py-3 px-4 text-slate-700">พลังงานโต้ข้อเสนอลดภาษีสรรพสามิตดีเซล ชี้รัฐสูญรายได้ราว 1.05 แสนล้านบาท (9 ธ.ค.) • ภาษีสรรพสามิตคงเดิม ดีเซล 6.92 บาท E20 0.358 บาท B20 0.431 บาท กองทุนน้ำมันติดลบ 109,670 ล้านบาท (6 ธ.ค.)</td>
+                <td class="py-3 px-4 space-x-1.5 whitespace-nowrap">
+                  <a href="https://www.thairath.co.th/news/politic/2977188" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ไทยรัฐออนไลน์</a> •
+                  <a href="https://www.thansettakij.com/economy/energy/675540" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ฐานเศรษฐกิจ (ดีเซล)</a> •
+                  <a href="https://www.thansettakij.com/economy/675558" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ฐานเศรษฐกิจ (9 ธ.ค.)</a> •
+                  <a href="https://www.thansettakij.com/economy/675687" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ฐานเศรษฐกิจ (11 ธ.ค.)</a>
                 </td>
               </tr>
               <tr class="hover:bg-orange-50/40 transition-colors">
@@ -380,31 +402,9 @@
                   <span class="inline-block w-2 h-2 rounded-full bg-[#F26522] mr-1.5"></span>2. การปราบปราม / จับกุม
                 </td>
                 <td class="py-3 px-4"><span class="bg-sky-100 text-sky-800 font-semibold px-2.5 py-0.5 rounded-full text-xs">อันดับ 2 ร่วม (1 ข่าว)</span></td>
-                <td class="py-3 px-4 text-slate-700">แจ้งข้อหา พ.ร.บ.ภาษีสรรพสามิต 2560 มาตรา 203 และ 204 ผู้ต้องหาชาวกำแพงเพชร อายุ 41 ปี ส่ง สภ.ตาพระยา</td>
+                <td class="py-3 px-4 text-slate-700">ปฏิบัติการ 4 ธ.ค. ที่ อ.ตาพระยา มูลค่าความเสียหายทางภาษี 19,362,496 บาท เน้นตัดวงจรการลำเลียงช่วงกลางน้ำ</td>
                 <td class="py-3 px-4 space-x-1.5 whitespace-nowrap">
-                  <a href="https://www.dailynews.co.th/news/6417627/" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">เดลินิวส์</a> •
-                  <a href="https://mgronline.com/local/detail/9690000115717" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ผู้จัดการออนไลน์</a>
-                </td>
-              </tr>
-              <tr class="hover:bg-orange-50/40 transition-colors">
-                <td class="py-3 px-4 font-heading font-semibold text-slate-900">
-                  <span class="inline-block w-2 h-2 rounded-full bg-[#F26522] mr-1.5"></span>2. รายได้ &amp; นโยบาย
-                </td>
-                <td class="py-3 px-4"><span class="bg-sky-100 text-sky-800 font-semibold px-2.5 py-0.5 rounded-full text-xs">อันดับ 2 ร่วม (1 ข่าว)</span></td>
-                <td class="py-3 px-4 text-slate-700">แผน BALANCE 2570–2574 ตั้งเป้ารายได้ปีงบ 70 ที่ 611,220 ล้านบาท ศึกษาภาษีแบตเตอรี่ ความเค็ม บุหรี่อัตราเดียว และย้ายจุดเก็บภาษีน้ำมันไปคลังปลายทาง (4 ธ.ค.)</td>
-                <td class="py-3 px-4 space-x-1.5 whitespace-nowrap">
-                  <a href="https://www.thansettakij.com/economy/675259" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ฐานเศรษฐกิจ</a>
-                </td>
-              </tr>
-              <tr class="hover:bg-orange-50/40 transition-colors">
-                <td class="py-3 px-4 font-heading font-semibold text-slate-900">
-                  <span class="inline-block w-2 h-2 rounded-full bg-[#F26522] mr-1.5"></span>2. รถยนต์
-                </td>
-                <td class="py-3 px-4"><span class="bg-sky-100 text-sky-800 font-semibold px-2.5 py-0.5 rounded-full text-xs">อันดับ 2 ร่วม (1 ข่าว)</span></td>
-                <td class="py-3 px-4 text-slate-700">รถเก่าแลกใหม่ช่วยไทยพลัส เป้า 150,000 คัน รัฐลด 40,000 + ค่ายรถ 40,000 บาท วงเงิน 6,000 ล้านบาท รถเก่าอายุ 15 ปีขึ้นไป คลังเสนอ ครม. 8 ธ.ค.</td>
-                <td class="py-3 px-4 space-x-1.5 whitespace-nowrap">
-                  <a href="https://www.posttoday.com/smart-life/752738" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">โพสต์ทูเดย์</a> •
-                  <a href="https://thaipublica.org/2026/12/chuay-thai-plus-ev-motorcycle-vehicle-trade-in-registration/" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ไทยพับลิก้า</a>
+                  <a href="https://www.kaohoon.com/news/general/888532" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ข่าวหุ้น</a>
                 </td>
               </tr>
               <tr class="hover:bg-orange-50/40 transition-colors">
@@ -412,26 +412,14 @@
                   <span class="inline-block w-2 h-2 rounded-full bg-[#F26522] mr-1.5"></span>2. รถจักรยานยนต์ (EV)
                 </td>
                 <td class="py-3 px-4"><span class="bg-sky-100 text-sky-800 font-semibold px-2.5 py-0.5 rounded-full text-xs">อันดับ 2 ร่วม (1 ข่าว)</span></td>
-                <td class="py-3 px-4 text-slate-700">อุดหนุนจักรยานยนต์ไฟฟ้าผลิตในประเทศ 17,000 บาท/คัน เป้า 400,000 คัน (เฟสแรก 200,000) วงเงิน 6,800 ล้านบาท</td>
+                <td class="py-3 px-4 text-slate-700">มอเตอร์ไซค์ไฟฟ้าผลิตในประเทศ อุดหนุน 17,000 บาท/คัน กรอบ 200,000–400,000 คัน รอเข้า ครม. (หลักการเดิม)</td>
                 <td class="py-3 px-4 space-x-1.5 whitespace-nowrap">
-                  <a href="https://thaipublica.org/2026/12/chuay-thai-plus-ev-motorcycle-vehicle-trade-in-registration/" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ไทยพับลิก้า</a> •
-                  <a href="https://www.naewna.com/n/top-stories/215550/" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">แนวหน้า</a>
-                </td>
-              </tr>
-              <tr class="hover:bg-orange-50/40 transition-colors">
-                <td class="py-3 px-4 font-heading font-semibold text-slate-900">
-                  <span class="inline-block w-2 h-2 rounded-full bg-[#F26522] mr-1.5"></span>2. น้ำมัน
-                </td>
-                <td class="py-3 px-4"><span class="bg-sky-100 text-sky-800 font-semibold px-2.5 py-0.5 rounded-full text-xs">อันดับ 2 ร่วม (1 ข่าว)</span></td>
-                <td class="py-3 px-4 text-slate-700">ภาษีสรรพสามิตคงเดิม ดีเซล 6.92 บาท E20 0.358 บาท B20 0.431 บาท ราคาหน้าโรงกลั่นดีเซล 30.04 → 30.52 บาท กองทุนน้ำมันติดลบ 109,394 ล้านบาท (29 พ.ย.)</td>
-                <td class="py-3 px-4 space-x-1.5 whitespace-nowrap">
-                  <a href="https://www.thansettakij.com/economy/energy/674919" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ฐานเศรษฐกิจ (30 พ.ย.)</a> •
-                  <a href="https://www.thansettakij.com/economy/energy/675170" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ฐานเศรษฐกิจ (3 ธ.ค.)</a>
+                  <a href="https://www.thansettakij.com/economy/675486" target="_blank" rel="noopener noreferrer" class="text-[#F26522] hover:underline font-medium">ฐานเศรษฐกิจ</a>
                 </td>
               </tr>
               <tr class="bg-slate-50/80 text-slate-500">
                 <td class="py-3 px-4 font-heading font-medium">
-                  <span class="inline-block w-2 h-2 rounded-full bg-slate-300 mr-1.5"></span>3. สุรา, เบียร์, เครื่องดื่ม, แบตเตอรี่, เอทานอล, น้ำหอม
+                  <span class="inline-block w-2 h-2 rounded-full bg-slate-300 mr-1.5"></span>3. สุรา, เบียร์, เครื่องดื่ม, แบตเตอรี่, เอทานอล, น้ำหอม, รายได้
                 </td>
                 <td class="py-3 px-4"><span class="bg-slate-200 text-slate-600 font-medium px-2.5 py-0.5 rounded-full text-xs">น้อยที่สุด (0 ข่าว)</span></td>
                 <td class="py-3 px-4">ไม่มีรายงานข่าวความเคลื่อนไหวเฉพาะพิกัดที่เผยแพร่ในรอบสัปดาห์นี้</td>
@@ -469,12 +457,12 @@
           <div>
             <div class="flex items-center gap-2">
               <span class="bg-[#F26522] text-white text-[10px] font-heading font-bold uppercase px-2 py-0.5 rounded">EXCISE WEEKLY INSIGHT UPDATE</span>
-              <span class="text-xs text-slate-500 font-medium">สัปดาห์ที่ 49/2569</span>
+              <span class="text-xs text-slate-500 font-medium">สัปดาห์ที่ 50/2569</span>
             </div>
             <h2 class="font-heading text-xl sm:text-2xl font-bold text-[#0F2537] mt-1">สรุปข่าวกรมสรรพสามิตรายสัปดาห์แยกตามพิกัดสินค้า</h2>
           </div>
           <div class="text-xs text-slate-600 sm:text-right">
-            <p class="font-semibold text-slate-800">รอบวันที่ 30 พฤศจิกายน – 6 ธันวาคม 2569</p>
+            <p class="font-semibold text-slate-800">รอบวันที่ 7 – 13 ธันวาคม 2569</p>
             <p>สถานะตารางอัตโนมัติ: อัปเดตทุกวันจันทร์ เวลา ~08:00 น.</p>
           </div>
         </div>
@@ -484,19 +472,16 @@
           <h3 class="font-heading font-bold text-sm text-[#0F2537] uppercase tracking-wide">1. สรุปสาระสำคัญแยกตามพิกัดสินค้าสรรพสามิต (เฉพาะหมวดที่มีข่าว)</h3>
           <ul class="space-y-2 list-disc pl-5">
             <li>
-              <strong>พิกัดยาสูบ &amp; การปราบปราม:</strong> 3–4 ธ.ค. 69 สรรพสามิตพื้นที่สระแก้ว (สาขาอรัญประเทศ) สรรพสามิตภาคที่ 2 ตชด.125 และ ฉก.ตาพระยา ยึดบุหรี่ต่างประเทศไม่เสียภาษี 308,320 ซอง พร้อมรถ 4 คัน ที่ อ.ตาพระยา แจ้งข้อหามาตรา 203/204 พ.ร.บ.ภาษีสรรพสามิต 2560 (<a href="https://www.dailynews.co.th/news/6417627/" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">เดลินิวส์</a>, <a href="https://mgronline.com/local/detail/9690000115717" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ผู้จัดการออนไลน์</a>) • 1 ธ.ค. 69 นักวิชาการหนุนภาษีบุหรี่อัตราเดียว ผู้สูบยาเส้นเพิ่มจาก 5.6 เป็น 7.5 ล้านคน คลังจัดเป็น Quick Big Win ให้เสร็จ ม.ค. 2570 (<a href="https://mgronline.com/politics/detail/9690000114152" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ผู้จัดการออนไลน์</a>)
+              <strong>พิกัดยาสูบ &amp; การปราบปราม:</strong> 11 ธ.ค. 69 อธิบดีกรมสรรพสามิตเปิดผลทลายจุดพักบุหรี่เถื่อน อ.ตาพระยา จ.สระแก้ว (ปฏิบัติการ 4 ธ.ค.) ยึด 308,320 ซอง ประมาณการค่าปรับ 290,437,440 บาท ความเสียหายทางภาษี 19,362,496 บาท (<a href="https://www.kaohoon.com/news/general/888532" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ข่าวหุ้น</a>) • 8 ธ.ค. 69 ครม. เห็นชอบร่างกฎกระทรวงแสตมป์ยาสูบและเครื่องหมายเสียภาษีไพ่โฉมใหม่ เพิ่ม QR Code และรหัสกำกับเฉพาะ 13 หลัก ภายใต้ระบบ E-stamp (ไม่ใช่การขึ้นภาษี) (<a href="https://www.thairath.co.th/news/politic/2977089" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ไทยรัฐออนไลน์</a>)
             </li>
             <li>
-              <strong>รายได้ &amp; นโยบาย:</strong> 4 ธ.ค. 69 อธิบดีเปิดแผนยุทธศาสตร์ BALANCE 2570–2574 เป้ารายได้ปีงบ 2570 ที่ 611,220 ล้านบาท ศึกษาภาษีแบตเตอรี่ ภาษีความเค็ม ภาษีบุหรี่อัตราเดียว และย้ายจุดเก็บภาษีน้ำมันไปคลังปลายทาง (<a href="https://www.thansettakij.com/economy/675259" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ฐานเศรษฐกิจ</a>)
+              <strong>พิกัดรถยนต์ &amp; รถจักรยานยนต์:</strong> ภาษีสรรพสามิต EV นำเข้า 35% มีผล 1 ม.ค. ผู้บริโภคเร่งซื้อ BRG Group รายงานลูกค้าเร่งซื้อเพิ่ม 30% (<a href="https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">The Star (Bloomberg)</a>) • "ช่วยไทยพลัส" ยังไม่เข้า ครม. 8 ธ.ค. ยืนยันหลักการเดิม รถเก่าแลกใหม่ลด 80,000 บาท มอเตอร์ไซค์ไฟฟ้า 17,000 บาท/คัน วงเงินรวม 12,800 ล้านบาท (<a href="https://www.thansettakij.com/economy/675486" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ฐานเศรษฐกิจ</a>)
             </li>
             <li>
-              <strong>พิกัดรถยนต์ &amp; รถจักรยานยนต์:</strong> "รถเก่าแลกใหม่ช่วยไทยพลัส" เป้า 150,000 คัน รัฐลด 40,000 บาท ค่ายรถสมทบ 40,000 บาท วงเงิน 6,000 ล้านบาท และ "มอเตอร์ไซค์ช่วยไทยพลัส" อุดหนุน EV ผลิตในประเทศ 17,000 บาท/คัน เป้า 400,000 คัน คลังเตรียมเสนอ ครม. 8 ธ.ค. (<a href="https://www.posttoday.com/smart-life/752738" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">โพสต์ทูเดย์</a>, <a href="https://thaipublica.org/2026/12/chuay-thai-plus-ev-motorcycle-vehicle-trade-in-registration/" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ไทยพับลิก้า</a>, <a href="https://www.naewna.com/n/top-stories/215550/" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">แนวหน้า</a>)
-            </li>
-            <li>
-              <strong>พิกัดน้ำมัน:</strong> โครงสร้างราคา 30 พ.ย. และ 3 ธ.ค. 69 ภาษีสรรพสามิตคงเดิม ดีเซล 6.92 บาท/ลิตร E20 0.358 บาท B20 0.431 บาท ราคาหน้าโรงกลั่นดีเซล 30.04 → 30.52 บาท กองทุนน้ำมันฯ ติดลบ 109,394 ล้านบาท (ณ 29 พ.ย. 69) (<a href="https://www.thansettakij.com/economy/energy/674919" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ฐานเศรษฐกิจ (30 พ.ย.)</a>, <a href="https://www.thansettakij.com/economy/energy/675170" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ฐานเศรษฐกิจ (3 ธ.ค.)</a>)
+              <strong>พิกัดน้ำมัน:</strong> 9 ธ.ค. 69 กระทรวงพลังงานโต้ข้อเสนอลดภาษีสรรพสามิตดีเซล ชี้รัฐสูญรายได้ราว 1.05 แสนล้านบาท (<a href="https://www.thairath.co.th/news/politic/2977188" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ไทยรัฐออนไลน์</a>, <a href="https://www.thansettakij.com/economy/energy/675540" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ฐานเศรษฐกิจ</a>) • โครงสร้างราคา 9 และ 11 ธ.ค. ภาษีสรรพสามิตคงเดิม ดีเซล 6.92 บาท/ลิตร E20 0.358 บาท B20 0.431 บาท กองทุนน้ำมันฯ ติดลบ 109,670 ล้านบาท (ณ 6 ธ.ค. 69) (<a href="https://www.thansettakij.com/economy/675558" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ฐานเศรษฐกิจ (9 ธ.ค.)</a>, <a href="https://www.thansettakij.com/economy/675687" target="_blank" rel="noopener noreferrer" class="text-[#F26522] underline">ฐานเศรษฐกิจ (11 ธ.ค.)</a>)
             </li>
           </ul>
-          <p class="text-[11px] text-slate-500 italic">หมายเหตุ: พิกัดสุรา, เบียร์, เครื่องดื่ม, แบตเตอรี่, เอทานอล และน้ำหอม ไม่มีรายงานข่าวเฉพาะหมวดที่เผยแพร่ในรอบ 30 พ.ย. – 6 ธ.ค. 2569</p>
+          <p class="text-[11px] text-slate-500 italic">หมายเหตุ: พิกัดสุรา, เบียร์, เครื่องดื่ม, แบตเตอรี่, เอทานอล, น้ำหอม และผลการจัดเก็บรายได้ ไม่มีรายงานข่าวเฉพาะหมวดที่เผยแพร่ในรอบ 7 – 13 ธ.ค. 2569</p>
         </div>
 
         <!-- Statistical Summary Box -->
@@ -505,11 +490,11 @@
           <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
             <div>
               <span class="font-semibold text-[#D94E0F]">• พิกัดที่มีข่าวมากที่สุด:</span>
-              <span><strong>ยาสูบ</strong> (2 ข่าว) รองลงมา <strong>การปราบปราม, รายได้ &amp; นโยบาย, รถยนต์, รถจักรยานยนต์</strong> และ <strong>น้ำมัน</strong> (อย่างละ 1 ข่าว)</span>
+              <span><strong>ยาสูบ, รถยนต์</strong> และ <strong>น้ำมัน</strong> (อย่างละ 2 ข่าว) รองลงมา <strong>การปราบปราม</strong> และ <strong>รถจักรยานยนต์</strong> (อย่างละ 1 ข่าว)</span>
             </div>
             <div>
               <span class="font-semibold text-slate-700">• พิกัดที่มีข่าวน้อยที่สุด:</span>
-              <span><strong>สุรา, เบียร์, เครื่องดื่ม, แบตเตอรี่, เอทานอล, น้ำหอม</strong> (0 ข่าว)</span>
+              <span><strong>สุรา, เบียร์, เครื่องดื่ม, แบตเตอรี่, เอทานอล, น้ำหอม, รายได้</strong> (0 ข่าว)</span>
             </div>
           </div>
         </div>
@@ -590,7 +575,7 @@
         <span>• ระบบประมวลผลข่าวสารกรมสรรพสามิตรายสัปดาห์</span>
       </div>
       <div>
-        <span>ข้อมูลอ้างอิงจาก: เดลินิวส์, ผู้จัดการออนไลน์, ฐานเศรษฐกิจ, โพสต์ทูเดย์, ไทยพับลิก้า และแนวหน้า</span>
+        <span>ข้อมูลอ้างอิงจาก: ข่าวหุ้น, ไทยรัฐออนไลน์, ฐานเศรษฐกิจ และ The Star (Bloomberg)</span>
       </div>
     </div>
   </footer>
@@ -617,26 +602,26 @@
         "id": "tobacco",
         "name": "ยาสูบ",
         "count": 2,
-        "rank": "อันดับ 1",
-        "hasNews": true
-      },
-      {
-        "id": "enforcement",
-        "name": "ปราบปราม/จับกุม",
-        "count": 1,
-        "rank": "อันดับ 2 (ร่วม)",
-        "hasNews": true
-      },
-      {
-        "id": "revenue",
-        "name": "รายได้ & นโยบาย",
-        "count": 1,
-        "rank": "อันดับ 2 (ร่วม)",
+        "rank": "อันดับ 1 (ร่วม)",
         "hasNews": true
       },
       {
         "id": "auto",
         "name": "รถยนต์",
+        "count": 2,
+        "rank": "อันดับ 1 (ร่วม)",
+        "hasNews": true
+      },
+      {
+        "id": "oil",
+        "name": "น้ำมัน",
+        "count": 2,
+        "rank": "อันดับ 1 (ร่วม)",
+        "hasNews": true
+      },
+      {
+        "id": "enforcement",
+        "name": "ปราบปราม/จับกุม",
         "count": 1,
         "rank": "อันดับ 2 (ร่วม)",
         "hasNews": true
@@ -649,193 +634,179 @@
         "hasNews": true
       },
       {
-        "id": "oil",
-        "name": "น้ำมัน",
-        "count": 1,
-        "rank": "อันดับ 2 (ร่วม)",
-        "hasNews": true
-      },
-      {
         "id": "zero",
-        "name": "สุรา • เบียร์ • เครื่องดื่ม • แบตเตอรี่ • เอทานอล • น้ำหอม",
+        "name": "สุรา • เบียร์ • เครื่องดื่ม • แบตเตอรี่ • เอทานอล • น้ำหอม • รายได้",
         "count": 0,
         "rank": "0 ข่าว (น้อยสุด)",
         "hasNews": false
       }
     ];
 
-    // Verified Weekly Articles Data (30 พ.ย. – 6 ธ.ค. 2569)
+    // Verified Weekly Articles Data (7 – 13 ธ.ค. 2569)
     const ARTICLES = [
       {
-        "id": "art-sakaeo-cig-seizure-1203",
+        "id": "art-sakaeo-official-1211",
         "isHero": true,
         "categories": [
           "tobacco",
           "enforcement"
         ],
         "categoryLabel": "พิกัดยาสูบ & การปราบปราม",
-        "date": "3 – 6 ธันวาคม 2569",
+        "date": "11 ธันวาคม 2569",
         "image": "img/tobacco.jpg",
-        "posterTopLine": "สรรพสามิตสระแก้ว–ตชด. ทลายจุดพักบุหรี่เถื่อน",
-        "posterBottomLine": "ยึดกว่า 3 แสนซอง ที่ อ.ตาพระยา",
-        "posterBadgeText": "308,320 ซอง",
-        "title": "สรรพสามิต–ทหาร–ตชด. ไล่ล่าขบวนขนบุหรี่เถื่อนชายแดนสระแก้ว ยึดบุหรี่ต่างประเทศไม่เสียภาษี 308,320 ซอง พร้อมรถขนส่ง 4 คัน",
-        "summary": "เดลินิวส์และผู้จัดการออนไลน์รายงาน (6 ธ.ค. 2569) ว่าสำนักงานสรรพสามิตพื้นที่สระแก้ว สาขาอรัญประเทศ ร่วมกับสำนักงานสรรพสามิตภาคที่ 2, ตชด.125 และหน่วยเฉพาะกิจตาพระยา ขยายผลจากสายข่าวว่ามีขบวนการลักลอบเก็บยาสูบไม่เสียภาษีไว้ในบ้านเช่าหลังหนึ่งที่ ต.ตาพระยา อ.ตาพระยา จ.สระแก้ว",
+        "posterTopLine": "สรรพสามิตเปิดผลทลายรังบุหรี่เถื่อนสระแก้ว",
+        "posterBottomLine": "ประมาณการค่าปรับกว่า 290 ล้านบาท",
+        "posterBadgeText": "฿290.4 ล้าน",
+        "title": "อธิบดีกรมสรรพสามิตเปิดผลทลายจุดพักบุหรี่เถื่อน อ.ตาพระยา จ.สระแก้ว ยึด 308,320 ซอง ประมาณการค่าปรับ 290,437,440 บาท",
+        "summary": "ข่าวหุ้นรายงาน (11 ธ.ค. 2569) ว่า ดร.พรชัย ฐีระเวช อธิบดีกรมสรรพสามิต เปิดผลการปราบปรามจุดพักบุหรี่เถื่อนในพื้นที่ อ.ตาพระยา จ.สระแก้ว ภายใต้ยุทธศาสตร์ BALANCE โดยเจ้าหน้าที่สำนักงานสรรพสามิตพื้นที่สระแก้วสืบสวนและติดตามรถกระบะตู้ทึบที่ลักลอบขนบุหรี่ ก่อนขยายผลไปยังบ้านพักที่ใช้เป็นจุดพักสินค้า",
         "bullets": [
-          "ราว 00.05 น. ของ 3 ธ.ค. 2569 เจ้าหน้าที่พยายามเรียกตรวจรถกระบะ 2 คันแต่ขับหลบหนี คันหนึ่งเสียหลักลงข้างทาง จากนั้นราว 02.00 น. พบผู้ต้องสงสัยขับรถบรรทุกเข้าบ้านเป้าหมาย",
-          "ศาลจังหวัดสระแก้วออกหมายค้น ค.171/2569 ลงวันที่ 4 ธ.ค. 2569 ตรวจค้นพบบุหรี่ต่างประเทศไม่เสียภาษีรวม 308,320 ซอง (4 ยี่ห้อ) และยึดรถ 6 ล้อ 1 คัน กับรถกระบะ 3 คัน ข่าวไม่ระบุมูลค่าของกลางหรือค่าปรับ",
-          "ผู้ต้องหาชาย อายุ 41 ปี ชาวกำแพงเพชร รับว่าเป็นของตนเพื่อส่งลูกค้า แจ้งข้อหาตาม พ.ร.บ.ภาษีสรรพสามิต พ.ศ. 2560 มาตรา 203 (มีไว้ในครอบครองซึ่งสินค้าที่ไม่เสียภาษี) และมาตรา 204 (มีไว้เพื่อขาย) ส่ง สภ.ตาพระยา ดำเนินคดี"
+          "ปฏิบัติการเมื่อวันที่ 4 ธ.ค. 2569 ตรวจยึดบุหรี่รวม 308,320 ซอง (รายละเอียดการจับกุมรายงานไว้แล้วในฉบับ 30 พ.ย. – 6 ธ.ค. 2569)",
+          "ประมาณการค่าปรับ 290,437,440 บาท และมูลค่าความเสียหายทางภาษี 19,362,496 บาท",
+          "กรมฯ ระบุว่าการจับกุมครั้งนี้เน้นตัดวงจรการลำเลียงช่วงกลางน้ำ และช่วยลดการเข้าถึงบุหรี่เถื่อนราคาถูกของเด็กและเยาวชน"
         ],
         "sources": [
           {
-            "name": "เดลินิวส์",
-            "url": "https://www.dailynews.co.th/news/6417627/"
-          },
-          {
-            "name": "ผู้จัดการออนไลน์",
-            "url": "https://mgronline.com/local/detail/9690000115717"
+            "name": "ข่าวหุ้น",
+            "url": "https://www.kaohoon.com/news/general/888532"
           }
         ]
       },
       {
-        "id": "art-tobacco-single-rate-1201",
+        "id": "art-estamp-qr-1208",
         "isHero": false,
         "categories": [
           "tobacco"
         ],
-        "categoryLabel": "พิกัดยาสูบ (โครงสร้างภาษี)",
-        "date": "1 ธันวาคม 2569",
+        "categoryLabel": "พิกัดยาสูบ (แสตมป์สรรพสามิต)",
+        "date": "8 ธันวาคม 2569",
         "image": "img/tobacco.jpg",
-        "posterTopLine": "นักวิชาการจี้ภาษีบุหรี่อัตราเดียว",
-        "posterBottomLine": "คนสูบยาเส้นเพิ่มเป็น 7.5 ล้านคน",
-        "posterBadgeText": "7.5 ล้านคน",
-        "title": "ผู้เชี่ยวชาญ–นักวิชาการหนุนภาษีบุหรี่อัตราเดียว จี้รัฐเร่งปฏิรูปปิดช่องบุหรี่ราคาถูก คลังจัดเป็น Quick Big Win ให้เสร็จภายใน ม.ค. 2570",
-        "summary": "ผู้จัดการออนไลน์รวบรวมข้อเสนอของผู้เชี่ยวชาญด้านสุขภาพและนักวิชาการที่ต้องการให้เปลี่ยนโครงสร้างภาษีสรรพสามิตบุหรี่แบบ 2 อัตราเป็นอัตราเดียว โดยระบุว่าระบบปัจจุบันทำให้ผู้สูบเปลี่ยนไปใช้บุหรี่ราคาถูกแทนการเลิกหรือลดการสูบ และประเด็นนี้ยืดเยื้อมาเกือบ 10 ปี",
+        "posterTopLine": "ครม. ไฟเขียวแสตมป์ยาสูบ–ไพ่โฉมใหม่",
+        "posterBottomLine": "เพิ่ม QR Code + รหัส 13 หลัก",
+        "posterBadgeText": "QR 13 หลัก",
+        "title": "ครม. เห็นชอบร่างกฎกระทรวงปรับรูปแบบแสตมป์สรรพสามิตยาสูบและเครื่องหมายเสียภาษีไพ่ เพิ่ม QR Code และรหัสกำกับเฉพาะ 13 หลัก",
+        "summary": "ไทยรัฐออนไลน์รายงาน (8 ธ.ค. 2569) ว่าคณะรัฐมนตรีเห็นชอบร่างกฎกระทรวงปรับปรุงแสตมป์ยาสูบและเครื่องหมายแสดงการเสียภาษีสินค้าไพ่ ภายใต้ระบบ E-stamp ตามนโยบาย EASE EXCISE โดยรัฐบาลระบุว่าการปรับปรุงนี้ไม่ใช่การปรับขึ้นอัตราภาษี",
         "bullets": [
-          "ข่าวระบุว่ากระทรวงการคลังกำหนดการปฏิรูปนี้เป็น \"Quick Big Win\" ให้แล้วเสร็จภายในเดือนมกราคม 2570 ขณะที่ ศ.นพ.ประกิต วาทีสาธกกิจ ส่งจดหมายเปิดผนึกลงวันที่ 16 พ.ย. 2569 ถึงนายกรัฐมนตรี",
-          "นักวิชาการอ้างผลสำรวจสำนักงานสถิติแห่งชาติปี 2564 เทียบ 2567: ผู้สูบยาเส้นเพิ่มจากราว 5.6 ล้านเป็น 7.5 ล้านคน ขณะที่ผู้สูบทั้งหมดลดเล็กน้อยจากราว 9.9 ล้านเป็น 9.8 ล้านคน",
-          "นักวิชาการชี้ว่าระบบ 2 อัตราจูงใจให้ผู้ผลิตตั้งราคาไม่เกิน 72 บาท/ซองเพื่อเสียอัตราต่ำ และอ้างแนวทาง WHO และธนาคารโลกที่สนับสนุนโครงสร้างภาษีแบบเรียบง่ายอัตราเดียว ควบคู่การปราบปรามการลักลอบ"
+          "เพิ่มรหัสคิวอาร์และรหัสกำกับเฉพาะ (Unique Serial Number) อักษรและตัวเลข 13 หลัก แสตมป์ยาสูบชนิดอื่นที่ผลิตในประเทศ (นอกจากบุหรี่ซิกาแรต) ใช้รูปแบบเดียวกันทั้งบรรจุต่ำกว่า 20 กรัมและตั้งแต่ 20 กรัมขึ้นไป",
+          "เครื่องหมายเสียภาษีไพ่ทั้งที่ผลิตในประเทศและนำเข้า เพิ่มรหัสคิวอาร์ หมายเลข 13 หลัก และลวดลายป้องกันการปลอมแปลง ส่วนแสตมป์และเครื่องหมายรูปแบบเดิมยังใช้ต่อได้จนกว่าจะหมด",
+          "กระทรวงการคลังระบุว่าไม่ก่อให้เกิดการสูญเสียรายได้ของรัฐ ขั้นต่อไปส่งร่างกฎกระทรวงให้สำนักงานคณะกรรมการกฤษฎีกาตรวจพิจารณา"
         ],
         "sources": [
           {
-            "name": "ผู้จัดการออนไลน์",
-            "url": "https://mgronline.com/politics/detail/9690000114152"
+            "name": "ไทยรัฐออนไลน์",
+            "url": "https://www.thairath.co.th/news/politic/2977089"
           }
         ]
       },
       {
-        "id": "art-balance-plan-1204",
-        "isHero": false,
-        "categories": [
-          "revenue"
-        ],
-        "categoryLabel": "ผลการจัดเก็บรายได้ & นโยบาย",
-        "date": "4 ธันวาคม 2569",
-        "image": "img/other.jpg",
-        "posterTopLine": "สรรพสามิตเปิดแผน BALANCE 2570–2574",
-        "posterBottomLine": "เป้ารายได้ปีงบ 70 กว่า 6.11 แสนล้าน",
-        "posterBadgeText": "611,220 ล้านบาท",
-        "title": "สรรพสามิตตั้งเป้ารายได้ปีงบ 2570 ที่ 611,220 ล้านบาท เปิดแผนยุทธศาสตร์ BALANCE 5 ปี ลุยภาษีรถยนต์–แบตเตอรี่–ความเค็ม",
-        "summary": "นายพรชัย ฐีระเวช อธิบดีกรมสรรพสามิต เปิดแผนยุทธศาสตร์ BALANCE ปี 2570–2574 ในเวที \"EXCISE STRATEGY DEMO DAY\" ตั้งเป้าจัดเก็บรายได้ปีงบประมาณ 2570 ที่ 611,220 ล้านบาท ท่ามกลางแรงกดดันจากความขัดแย้งในตะวันออกกลางและการลดภาษีน้ำมันเพื่อบรรเทาค่าครองชีพ",
-        "bullets": [
-          "แผน BALANCE มี 5 หลักการ (well-being, transparency, fairness, precision, simplicity) และ 5 ยุทธศาสตร์: Balanced & Adaptive Tax Policy, Learning & Adaptable People, Next-generation Technology, Compliance และ Excellence Operating System",
-          "ภาษีรถ BEV/REEV นำเข้าโครงสร้างใหม่มีผล 1 ม.ค. 2570 ส่วนที่อยู่ระหว่างศึกษา ได้แก่ ส่งเสริมจักรยานยนต์ไฟฟ้า, รถเก่าแลกกระบะใหม่, ระบบติดตามและโครงสร้างภาษีแบตเตอรี่, ภาษีบุหรี่อัตราเดียว และภาษีความเค็ม",
-          "ปรับการปราบปรามเป็นเชิงรุกบนฐานข้อมูลทั้งต้นน้ำ–กลางน้ำ–ปลายน้ำ และเสนอย้ายจุดจัดเก็บภาษีน้ำมันจากโรงกลั่นไปคลังน้ำมันปลายทาง (อยู่ระหว่างรับฟังความเห็น) พร้อมฐานข้อมูลดิจิทัลกลางแทนเอกสารกระดาษ"
-        ],
-        "sources": [
-          {
-            "name": "ฐานเศรษฐกิจ",
-            "url": "https://www.thansettakij.com/economy/675259"
-          }
-        ]
-      },
-      {
-        "id": "art-trade-in-plus-1204",
+        "id": "art-ev-rush-1207",
         "isHero": false,
         "categories": [
           "auto"
         ],
-        "categoryLabel": "พิกัดรถยนต์ (รถเก่าแลกรถใหม่)",
-        "date": "30 พฤศจิกายน – 5 ธันวาคม 2569",
+        "categoryLabel": "พิกัดรถยนต์ (EV นำเข้า)",
+        "date": "7 ธันวาคม 2569",
         "image": "img/auto.jpg",
-        "posterTopLine": "รถเก่าแลกใหม่ช่วยไทยพลัส",
-        "posterBottomLine": "รัฐ 40,000 + ค่ายรถ 40,000 บาท",
-        "posterBadgeText": "ลด 80,000 บ.",
-        "title": "สรรพสามิตชงเกณฑ์ \"รถเก่าแลกใหม่ช่วยไทยพลัส\" เป้า 150,000 คัน รัฐลด 40,000 บาท ค่ายรถสมทบอีก 40,000 บาท คลังเตรียมเสนอ ครม. 8 ธ.ค.",
-        "summary": "30 พ.ย. 2569 อธิบดีกรมสรรพสามิตเผยว่ากรมฯ ส่งรายละเอียดหลักเกณฑ์โครงการรถเก่าแลกใหม่ให้คณะกรรมการกลั่นกรองเงินกู้ 400,000 ล้านบาทพิจารณาแล้ว (ประชุม 3 ธ.ค.) และเมื่อ 4 ธ.ค. ได้ชี้แจงเงื่อนไขโครงการ ซึ่งกระทรวงการคลังจะเสนอ ครม. วันอังคารที่ 8 ธ.ค. 2569",
+        "posterTopLine": "ภาษี EV นำเข้า 35% เริ่ม 1 ม.ค. 70",
+        "posterBottomLine": "ผู้ซื้อเร่งจองก่อนราคาขึ้น",
+        "posterBadgeText": "35%",
+        "title": "Bloomberg ชี้ภาษีสรรพสามิตรถ EV นำเข้า 35% ที่มีผล 1 ม.ค. ทำผู้บริโภคไทยเร่งซื้อก่อนราคาขึ้น ค่ายรถเผยยอดจองช่วง Motor Expo พุ่ง",
+        "summary": "The Star เผยแพร่รายงานของ Bloomberg (7 ธ.ค. 2569) ว่ารถยนต์ไฟฟ้านำเข้าทั้งคันจะเสียภาษีสรรพสามิต 35% ตั้งแต่ 1 ม.ค. จากปัจจุบันที่รุ่นไฟฟ้าแบตเตอรี่เสีย 10% โดยอัตราจะลดลงสำหรับค่ายรถที่ใช้ชิ้นส่วนผลิตในประเทศ แต่รัฐบาลยังไม่ได้ระบุเกณฑ์ที่ชัดเจน",
         "bullets": [
-          "เป้าหมาย 150,000 คัน รัฐให้ส่วนลด 40,000 บาท/คัน และผู้ผลิตสมทบอีก 40,000 บาท วงเงิน 6,000 ล้านบาท รถใหม่ต้องเป็นกระบะหรือ PPV ที่ใช้ดีเซล B20 ได้ หรือกระบะไฟฟ้า",
-          "รถเก่าต้องอายุ 15 ปีขึ้นไป (จดทะเบียนปี 2549 หรือก่อนหน้า) มาตรฐาน Euro 1–3 ยังวิ่งได้ เสียภาษีถูกต้อง และต้องถูกทำลายถาวร เจ้าของได้ค่าซากเพิ่ม 5,000–25,000 บาทตามการประเมินของผู้รับซาก",
-          "ลงทะเบียนผ่านดีลเลอร์ที่เชื่อมระบบหลังบ้านกับกรมสรรพสามิต กรมการขนส่งทางบก ผู้ผลิต และสถาบันการเงิน ใช้เงินกู้ตาม พ.ร.ก. เบิกจ่ายภายใน 30 ก.ย. 2570 (ตัวเลขทั้งหมดยังรอ ครม. อนุมัติ)"
+          "ยอดขายรถในประเทศเดือนตุลาคมเพิ่มขึ้น 8.7% จากปีก่อน (สภาอุตสาหกรรมแห่งประเทศไทย) ยอดขายรถยนต์นั่งไฟฟ้าแบตเตอรี่เพิ่มเกือบเท่าตัว ขณะที่รถยนต์นั่งเครื่องยนต์สันดาปลดลง 38%",
+          "Xpeng ระบุยอดจองที่โชว์รูมเดือนที่ผ่านมาเกินเป้า 200 คัน และยอดสั่งซื้อในงาน Motor Expo อาจถึง 3,000 คัน จากราว 2,000 คันปีก่อน ส่วน Lepas ขายรุ่นท็อปราคา 799,900 บาทได้ 1,600 คัน",
+          "BRG Group รายงานจำนวนลูกค้าที่เร่งซื้อก่อนภาษีขึ้นเพิ่มขึ้น 30% จากปีก่อน"
         ],
         "sources": [
           {
-            "name": "โพสต์ทูเดย์",
-            "url": "https://www.posttoday.com/smart-life/752738"
-          },
-          {
-            "name": "ไทยพับลิก้า",
-            "url": "https://thaipublica.org/2026/12/chuay-thai-plus-ev-motorcycle-vehicle-trade-in-registration/"
+            "name": "The Star (Bloomberg)",
+            "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise"
           }
         ]
       },
       {
-        "id": "art-ev-motorcycle-plus-1204",
+        "id": "art-chuaythai-plus-1208",
         "isHero": false,
         "categories": [
+          "auto",
           "motorcycle"
         ],
-        "categoryLabel": "พิกัดรถจักรยานยนต์ (EV)",
-        "date": "1 – 5 ธันวาคม 2569",
+        "categoryLabel": "พิกัดรถยนต์ & รถจักรยานยนต์ (ช่วยไทยพลัส)",
+        "date": "8 ธันวาคม 2569",
         "image": "img/auto.jpg",
-        "posterTopLine": "มอเตอร์ไซค์ไฟฟ้าช่วยไทยพลัส",
-        "posterBottomLine": "อุดหนุนคันละ 17,000 บาท",
-        "posterBadgeText": "17,000 บ./คัน",
-        "title": "\"มอเตอร์ไซค์ช่วยไทยพลัส\" อุดหนุนจักรยานยนต์ไฟฟ้าผลิตในประเทศคันละ 17,000 บาท เป้า 400,000 คัน เริ่มเฟสแรก 200,000 คัน",
-        "summary": "หนึ่งใน 3 มาตรการยานยนต์ \"ช่วยไทยพลัส\" ที่กระทรวงการคลังโดยกรมสรรพสามิตร่วมกับผู้ผลิตเตรียมไว้ (แนวหน้า 1 ธ.ค.) และชี้แจงเงื่อนไขเมื่อ 4 ธ.ค. 2569 (ไทยพับลิก้า) โดยไม่ต้องนำรถเก่ามาแลก ใช้เป็นส่วนลดเงินสดหรือเงินดาวน์ได้ สิทธิ์ 1 คนต่อ 1 สิทธิ์",
+        "posterTopLine": "ช่วยไทยพลัส ยังไม่เข้า ครม. 8 ธ.ค.",
+        "posterBottomLine": "ยืนยันหลักการเดิมทั้ง 3 โครงการ",
+        "posterBadgeText": "12,800 ล้าน",
+        "title": "3 โครงการ \"ช่วยไทยพลัส\" ยังไม่เข้า ครม. 8 ธ.ค. ยืนยันหลักการเดิม รถเก่าแลกใหม่ลด 80,000 บาท มอเตอร์ไซค์ไฟฟ้า 17,000 บาท/คัน",
+        "summary": "ฐานเศรษฐกิจรายงาน (8 ธ.ค. 2569) ว่าที่ประชุม ครม. วันที่ 8 ธ.ค. ยังไม่ได้พิจารณา 3 โครงการเงินกู้ด้านยานยนต์ เนื่องจากรัฐมนตรีส่วนใหญ่อยู่ในช่วงอภิปรายไม่ไว้วางใจ และอยู่ระหว่างส่งหนังสือเวียนขอความเห็นจากหน่วยงาน ขณะที่หลักการของโครงการยังคงเดิม",
         "bullets": [
-          "อุดหนุน 17,000 บาท/คัน เป้าหมาย 400,000 คัน เริ่ม 200,000 คันแรก วงเงิน 6,800 ล้านบาทเมื่อครบเป้า (3,400 ล้านบาทสำหรับเฟสแรก)",
-          "รถต้องเป็นไฟฟ้า 100% ผลิตในประเทศ ใหม่ไม่เคยจดทะเบียน ใช้แบตเตอรี่ลิเธียมไอออน อย่างน้อย 48V และ 3 kWh วิ่งได้อย่างน้อย 75 กม./การชาร์จ",
-          "แนวหน้ารายงานว่ารถที่เข้าร่วมต้องผลิตในไทยภายใต้มาตรการ EV 3.0 และ EV 3.5 และสถาบันการเงินจะช่วยด้านสินเชื่อ"
+          "รถเก่าแลกใหม่: รัฐและค่ายรถจ่ายฝ่ายละ 40,000 บาท รวม 80,000 บาท/คัน บวกมูลค่าซากราว 5,000–25,000 บาท รวมสิทธิประโยชน์เฉลี่ยราว 100,000 บาท/คัน กรอบ 150,000 คัน (ข่าวระบุรถกระบะรองรับ B20 ได้เพียง 51%)",
+          "มอเตอร์ไซค์ไฟฟ้าผลิตในประเทศ: อุดหนุน 17,000 บาท/คัน กรอบ 200,000–400,000 คัน ซื้อเงินสดใช้เป็นส่วนลด ผ่อนใช้ลดเงินดาวน์ ส่วนโครงการเปลี่ยนอะไหล่ให้รถเดิมรองรับ B20 ยังไม่ระบุวงเงิน",
+          "ทั้ง 3 โครงการใช้เงินรวม 12,800 ล้านบาท จาก พ.ร.ก.กู้เงิน 200,000 ล้านบาท กรอบสิทธิไม่ใช่เป้าบังคับ กู้ตามจำนวนผู้ใช้สิทธิจริง"
         ],
         "sources": [
           {
-            "name": "ไทยพับลิก้า",
-            "url": "https://thaipublica.org/2026/12/chuay-thai-plus-ev-motorcycle-vehicle-trade-in-registration/"
-          },
-          {
-            "name": "แนวหน้า",
-            "url": "https://www.naewna.com/n/top-stories/215550/"
+            "name": "ฐานเศรษฐกิจ",
+            "url": "https://www.thansettakij.com/economy/675486"
           }
         ]
       },
       {
-        "id": "art-oil-structure-1130-1203",
+        "id": "art-diesel-tax-debate-1209",
+        "isHero": false,
+        "categories": [
+          "oil"
+        ],
+        "categoryLabel": "พิกัดน้ำมัน (ข้อเสนอลดภาษีดีเซล)",
+        "date": "9 ธันวาคม 2569",
+        "image": "img/oil.jpg",
+        "posterTopLine": "พลังงานโต้ข้อเสนอลดภาษีดีเซล",
+        "posterBottomLine": "ชี้รัฐสูญรายได้ราว 1.05 แสนล้าน",
+        "posterBadgeText": "-1.05 แสนล้าน",
+        "title": "กระทรวงพลังงานโต้ข้อเสนอ \"กรณ์\" ลดภาษีสรรพสามิตดีเซลควบภาษีลาภลอย ชี้รัฐสูญรายได้ราว 1.05 แสนล้านบาท ยันโครงสร้างปัจจุบันถูกกว่า",
+        "summary": "ไทยรัฐออนไลน์และฐานเศรษฐกิจรายงาน (9 ธ.ค. 2569) ว่ากระทรวงพลังงานชี้แจงตอบข้อเสนอของนายกรณ์ จาติกวณิช ที่ให้ลดภาษีสรรพสามิตดีเซลควบคู่การเก็บภาษีลาภลอย (Windfall Tax) จากโรงกลั่น โดยยืนยันว่าราคาตามโครงสร้างปัจจุบันถูกกว่าข้อเสนอ",
+        "bullets": [
+          "ข้อเสนอประมาณราคาดีเซลเฉลี่ย 34.55 บาท/ลิตร และทำให้รัฐสูญรายได้ภาษีราว 1.05 แสนล้านบาท (ตามตัวเลขของผู้เสนอเอง) ขณะที่ราคาดีเซล B7 ไม่รวมภาษีตามโครงสร้างปัจจุบันเฉลี่ยราว 32.11 บาท/ลิตร (31 มี.ค. – 8 ธ.ค. 2569)",
+          "กระทรวงพลังงานระบุเรียกคืนผลประโยชน์ส่วนเกินจากโรงกลั่นแล้ว 9 รอบ รวม 35,242 ล้านบาท นำเข้ากองทุนน้ำมันเชื้อเพลิง และลดภาษีสรรพสามิต B20/E20 ให้ราคาต่ำกว่าน้ำมันหลักราว 8–10 บาท/ลิตร",
+          "ยกบทเรียนปี 2554 ที่ ครม. เห็นชอบลดภาษีสรรพสามิตดีเซลจาก 5.31 เหลือ 0.005 บาท/ลิตร (มีผล 21 เม.ย. – 30 ก.ย. 2554)"
+        ],
+        "sources": [
+          {
+            "name": "ไทยรัฐออนไลน์",
+            "url": "https://www.thairath.co.th/news/politic/2977188"
+          },
+          {
+            "name": "ฐานเศรษฐกิจ",
+            "url": "https://www.thansettakij.com/economy/energy/675540"
+          }
+        ]
+      },
+      {
+        "id": "art-oil-structure-1209-1211",
         "isHero": false,
         "categories": [
           "oil"
         ],
         "categoryLabel": "พิกัดน้ำมันและผลิตภัณฑ์น้ำมัน",
-        "date": "30 พฤศจิกายน & 3 ธันวาคม 2569",
+        "date": "9 & 11 ธันวาคม 2569",
         "image": "img/oil.jpg",
-        "posterTopLine": "โครงสร้างราคาน้ำมัน 30 พ.ย. & 3 ธ.ค.",
+        "posterTopLine": "โครงสร้างราคาน้ำมัน 9 & 11 ธ.ค.",
         "posterBottomLine": "ภาษีสรรพสามิตคงเดิม กองทุนฯ ยังติดลบ",
-        "posterBadgeText": "-109,394 ล้าน",
-        "title": "โครงสร้างราคาน้ำมัน 30 พ.ย. – 3 ธ.ค. 69: ภาษีสรรพสามิตคงเดิม ดีเซล 6.92 บาท/ลิตร ราคาหน้าโรงกลั่นดีเซลขยับเป็น 30.52 บาท กองทุนน้ำมันติดลบ 109,394 ล้านบาท",
-        "summary": "ฐานเศรษฐกิจเปิดโครงสร้างราคาน้ำมันวันที่ 30 พ.ย. และ 3 ธ.ค. 2569 อัตราภาษีสรรพสามิตทุกชนิดไม่เปลี่ยนแปลง โดย E20 และ B20 ยังอยู่ในอัตราต่ำตามมาตรการลดภาษี ขณะที่ราคาหน้าโรงกลั่นปรับเพิ่มขึ้นระหว่างสัปดาห์",
+        "posterBadgeText": "-109,670 ล้าน",
+        "title": "โครงสร้างราคาน้ำมัน 9–11 ธ.ค. 69: ภาษีสรรพสามิตคงเดิม ดีเซล 6.92 บาท/ลิตร ราคาหน้าโรงกลั่นดีเซล 28.13 บาท กองทุนน้ำมันติดลบ 109,670 ล้านบาท",
+        "summary": "ฐานเศรษฐกิจเปิดโครงสร้างราคาน้ำมันจากสำนักงานนโยบายและแผนพลังงาน (สนพ.) วันที่ 9 และ 11 ธ.ค. 2569 อัตราภาษีสรรพสามิตทุกชนิดไม่เปลี่ยนแปลง โดย E20 และ B20 ยังอยู่ในอัตราต่ำตามมาตรการลดภาษี",
         "bullets": [
           "ภาษีสรรพสามิตต่อลิตร: เบนซิน 95 7.50 บาท, แก๊สโซฮอล์ 95/91 6.75 บาท, E85 1.125 บาท, ดีเซล 6.92 บาท, E20 0.358 บาท และ B20 0.431 บาท (เท่ากันทั้งสองวัน)",
-          "ราคาหน้าโรงกลั่นดีเซลเพิ่มจาก 30.0402 บาท (30 พ.ย.) เป็น 30.5245 บาท/ลิตร (3 ธ.ค.) และเบนซิน 95 จาก 20.3845 เป็น 21.7682 บาท/ลิตร",
-          "ฐานะกองทุนน้ำมันเชื้อเพลิง ณ 29 พ.ย. 2569 ติดลบ 109,394 ล้านบาท (บัญชีน้ำมัน -66,047 ล้านบาท, LPG -43,347 ล้านบาท) จากติดลบ 109,481 ล้านบาท ณ 22 พ.ย."
+          "ราคาหน้าโรงกลั่นดีเซล 28.13 บาท/ลิตร (9 ธ.ค.) และราคาหน้าโรงกลั่นเบนซิน–ดีเซลอยู่ที่ 21.65–27.78 บาท/ลิตร (11 ธ.ค.)",
+          "ณ 11 ธ.ค. เบนซิน 95 เก็บเข้ากองทุนฯ 10.87 บาท/ลิตร ดีเซลได้รับชดเชย 1.22 บาท/ลิตร ฐานะกองทุนน้ำมันเชื้อเพลิงติดลบรวม 109,670 ล้านบาท ณ 6 ธ.ค. 2569"
         ],
         "sources": [
           {
-            "name": "ฐานเศรษฐกิจ (30 พ.ย.)",
-            "url": "https://www.thansettakij.com/economy/energy/674919"
+            "name": "ฐานเศรษฐกิจ (9 ธ.ค.)",
+            "url": "https://www.thansettakij.com/economy/675558"
           },
           {
-            "name": "ฐานเศรษฐกิจ (3 ธ.ค.)",
-            "url": "https://www.thansettakij.com/economy/energy/675170"
+            "name": "ฐานเศรษฐกิจ (11 ธ.ค.)",
+            "url": "https://www.thansettakij.com/economy/675687"
           }
         ]
       }
@@ -844,6 +815,157 @@
     // ---------- News archive (previous weekly editions; newest first) ----------
     // Each weekly update: move the outgoing week's ARTICLES into the top of ARCHIVE (no images needed).
     const ARCHIVE = [
+      {
+        "edition": "2569-11-30",
+        "label": "ฉบับ 30 พ.ย. – 6 ธ.ค. 2569",
+        "week": "49/2569",
+        "range": "30 พฤศจิกายน – 6 ธันวาคม 2569",
+        "articles": [
+          {
+            "id": "w2569-1130-art-sakaeo-cig-seizure-1203",
+            "categories": [
+              "tobacco",
+              "enforcement"
+            ],
+            "categoryLabel": "พิกัดยาสูบ & การปราบปราม",
+            "date": "3 – 6 ธันวาคม 2569",
+            "title": "สรรพสามิต–ทหาร–ตชด. ไล่ล่าขบวนขนบุหรี่เถื่อนชายแดนสระแก้ว ยึดบุหรี่ต่างประเทศไม่เสียภาษี 308,320 ซอง พร้อมรถขนส่ง 4 คัน",
+            "summary": "เดลินิวส์และผู้จัดการออนไลน์รายงาน (6 ธ.ค. 2569) ว่าสำนักงานสรรพสามิตพื้นที่สระแก้ว สาขาอรัญประเทศ ร่วมกับสำนักงานสรรพสามิตภาคที่ 2, ตชด.125 และหน่วยเฉพาะกิจตาพระยา ขยายผลจากสายข่าวว่ามีขบวนการลักลอบเก็บยาสูบไม่เสียภาษีไว้ในบ้านเช่าหลังหนึ่งที่ ต.ตาพระยา อ.ตาพระยา จ.สระแก้ว",
+            "bullets": [
+              "ราว 00.05 น. ของ 3 ธ.ค. 2569 เจ้าหน้าที่พยายามเรียกตรวจรถกระบะ 2 คันแต่ขับหลบหนี คันหนึ่งเสียหลักลงข้างทาง จากนั้นราว 02.00 น. พบผู้ต้องสงสัยขับรถบรรทุกเข้าบ้านเป้าหมาย",
+              "ศาลจังหวัดสระแก้วออกหมายค้น ค.171/2569 ลงวันที่ 4 ธ.ค. 2569 ตรวจค้นพบบุหรี่ต่างประเทศไม่เสียภาษีรวม 308,320 ซอง (4 ยี่ห้อ) และยึดรถ 6 ล้อ 1 คัน กับรถกระบะ 3 คัน ข่าวไม่ระบุมูลค่าของกลางหรือค่าปรับ",
+              "ผู้ต้องหาชาย อายุ 41 ปี ชาวกำแพงเพชร รับว่าเป็นของตนเพื่อส่งลูกค้า แจ้งข้อหาตาม พ.ร.บ.ภาษีสรรพสามิต พ.ศ. 2560 มาตรา 203 (มีไว้ในครอบครองซึ่งสินค้าที่ไม่เสียภาษี) และมาตรา 204 (มีไว้เพื่อขาย) ส่ง สภ.ตาพระยา ดำเนินคดี"
+            ],
+            "sources": [
+              {
+                "name": "เดลินิวส์",
+                "url": "https://www.dailynews.co.th/news/6417627/"
+              },
+              {
+                "name": "ผู้จัดการออนไลน์",
+                "url": "https://mgronline.com/local/detail/9690000115717"
+              }
+            ]
+          },
+          {
+            "id": "w2569-1130-art-tobacco-single-rate-1201",
+            "categories": [
+              "tobacco"
+            ],
+            "categoryLabel": "พิกัดยาสูบ (โครงสร้างภาษี)",
+            "date": "1 ธันวาคม 2569",
+            "title": "ผู้เชี่ยวชาญ–นักวิชาการหนุนภาษีบุหรี่อัตราเดียว จี้รัฐเร่งปฏิรูปปิดช่องบุหรี่ราคาถูก คลังจัดเป็น Quick Big Win ให้เสร็จภายใน ม.ค. 2570",
+            "summary": "ผู้จัดการออนไลน์รวบรวมข้อเสนอของผู้เชี่ยวชาญด้านสุขภาพและนักวิชาการที่ต้องการให้เปลี่ยนโครงสร้างภาษีสรรพสามิตบุหรี่แบบ 2 อัตราเป็นอัตราเดียว โดยระบุว่าระบบปัจจุบันทำให้ผู้สูบเปลี่ยนไปใช้บุหรี่ราคาถูกแทนการเลิกหรือลดการสูบ และประเด็นนี้ยืดเยื้อมาเกือบ 10 ปี",
+            "bullets": [
+              "ข่าวระบุว่ากระทรวงการคลังกำหนดการปฏิรูปนี้เป็น \"Quick Big Win\" ให้แล้วเสร็จภายในเดือนมกราคม 2570 ขณะที่ ศ.นพ.ประกิต วาทีสาธกกิจ ส่งจดหมายเปิดผนึกลงวันที่ 16 พ.ย. 2569 ถึงนายกรัฐมนตรี",
+              "นักวิชาการอ้างผลสำรวจสำนักงานสถิติแห่งชาติปี 2564 เทียบ 2567: ผู้สูบยาเส้นเพิ่มจากราว 5.6 ล้านเป็น 7.5 ล้านคน ขณะที่ผู้สูบทั้งหมดลดเล็กน้อยจากราว 9.9 ล้านเป็น 9.8 ล้านคน",
+              "นักวิชาการชี้ว่าระบบ 2 อัตราจูงใจให้ผู้ผลิตตั้งราคาไม่เกิน 72 บาท/ซองเพื่อเสียอัตราต่ำ และอ้างแนวทาง WHO และธนาคารโลกที่สนับสนุนโครงสร้างภาษีแบบเรียบง่ายอัตราเดียว ควบคู่การปราบปรามการลักลอบ"
+            ],
+            "sources": [
+              {
+                "name": "ผู้จัดการออนไลน์",
+                "url": "https://mgronline.com/politics/detail/9690000114152"
+              }
+            ]
+          },
+          {
+            "id": "w2569-1130-art-balance-plan-1204",
+            "categories": [
+              "revenue"
+            ],
+            "categoryLabel": "ผลการจัดเก็บรายได้ & นโยบาย",
+            "date": "4 ธันวาคม 2569",
+            "title": "สรรพสามิตตั้งเป้ารายได้ปีงบ 2570 ที่ 611,220 ล้านบาท เปิดแผนยุทธศาสตร์ BALANCE 5 ปี ลุยภาษีรถยนต์–แบตเตอรี่–ความเค็ม",
+            "summary": "นายพรชัย ฐีระเวช อธิบดีกรมสรรพสามิต เปิดแผนยุทธศาสตร์ BALANCE ปี 2570–2574 ในเวที \"EXCISE STRATEGY DEMO DAY\" ตั้งเป้าจัดเก็บรายได้ปีงบประมาณ 2570 ที่ 611,220 ล้านบาท ท่ามกลางแรงกดดันจากความขัดแย้งในตะวันออกกลางและการลดภาษีน้ำมันเพื่อบรรเทาค่าครองชีพ",
+            "bullets": [
+              "แผน BALANCE มี 5 หลักการ (well-being, transparency, fairness, precision, simplicity) และ 5 ยุทธศาสตร์: Balanced & Adaptive Tax Policy, Learning & Adaptable People, Next-generation Technology, Compliance และ Excellence Operating System",
+              "ภาษีรถ BEV/REEV นำเข้าโครงสร้างใหม่มีผล 1 ม.ค. 2570 ส่วนที่อยู่ระหว่างศึกษา ได้แก่ ส่งเสริมจักรยานยนต์ไฟฟ้า, รถเก่าแลกกระบะใหม่, ระบบติดตามและโครงสร้างภาษีแบตเตอรี่, ภาษีบุหรี่อัตราเดียว และภาษีความเค็ม",
+              "ปรับการปราบปรามเป็นเชิงรุกบนฐานข้อมูลทั้งต้นน้ำ–กลางน้ำ–ปลายน้ำ และเสนอย้ายจุดจัดเก็บภาษีน้ำมันจากโรงกลั่นไปคลังน้ำมันปลายทาง (อยู่ระหว่างรับฟังความเห็น) พร้อมฐานข้อมูลดิจิทัลกลางแทนเอกสารกระดาษ"
+            ],
+            "sources": [
+              {
+                "name": "ฐานเศรษฐกิจ",
+                "url": "https://www.thansettakij.com/economy/675259"
+              }
+            ]
+          },
+          {
+            "id": "w2569-1130-art-trade-in-plus-1204",
+            "categories": [
+              "auto"
+            ],
+            "categoryLabel": "พิกัดรถยนต์ (รถเก่าแลกรถใหม่)",
+            "date": "30 พฤศจิกายน – 5 ธันวาคม 2569",
+            "title": "สรรพสามิตชงเกณฑ์ \"รถเก่าแลกใหม่ช่วยไทยพลัส\" เป้า 150,000 คัน รัฐลด 40,000 บาท ค่ายรถสมทบอีก 40,000 บาท คลังเตรียมเสนอ ครม. 8 ธ.ค.",
+            "summary": "30 พ.ย. 2569 อธิบดีกรมสรรพสามิตเผยว่ากรมฯ ส่งรายละเอียดหลักเกณฑ์โครงการรถเก่าแลกใหม่ให้คณะกรรมการกลั่นกรองเงินกู้ 400,000 ล้านบาทพิจารณาแล้ว (ประชุม 3 ธ.ค.) และเมื่อ 4 ธ.ค. ได้ชี้แจงเงื่อนไขโครงการ ซึ่งกระทรวงการคลังจะเสนอ ครม. วันอังคารที่ 8 ธ.ค. 2569",
+            "bullets": [
+              "เป้าหมาย 150,000 คัน รัฐให้ส่วนลด 40,000 บาท/คัน และผู้ผลิตสมทบอีก 40,000 บาท วงเงิน 6,000 ล้านบาท รถใหม่ต้องเป็นกระบะหรือ PPV ที่ใช้ดีเซล B20 ได้ หรือกระบะไฟฟ้า",
+              "รถเก่าต้องอายุ 15 ปีขึ้นไป (จดทะเบียนปี 2549 หรือก่อนหน้า) มาตรฐาน Euro 1–3 ยังวิ่งได้ เสียภาษีถูกต้อง และต้องถูกทำลายถาวร เจ้าของได้ค่าซากเพิ่ม 5,000–25,000 บาทตามการประเมินของผู้รับซาก",
+              "ลงทะเบียนผ่านดีลเลอร์ที่เชื่อมระบบหลังบ้านกับกรมสรรพสามิต กรมการขนส่งทางบก ผู้ผลิต และสถาบันการเงิน ใช้เงินกู้ตาม พ.ร.ก. เบิกจ่ายภายใน 30 ก.ย. 2570 (ตัวเลขทั้งหมดยังรอ ครม. อนุมัติ)"
+            ],
+            "sources": [
+              {
+                "name": "โพสต์ทูเดย์",
+                "url": "https://www.posttoday.com/smart-life/752738"
+              },
+              {
+                "name": "ไทยพับลิก้า",
+                "url": "https://thaipublica.org/2026/12/chuay-thai-plus-ev-motorcycle-vehicle-trade-in-registration/"
+              }
+            ]
+          },
+          {
+            "id": "w2569-1130-art-ev-motorcycle-plus-1204",
+            "categories": [
+              "motorcycle"
+            ],
+            "categoryLabel": "พิกัดรถจักรยานยนต์ (EV)",
+            "date": "1 – 5 ธันวาคม 2569",
+            "title": "\"มอเตอร์ไซค์ช่วยไทยพลัส\" อุดหนุนจักรยานยนต์ไฟฟ้าผลิตในประเทศคันละ 17,000 บาท เป้า 400,000 คัน เริ่มเฟสแรก 200,000 คัน",
+            "summary": "หนึ่งใน 3 มาตรการยานยนต์ \"ช่วยไทยพลัส\" ที่กระทรวงการคลังโดยกรมสรรพสามิตร่วมกับผู้ผลิตเตรียมไว้ (แนวหน้า 1 ธ.ค.) และชี้แจงเงื่อนไขเมื่อ 4 ธ.ค. 2569 (ไทยพับลิก้า) โดยไม่ต้องนำรถเก่ามาแลก ใช้เป็นส่วนลดเงินสดหรือเงินดาวน์ได้ สิทธิ์ 1 คนต่อ 1 สิทธิ์",
+            "bullets": [
+              "อุดหนุน 17,000 บาท/คัน เป้าหมาย 400,000 คัน เริ่ม 200,000 คันแรก วงเงิน 6,800 ล้านบาทเมื่อครบเป้า (3,400 ล้านบาทสำหรับเฟสแรก)",
+              "รถต้องเป็นไฟฟ้า 100% ผลิตในประเทศ ใหม่ไม่เคยจดทะเบียน ใช้แบตเตอรี่ลิเธียมไอออน อย่างน้อย 48V และ 3 kWh วิ่งได้อย่างน้อย 75 กม./การชาร์จ",
+              "แนวหน้ารายงานว่ารถที่เข้าร่วมต้องผลิตในไทยภายใต้มาตรการ EV 3.0 และ EV 3.5 และสถาบันการเงินจะช่วยด้านสินเชื่อ"
+            ],
+            "sources": [
+              {
+                "name": "ไทยพับลิก้า",
+                "url": "https://thaipublica.org/2026/12/chuay-thai-plus-ev-motorcycle-vehicle-trade-in-registration/"
+              },
+              {
+                "name": "แนวหน้า",
+                "url": "https://www.naewna.com/n/top-stories/215550/"
+              }
+            ]
+          },
+          {
+            "id": "w2569-1130-art-oil-structure-1130-1203",
+            "categories": [
+              "oil"
+            ],
+            "categoryLabel": "พิกัดน้ำมันและผลิตภัณฑ์น้ำมัน",
+            "date": "30 พฤศจิกายน & 3 ธันวาคม 2569",
+            "title": "โครงสร้างราคาน้ำมัน 30 พ.ย. – 3 ธ.ค. 69: ภาษีสรรพสามิตคงเดิม ดีเซล 6.92 บาท/ลิตร ราคาหน้าโรงกลั่นดีเซลขยับเป็น 30.52 บาท กองทุนน้ำมันติดลบ 109,394 ล้านบาท",
+            "summary": "ฐานเศรษฐกิจเปิดโครงสร้างราคาน้ำมันวันที่ 30 พ.ย. และ 3 ธ.ค. 2569 อัตราภาษีสรรพสามิตทุกชนิดไม่เปลี่ยนแปลง โดย E20 และ B20 ยังอยู่ในอัตราต่ำตามมาตรการลดภาษี ขณะที่ราคาหน้าโรงกลั่นปรับเพิ่มขึ้นระหว่างสัปดาห์",
+            "bullets": [
+              "ภาษีสรรพสามิตต่อลิตร: เบนซิน 95 7.50 บาท, แก๊สโซฮอล์ 95/91 6.75 บาท, E85 1.125 บาท, ดีเซล 6.92 บาท, E20 0.358 บาท และ B20 0.431 บาท (เท่ากันทั้งสองวัน)",
+              "ราคาหน้าโรงกลั่นดีเซลเพิ่มจาก 30.0402 บาท (30 พ.ย.) เป็น 30.5245 บาท/ลิตร (3 ธ.ค.) และเบนซิน 95 จาก 20.3845 เป็น 21.7682 บาท/ลิตร",
+              "ฐานะกองทุนน้ำมันเชื้อเพลิง ณ 29 พ.ย. 2569 ติดลบ 109,394 ล้านบาท (บัญชีน้ำมัน -66,047 ล้านบาท, LPG -43,347 ล้านบาท) จากติดลบ 109,481 ล้านบาท ณ 22 พ.ย."
+            ],
+            "sources": [
+              {
+                "name": "ฐานเศรษฐกิจ (30 พ.ย.)",
+                "url": "https://www.thansettakij.com/economy/energy/674919"
+              },
+              {
+                "name": "ฐานเศรษฐกิจ (3 ธ.ค.)",
+                "url": "https://www.thansettakij.com/economy/energy/675170"
+              }
+            ]
+          }
+        ]
+      },
       {
         "edition": "2569-11-23",
         "label": "ฉบับ 23 – 29 พ.ย. 2569",
@@ -1788,7 +1910,7 @@
       }
     ];
 
-    const CURRENT_EDITION = { edition: "current", label: "ฉบับล่าสุด 30 พ.ย. – 6 ธ.ค. 2569", week: "49/2569", range: "30 พฤศจิกายน – 6 ธันวาคม 2569", articles: null };
+    const CURRENT_EDITION = { edition: "current", label: "ฉบับล่าสุด 7 – 13 ธ.ค. 2569", week: "50/2569", range: "7 – 13 ธันวาคม 2569", articles: null };
     const ARCHIVE_CATS = [
       ["oil", "น้ำมัน"], ["tobacco", "ยาสูบ"], ["liquor", "สุรา/สถานบริการ"], ["beer", "เบียร์"], ["drinks", "เครื่องดื่ม"],
       ["auto", "รถยนต์"], ["motorcycle", "รถจักรยานยนต์"], ["battery", "แบตเตอรี่"], ["ethanol", "เอทานอล"],
@@ -1929,7 +2051,7 @@
 
       if (currentCategory === "zero") {
         heroContainer.innerHTML = "";
-        gridTitle.innerHTML = `<span class="w-1.5 h-6 rounded-full bg-slate-400 inline-block"></span><span>หมวดสินค้าที่ไม่มีรายงานข่าวในรอบสัปดาห์นี้ (30 พ.ย. – 6 ธ.ค. 2569)</span>`;
+        gridTitle.innerHTML = `<span class="w-1.5 h-6 rounded-full bg-slate-400 inline-block"></span><span>หมวดสินค้าที่ไม่มีรายงานข่าวในรอบสัปดาห์นี้ (7 – 13 ธ.ค. 2569)</span>`;
         countBadge.textContent = "0 ข่าว (คัดกรองออกตามเกณฑ์)";
         gridContainer.innerHTML = `
           <div class="col-span-full bg-white rounded-2xl p-8 border border-slate-200 text-center space-y-3">
@@ -1938,7 +2060,7 @@
                 <path stroke-linecap="round" stroke-linejoin="round" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
               </svg>
             </div>
-            <h3 class="font-heading text-lg font-bold text-slate-800">พิกัดสุรา, เบียร์, เครื่องดื่ม, แบตเตอรี่, เอทานอล และน้ำหอม ไม่มีข่าวเฉพาะเจาะจงในสัปดาห์นี้</h3>
+            <h3 class="font-heading text-lg font-bold text-slate-800">พิกัดสุรา, เบียร์, เครื่องดื่ม, แบตเตอรี่, เอทานอล, น้ำหอม และรายได้ ไม่มีข่าวเฉพาะเจาะจงในสัปดาห์นี้</h3>
             <p class="text-sm text-slate-600 max-w-xl mx-auto">
               ตามเกณฑ์ของ Excise Weekly Insight Update หมวดสินค้าใดที่ไม่มีความเคลื่อนไหวหรือข่าวจากสำนักข่าวในรอบสัปดาห์จะไม่นำมาสรุปเนื้อหาย่อย แต่บันทึกไว้ในสถิติว่าเป็นกลุ่มพิกัดที่มีข่าวน้อยที่สุด (0 ข่าว)
             </p>
@@ -2246,8 +2368,8 @@
           datasets: [
             {
               label: "จำนวนข่าวที่ตรวจสอบแล้วในรอบสัปดาห์",
-              data: [2, 1, 1, 0, 0, 0, 1, 0, 0, 0, 1, 1],
-              backgroundColor: ["#F26522", "#F26522", "#F26522", "#CBD5E1", "#CBD5E1", "#CBD5E1", "#F26522", "#CBD5E1", "#CBD5E1", "#CBD5E1", "#F26522", "#F26522"],
+              data: [2, 2, 2, 0, 0, 0, 1, 0, 0, 0, 1, 0],
+              backgroundColor: ["#F26522", "#F26522", "#F26522", "#CBD5E1", "#CBD5E1", "#CBD5E1", "#F26522", "#CBD5E1", "#CBD5E1", "#CBD5E1", "#F26522", "#CBD5E1"],
               borderRadius: 6,
               barPercentage: 0.68
             }
@@ -2294,14 +2416,14 @@
     // Copy Executive Summary to Clipboard
     function copyExecutiveSummary() {
       const summaryText = [
-        "Excise Weekly Insight Update สัปดาห์ที่ 49/2569 (รอบวันที่ 30 พฤศจิกายน – 6 ธันวาคม 2569)",
-        "1. ยาสูบ/ปราบปราม: 3–4 ธ.ค. 69 สรรพสามิตสระแก้ว–ตชด.–ทหาร ยึดบุหรี่ต่างประเทศไม่เสียภาษี 308,320 ซอง พร้อมรถ 4 คัน ที่ อ.ตาพระยา [อ้างอิง: เดลินิวส์, ผู้จัดการออนไลน์]",
-        "2. ยาสูบ: 1 ธ.ค. 69 นักวิชาการหนุนภาษีบุหรี่อัตราเดียว ผู้สูบยาเส้นเพิ่มเป็น 7.5 ล้านคน คลังตั้งเป้าเสร็จ ม.ค. 2570 [อ้างอิง: ผู้จัดการออนไลน์]",
-        "3. รายได้/นโยบาย: 4 ธ.ค. 69 แผน BALANCE 2570–2574 เป้ารายได้ปีงบ 70 ที่ 611,220 ล้านบาท ศึกษาภาษีแบตเตอรี่–ความเค็ม–บุหรี่อัตราเดียว [อ้างอิง: ฐานเศรษฐกิจ]",
-        "4. รถยนต์: รถเก่าแลกใหม่ช่วยไทยพลัส เป้า 150,000 คัน รัฐลด 40,000 + ค่ายรถ 40,000 บาท คลังเสนอ ครม. 8 ธ.ค. [อ้างอิง: โพสต์ทูเดย์, ไทยพับลิก้า]",
-        "5. รถจักรยานยนต์: อุดหนุน EV ผลิตในประเทศ 17,000 บาท/คัน เป้า 400,000 คัน [อ้างอิง: ไทยพับลิก้า, แนวหน้า]",
-        "6. น้ำมัน: ภาษีสรรพสามิตคงเดิม ดีเซล 6.92 บ./ลิตร, E20 0.358 บ., B20 0.431 บ. กองทุนน้ำมันติดลบ 109,394 ล้านบาท (29 พ.ย.) [อ้างอิง: ฐานเศรษฐกิจ]",
-        "• สถิติ: ข่าวมากสุดคือ ยาสูบ (2 ข่าว) | 0 ข่าว: สุรา, เบียร์, เครื่องดื่ม, แบตเตอรี่, เอทานอล, น้ำหอม",
+        "Excise Weekly Insight Update สัปดาห์ที่ 50/2569 (รอบวันที่ 7 – 13 ธันวาคม 2569)",
+        "1. ยาสูบ/ปราบปราม: 11 ธ.ค. 69 อธิบดีสรรพสามิตเปิดผลทลายจุดพักบุหรี่เถื่อน อ.ตาพระยา ยึด 308,320 ซอง ประมาณการค่าปรับ 290,437,440 บาท ความเสียหายทางภาษี 19,362,496 บาท [อ้างอิง: ข่าวหุ้น]",
+        "2. ยาสูบ: 8 ธ.ค. 69 ครม. เห็นชอบร่างกฎกระทรวงแสตมป์ยาสูบ–ไพ่โฉมใหม่ เพิ่ม QR Code และรหัส 13 หลัก (ไม่ใช่การขึ้นภาษี) [อ้างอิง: ไทยรัฐออนไลน์]",
+        "3. รถยนต์: ภาษีสรรพสามิต EV นำเข้า 35% มีผล 1 ม.ค. ผู้บริโภคเร่งซื้อ ยอดจอง Motor Expo พุ่ง [อ้างอิง: The Star (Bloomberg)]",
+        "4. รถยนต์/จักรยานยนต์: ช่วยไทยพลัส ยังไม่เข้า ครม. 8 ธ.ค. ยืนยันรถเก่าแลกใหม่ลด 80,000 บาท มอเตอร์ไซค์ไฟฟ้า 17,000 บาท/คัน วงเงินรวม 12,800 ล้านบาท [อ้างอิง: ฐานเศรษฐกิจ]",
+        "5. น้ำมัน: 9 ธ.ค. 69 กระทรวงพลังงานโต้ข้อเสนอลดภาษีสรรพสามิตดีเซล ชี้รัฐสูญรายได้ราว 1.05 แสนล้านบาท [อ้างอิง: ไทยรัฐออนไลน์, ฐานเศรษฐกิจ]",
+        "6. น้ำมัน: ภาษีสรรพสามิตคงเดิม ดีเซล 6.92 บ./ลิตร, E20 0.358 บ., B20 0.431 บ. กองทุนน้ำมันติดลบ 109,670 ล้านบาท (6 ธ.ค.) [อ้างอิง: ฐานเศรษฐกิจ]",
+        "• สถิติ: ข่าวมากสุดคือ ยาสูบ, รถยนต์, น้ำมัน (อย่างละ 2 ข่าว) | 0 ข่าว: สุรา, เบียร์, เครื่องดื่ม, แบตเตอรี่, เอทานอล, น้ำหอม, รายได้",
         "อ่านฉบับเต็ม: https://claude.ai/artifact/A6aFeSRLYqU44TJZ1k3X69"
       ].join("\n");
 
