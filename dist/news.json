@@ -1,35 +1,35 @@
 {
-  "week": "50/2569",
-  "range": "7 – 13 ธ.ค. 2569",
+  "week": "51/2569",
+  "range": "8 – 14 ธ.ค. 2569",
   "url": "https://claude.ai/artifact/A6aFeSRLYqU44TJZ1k3X69",
   "items": [
     {
       "cat": "ยาสูบ",
       "icon": "smoke",
-      "title": "ครม. ไฟเขียวแสตมป์ยาสูบ–ไพ่โฉมใหม่ เพิ่ม QR Code รหัส 13 หลัก",
+      "title": "ครม. อนุมัติหลักการแสตมป์ยาสูบ–ไพ่โฉมใหม่ เพิ่ม QR Code 13 หลัก",
       "date": "8 ธ.ค. 69",
-      "url": "https://www.thairath.co.th/news/politic/2977089"
-    },
-    {
-      "cat": "รถยนต์",
-      "icon": "car",
-      "title": "ภาษี EV นำเข้า 35% เริ่ม 1 ม.ค. ผู้ซื้อเร่งจองช่วง Motor Expo",
-      "date": "7 ธ.ค. 69",
-      "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/12/07/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise"
+      "url": "https://www.bangkokbiznews.com/economics/1264056"
     },
     {
       "cat": "น้ำมัน",
       "icon": "fuel",
       "title": "พลังงานโต้ข้อเสนอลดภาษีดีเซล ชี้รัฐสูญรายได้ราว 1.05 แสนล้าน",
       "date": "9 ธ.ค. 69",
-      "url": "https://www.thansettakij.com/economy/energy/675540"
+      "url": "https://www.thairath.co.th/news/politic/2977188"
     },
     {
-      "cat": "ปราบปราม",
+      "cat": "รถจักรยานยนต์",
+      "icon": "car",
+      "title": "ช่วยไทยพลัสพร้อมเข้า ครม. มอเตอร์ไซค์ EV สมทบ 17,000 บาท",
+      "date": "12 ธ.ค. 69",
+      "url": "https://www.thansettakij.com/economy/675762"
+    },
+    {
+      "cat": "ยุทธศาสตร์ BALANCE",
       "icon": "shield",
-      "title": "ทลายจุดพักบุหรี่เถื่อนตาพระยา 308,320 ซอง ค่าปรับ 290 ล้านบาท",
-      "date": "11 ธ.ค. 69",
-      "url": "https://www.kaohoon.com/news/general/888532"
+      "title": "ปราบปราม พ.ย. 69 ภายใต้ BALANCE 4,074 คดี ค่าปรับ 112.16 ล้าน",
+      "date": "12 ธ.ค. 69",
+      "url": "https://www.kaohoon.com/news/888653"
     }
   ]
 }
