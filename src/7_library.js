@@ -9,7 +9,7 @@ const LIB_DEFAULT = {
       { title: 'แผนการปฏิรูปประเทศ', sub: 'ฉบับปรับปรุง', url: 'https://www.nesdc.go.th/nscr/cr/', cover: 'lib/reform.jpg' },
       { title: 'นโยบายและแผนระดับชาติว่าด้วยความมั่นคงแห่งชาติ', sub: 'พ.ศ. 2566–2570', url: 'https://www.nsc.go.th/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%A7-3/', cover: 'lib/security.jpg' }] },
     { id: 'l3', name: 'แผนระดับ 3', color: '#7C3AED', items: [
-      { title: 'แผนยุทธศาสตร์กรมสรรพสามิต', sub: 'พ.ศ. 2570–2574 (ร่าง)', url: 'plan-2570-2574.pdf', cover: 'plan/p-1.jpg' },
+      { title: 'แผนยุทธศาสตร์กรมสรรพสามิต', sub: 'แผนยุทธศาสตร์ พ.ศ. 2570–2574', url: 'plan-2570-2574.pdf', cover: 'lib/plan-2570-2574.jpg', land: true, pv: 4 },
       { title: 'แผนยุทธศาสตร์กรมสรรพสามิต ปีงบประมาณ พ.ศ. 2568', sub: 'ปีงบประมาณ พ.ศ. 2568', url: 'https://excise.go.th/excise2017/strategy/index.htm', cover: 'lib/plan-2568.jpg', land: true },
       { title: 'แผนยุทธศาสตร์กรมสรรพสามิต ปีงบประมาณ พ.ศ. 2569', sub: 'Diamond of SMART Excise', url: 'https://www.excise.go.th/excise2017/ABOUT_US/STATEGICS/strategy2569-2233/index.htm', cover: 'lib/plan-2569.jpg', land: true }] },
     { id: 'budget', name: 'เอกสารงบประมาณรายจ่ายประจำปี', color: '#D97706', items: [
