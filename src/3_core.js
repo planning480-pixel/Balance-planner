@@ -58,9 +58,9 @@ function planPatch(o) {
   const pillars = (o.pillars || []).map((p) => (p.code === 'E' && p.name_en === 'Excellent Operation System' ? Object.assign({}, p, { name_en: 'Excellence Operating System' }) : p));
   return Object.assign({}, o, { kpis, pillars }, o.library ? { library: libPatch(o.library) } : {});
 }
-/* คลังแผน: เพิ่มรายการใหม่จาก LIB_DEFAULT ครั้งเดียวต่อรุ่น (libv) · รุ่น 2 = แผนยุทธศาสตร์ 2568/2569 + หมวดความเสี่ยง · รุ่น 3 = แผนปฏิบัติราชการ 2566–2570 · รุ่น 4 = แผน 2570–2574 ฉบับจริง (ปก/ชื่อใหม่) */
+/* คลังแผน: เพิ่มรายการใหม่จาก LIB_DEFAULT ครั้งเดียวต่อรุ่น (libv) · รุ่น 2 = แผนยุทธศาสตร์ 2568/2569 + หมวดความเสี่ยง · รุ่น 3 = แผนปฏิบัติราชการ 2566–2570 · รุ่น 4 = แผน 2570–2574 ฉบับจริง (ปก/ชื่อใหม่) · รุ่น 5 = หมวดรายงานโครงการจ้างที่ปรึกษา */
 function libPatch(L) {
-  const v0 = L?.libv || 0; if (!L?.groups || v0 >= 4 || typeof LIB_DEFAULT === 'undefined') return L;
+  const v0 = L?.libv || 0; if (!L?.groups || v0 >= 5 || typeof LIB_DEFAULT === 'undefined') return L;
   const groups = L.groups.map((g) => Object.assign({}, g, { items: [...(g.items || [])] }));
   const def = (id) => LIB_DEFAULT.groups.find((g) => g.id === id);
   const l3 = groups.find((g) => g.id === 'l3'), d3 = def('l3');
@@ -68,8 +68,9 @@ function libPatch(L) {
     if (l3 && d3) d3.items.filter((it) => it.land && !l3.items.some((x) => x.url === it.url)).forEach((it) => l3.items.push(Object.assign({}, it)));
     if (!groups.some((g) => g.id === 'risk') && def('risk')) groups.push(JSON.parse(JSON.stringify(def('risk'))));
   }
+  LIB_DEFAULT.groups.forEach((d) => { if (!groups.some((g) => g.id === d.id) && d.items.some((it) => (it.pv || 0) > v0)) groups.push(Object.assign({}, d, { items: [] })); });
   groups.forEach((g) => { const d = def(g.id); if (d) d.items.filter((it) => (it.pv || 0) > v0).forEach((it) => { const i = g.items.findIndex((x) => x.url === it.url); if (i < 0) g.items.push(Object.assign({}, it)); else if (it.pv === 4) g.items[i] = Object.assign({}, g.items[i], { sub: it.sub, cover: it.cover, land: true }); }); });
-  return Object.assign({}, L, { groups, libv: 4 });
+  return Object.assign({}, L, { groups, libv: 5 });
 }
 const cfg = () => S.cfg || { pillars: [], strategies: [], kpis: [], units: [], planLevels: [], challenges: [], risks: [], vision: '' };
 const pillarOf = (code) => cfg().pillars.find((p) => p.code === code);

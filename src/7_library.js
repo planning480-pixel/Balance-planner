@@ -18,7 +18,9 @@ const LIB_DEFAULT = {
       { title: 'แผนปฏิบัติราชการกรมสรรพสามิต ระยะ 5 ปี (พ.ศ. 2566 - 2570)', sub: 'พ.ศ. 2566–2570', url: 'https://excise.go.th/cs/groups/public/documents/document/dwnt/njq4/~edisp/uatucm648019.pdf', cover: 'lib/action-2566-2570.jpg', pv: 3 }] },
     { id: 'risk', name: 'แผนการบริหารความเสี่ยง', color: '#B42318', items: [
       { title: 'การบริหารความเสี่ยงประจำปีงบประมาณ 2568', sub: 'กรมสรรพสามิต', url: 'https://excise.go.th/excise2017/download/risk2568/index.htm', cover: 'lib/risk-2568.jpg', land: true },
-      { title: 'การบริหารความเสี่ยงประจำปีงบประมาณ 2569', sub: 'กรมสรรพสามิต', url: 'https://excise.go.th/excise2017/ABOUT_US/STATEGICS/2-10-2568-1/index.htm', cover: 'lib/risk-2569.jpg', land: true }] }
+      { title: 'การบริหารความเสี่ยงประจำปีงบประมาณ 2569', sub: 'กรมสรรพสามิต', url: 'https://excise.go.th/excise2017/ABOUT_US/STATEGICS/2-10-2568-1/index.htm', cover: 'lib/risk-2569.jpg', land: true }] },
+    { id: 'consult', name: 'รายงานโครงการจ้างที่ปรึกษา', color: '#0E7490', items: [
+      { title: 'รายงานโครงการจ้างที่ปรึกษา (แผน 5 ปี)', sub: 'มูลนิธิสถาบันวิจัยนโยบายเศรษฐกิจการคลัง', url: 'https://drive.google.com/drive/folders/1OUd89G0wejK1_nMIJFu3esfyfwR1V0o3?usp=drive_link', cover: 'lib/consult-report.jpg', pv: 5 }] }
   ]
 };
 /* ปกมาตรฐาน: ใช้เมื่อรายการยังไม่ได้ใส่รูปปกเอง (จับคู่จากคำในชื่อ) */
