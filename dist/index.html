@@ -2097,9 +2097,9 @@ function planPatch(o) {
   const pillars = (o.pillars || []).map((p) => (p.code === 'E' && p.name_en === 'Excellent Operation System' ? Object.assign({}, p, { name_en: 'Excellence Operating System' }) : p));
   return Object.assign({}, o, { kpis, pillars }, o.library ? { library: libPatch(o.library) } : {});
 }
-/* คลังแผน: เพิ่มรายการใหม่จาก LIB_DEFAULT ครั้งเดียวต่อรุ่น (libv) · รุ่น 2 = แผนยุทธศาสตร์ 2568/2569 + หมวดความเสี่ยง · รุ่น 3 = แผนปฏิบัติราชการ 2566–2570 · รุ่น 4 = แผน 2570–2574 ฉบับจริง (ปก/ชื่อใหม่) · รุ่น 5 = หมวดรายงานโครงการจ้างที่ปรึกษา */
+/* คลังแผน: เพิ่มรายการใหม่จาก LIB_DEFAULT ครั้งเดียวต่อรุ่น (libv) · รุ่น 2 = แผนยุทธศาสตร์ 2568/2569 + หมวดความเสี่ยง · รุ่น 3 = แผนปฏิบัติราชการ 2566–2570 · รุ่น 4 = แผน 2570–2574 ฉบับจริง (ปก/ชื่อใหม่) · รุ่น 5 = หมวดรายงานโครงการจ้างที่ปรึกษา · รุ่น 6 = ชื่อย่อย แผน 2570–2574 */
 function libPatch(L) {
-  const v0 = L?.libv || 0; if (!L?.groups || v0 >= 5 || typeof LIB_DEFAULT === 'undefined') return L;
+  const v0 = L?.libv || 0; if (!L?.groups || v0 >= 6 || typeof LIB_DEFAULT === 'undefined') return L;
   const groups = L.groups.map((g) => Object.assign({}, g, { items: [...(g.items || [])] }));
   const def = (id) => LIB_DEFAULT.groups.find((g) => g.id === id);
   const l3 = groups.find((g) => g.id === 'l3'), d3 = def('l3');
@@ -2108,8 +2108,8 @@ function libPatch(L) {
     if (!groups.some((g) => g.id === 'risk') && def('risk')) groups.push(JSON.parse(JSON.stringify(def('risk'))));
   }
   LIB_DEFAULT.groups.forEach((d) => { if (!groups.some((g) => g.id === d.id) && d.items.some((it) => (it.pv || 0) > v0)) groups.push(Object.assign({}, d, { items: [] })); });
-  groups.forEach((g) => { const d = def(g.id); if (d) d.items.filter((it) => (it.pv || 0) > v0).forEach((it) => { const i = g.items.findIndex((x) => x.url === it.url); if (i < 0) g.items.push(Object.assign({}, it)); else if (it.pv === 4) g.items[i] = Object.assign({}, g.items[i], { sub: it.sub, cover: it.cover, land: true }); }); });
-  return Object.assign({}, L, { groups, libv: 5 });
+  groups.forEach((g) => { const d = def(g.id); if (d) d.items.filter((it) => (it.pv || 0) > v0).forEach((it) => { const i = g.items.findIndex((x) => x.url === it.url); if (i < 0) g.items.push(Object.assign({}, it)); else if (it.pv >= 4 && it.land) g.items[i] = Object.assign({}, g.items[i], { sub: it.sub, cover: it.cover, land: true }); }); });
+  return Object.assign({}, L, { groups, libv: 6 });
 }
 const cfg = () => S.cfg || { pillars: [], strategies: [], kpis: [], units: [], planLevels: [], challenges: [], risks: [], vision: '' };
 const pillarOf = (code) => cfg().pillars.find((p) => p.code === code);
@@ -5442,7 +5442,7 @@ const LIB_DEFAULT = {
       { title: 'แผนการปฏิรูปประเทศ', sub: 'ฉบับปรับปรุง', url: 'https://www.nesdc.go.th/nscr/cr/', cover: 'lib/reform.jpg' },
       { title: 'นโยบายและแผนระดับชาติว่าด้วยความมั่นคงแห่งชาติ', sub: 'พ.ศ. 2566–2570', url: 'https://www.nsc.go.th/%E0%B8%99%E0%B9%82%E0%B8%A2%E0%B8%9A%E0%B8%B2%E0%B8%A2%E0%B9%81%E0%B8%A5%E0%B8%B0%E0%B9%81%E0%B8%9C%E0%B8%99%E0%B8%A3%E0%B8%B0%E0%B8%94%E0%B8%B1%E0%B8%9A%E0%B8%8A%E0%B8%B2%E0%B8%95%E0%B8%B4%E0%B8%A7-3/', cover: 'lib/security.jpg' }] },
     { id: 'l3', name: 'แผนระดับ 3', color: '#7C3AED', items: [
-      { title: 'แผนยุทธศาสตร์กรมสรรพสามิต', sub: 'แผนยุทธศาสตร์ พ.ศ. 2570–2574', url: 'plan-2570-2574.pdf', cover: 'lib/plan-2570-2574.jpg', land: true, pv: 4 },
+      { title: 'แผนยุทธศาสตร์กรมสรรพสามิต', sub: 'พ.ศ. 2570–2574', url: 'plan-2570-2574.pdf', cover: 'lib/plan-2570-2574.jpg', land: true, pv: 6 },
       { title: 'แผนยุทธศาสตร์กรมสรรพสามิต ปีงบประมาณ พ.ศ. 2568', sub: 'ปีงบประมาณ พ.ศ. 2568', url: 'https://excise.go.th/excise2017/strategy/index.htm', cover: 'lib/plan-2568.jpg', land: true },
       { title: 'แผนยุทธศาสตร์กรมสรรพสามิต ปีงบประมาณ พ.ศ. 2569', sub: 'Diamond of SMART Excise', url: 'https://www.excise.go.th/excise2017/ABOUT_US/STATEGICS/strategy2569-2233/index.htm', cover: 'lib/plan-2569.jpg', land: true }] },
     { id: 'budget', name: 'เอกสารงบประมาณรายจ่ายประจำปี', color: '#D97706', items: [
