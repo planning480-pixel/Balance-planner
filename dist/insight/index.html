@@ -831,6 +831,54 @@
 
     // ---------- News archive (previous weekly editions; newest first) ----------
     // Each weekly update: move the outgoing week's ARTICLES into the top of ARCHIVE (no images needed).
+
+    /* ===== รูปประกอบข่าว: เลือกให้ตรงเนื้อข่าวและไม่ซ้ำกันในหน้าเดียว (สุ่มลำดับตามสัปดาห์) ===== */
+    const IMG_POOL = {
+      oil: ["img/oil.jpg"],
+      tobacco: ["img/tobacco.jpg", "img/stamp-scan.jpg"],
+      liquor: ["img/liquor.jpg"],
+      beer: ["img/beer.jpg", "img/beer-factory.jpg"],
+      drinks: ["img/drinks.jpg"],
+      auto: ["img/auto.jpg"],
+      motorcycle: ["img/ev-motorcycle.jpg", "img/auto.jpg"],
+      battery: ["img/battery.jpg", "img/ev-motorcycle.jpg"],
+      ethanol: ["img/ethanol.jpg"],
+      perfume: ["img/meeting-room.jpg"],
+      enforcement: ["img/seized-warehouse.jpg", "img/stamp-scan.jpg", "img/enforcement.jpg"],
+      revenue: ["img/meeting-room.jpg"],
+      strategy: ["img/meeting-room.jpg"],
+      other: ["img/meeting-room.jpg", "img/other.jpg"]
+    };
+    /* คำในหัวข่าว/สรุป → รูปที่ตรงเนื้อหาที่สุด (ตรวจก่อนหมวด) */
+    const IMG_KEYWORDS = [
+      [/จักรยานยนต์|มอเตอร์ไซค์|มอไซค์/, "img/ev-motorcycle.jpg"],
+      [/แบตเตอรี่/, "img/battery.jpg"],
+      [/แสตมป์|อากรแสตมป์|QR|สแกน/, "img/stamp-scan.jpg"],
+      [/ของกลาง|ตรวจยึด|ยึด|จับกุม|คลังสินค้า|โกดัง|ลักลอบ/, "img/seized-warehouse.jpg"],
+      [/โรงงาน.*เบียร์|เบียร์.*โรงงาน|โรงเบียร์|คราฟต์/, "img/beer-factory.jpg"],
+      [/ประชุม|ยุทธศาสตร์|นโยบาย|ครม\.|รัฐบาล|รายได้|จัดเก็บ|เป้าหมาย/, "img/meeting-room.jpg"]
+    ];
+    (function assignArticleImages() {
+      try {
+        let seed = 0; const key = ARTICLES.map((x) => x.id || x.date || "").join("|");
+        for (const ch of String(key)) seed = (seed * 31 + ch.charCodeAt(0)) >>> 0;
+        const rnd = () => { seed = (seed * 1664525 + 1013904223) >>> 0; return seed / 4294967296; };
+        const shuffle = (a) => { const b = a.slice(); for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(rnd() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; } return b; };
+        const used = new Set();
+        const list = ARTICLES.slice().sort((a, b) => (b.isHero ? 1 : 0) - (a.isHero ? 1 : 0));
+        list.forEach((art) => {
+          const text = (art.title || "") + " " + (art.summary || "");
+          const kw = IMG_KEYWORDS.filter(([re]) => re.test(text)).map(([, src]) => src);
+          const [first, ...rest] = art.categories || [];
+          const prim = shuffle(IMG_POOL[first] || []);
+          const primKw = prim.filter((src) => kw.includes(src));
+          const cand = [...primKw, ...prim, ...kw, ...rest.flatMap((c) => shuffle(IMG_POOL[c] || [])), ...shuffle(IMG_POOL.other)];
+          const pick = cand.find((src) => !used.has(src)) || prim[0] || art.image || "img/other.jpg";
+          art.image = pick; used.add(pick);
+        });
+      } catch (e) { /* ถ้าผิดพลาด ใช้รูปเดิมของบทความ */ }
+    })();
+
     const ARCHIVE = [
       {
         "edition": "2569-12-07",
@@ -2724,4 +2772,3 @@
   </script>
 </body>
 </html>
-
