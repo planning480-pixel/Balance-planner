@@ -4,5 +4,5 @@
   "buildCommand": "",
   "installCommand": "",
   "outputDirectory": "dist",
-  "rewrites": [{ "source": "/insight", "destination": "/insight/index.html" }]
+  "redirects": [{ "source": "/insight", "destination": "/insight/", "permanent": false }]
 }
