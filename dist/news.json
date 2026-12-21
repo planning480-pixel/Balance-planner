@@ -1,35 +1,35 @@
 {
   "week": "51/2569",
-  "range": "8 – 14 ธ.ค. 2569",
+  "range": "14 – 20 ธ.ค. 2569",
   "url": "https://claude.ai/artifact/A6aFeSRLYqU44TJZ1k3X69",
   "items": [
     {
-      "cat": "ยาสูบ",
-      "icon": "smoke",
-      "title": "ครม. อนุมัติหลักการแสตมป์ยาสูบ–ไพ่โฉมใหม่ เพิ่ม QR Code 13 หลัก",
-      "date": "8 ธ.ค. 69",
-      "url": "https://www.bangkokbiznews.com/economics/1264056"
-    },
-    {
-      "cat": "น้ำมัน",
-      "icon": "fuel",
-      "title": "พลังงานโต้ข้อเสนอลดภาษีดีเซล ชี้รัฐสูญรายได้ราว 1.05 แสนล้าน",
-      "date": "9 ธ.ค. 69",
-      "url": "https://www.thairath.co.th/news/politic/2977188"
+      "cat": "รถยนต์",
+      "icon": "car",
+      "title": "ครม. ไฟเขียวรถเก่าแลกใหม่–มอไซค์ช่วยไทยพลัส 12,800 ล้าน เริ่ม 4 ม.ค. 70",
+      "date": "15 ธ.ค. 69",
+      "url": "https://www.thairath.co.th/news/politic/2978462"
     },
     {
       "cat": "รถจักรยานยนต์",
       "icon": "car",
-      "title": "ช่วยไทยพลัสพร้อมเข้า ครม. มอเตอร์ไซค์ EV สมทบ 17,000 บาท",
-      "date": "12 ธ.ค. 69",
-      "url": "https://www.thansettakij.com/economy/675762"
+      "title": "เช็กเงื่อนไขมอเตอร์ไซค์ช่วยไทยพลัส ลด 17,000 บาท ระยะแรก 2 แสนคัน",
+      "date": "17 ธ.ค. 69",
+      "url": "https://www.posttoday.com/smart-city/753419"
     },
     {
-      "cat": "ยุทธศาสตร์ BALANCE",
-      "icon": "shield",
-      "title": "ปราบปราม พ.ย. 69 ภายใต้ BALANCE 4,074 คดี ค่าปรับ 112.16 ล้าน",
-      "date": "12 ธ.ค. 69",
-      "url": "https://www.kaohoon.com/news/888653"
+      "cat": "เครื่องดื่ม",
+      "icon": "cup",
+      "title": "ครม. เคาะภาษีอาหารเสริมชนิดน้ำ 3–14% พ่วงภาษีความหวาน 0–5 บาท/ลิตร",
+      "date": "15 ธ.ค. 69",
+      "url": "https://www.bangkokbiznews.com/economics/1264888"
+    },
+    {
+      "cat": "ยาสูบ",
+      "icon": "smoke",
+      "title": "บุหรี่เถื่อน ต.ค.–พ.ย. 69 จับ 5,034 คดี ยึด 1,171,211 ซอง",
+      "date": "18 ธ.ค. 69",
+      "url": "https://naewna.com/n/breaking/271490"
     }
   ]
 }
