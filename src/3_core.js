@@ -127,7 +127,7 @@ function missing(p) {
 
 /* ---- boot ---- */
 /* โหมดแสดงผลสาธารณะ (เช่น Vercel): ไม่มีระบบ Claude → อ่านข้อมูลจาก public-data.json ดูได้อย่างเดียว */
-const PUBLIC_ROUTES = ['kpis', 'report', 'library'];
+const PUBLIC_ROUTES = ['kpis', 'report', 'proj', 'library'];
 async function publicBoot() {
   let P = null;
   try { const r = await fetch('public-data.json', { cache: 'no-store' }); if (r.ok) P = await r.json(); } catch (e) {}
@@ -381,7 +381,7 @@ function workLinks() {
 }
 function renderNav() {
   { const bk = document.getElementById('back-kpi'); if (bk) bk.hidden = S.route === 'kpis'; }
-  const cur = S.route === 'edit' || S.route === 'report' ? 'new' : S.route === 'pillar' ? 'p-' + S.param : S.route;
+  const cur = S.route === 'proj' ? 'kpis' : S.route === 'edit' || S.route === 'report' ? (S.publicMode ? 'kpis' : 'new') : S.route === 'pillar' ? 'p-' + S.param : S.route;
   const drafts = S.plans.filter((p) => p.ownerId === S.uid && p.status !== 'done').length;
   const due = typeof pendingReports === 'function' ? pendingReports() : 0;
   const item = (n) => `<li><button class="nav-item" data-act="${n.ai ? 'ai-open' : n.act || 'go'}" data-v="${n.id}" ${!n.ai && !n.act && cur === n.id ? 'aria-current="page"' : ''} title="${esc(n.label)}">${ic(n.icon)}<span class="nav-label">${n.label}</span>${n.id === 'new' && drafts ? `<span class="badge" title="แผนที่ยังเป็นร่าง">ร่าง ${drafts}</span>` : ''}${n.id === 'monthly' && due ? `<span class="badge" title="แผนที่ยังไม่ส่งรายงานเดือนนี้">รอส่ง ${due}</span>` : ''}</button></li>`;
@@ -406,7 +406,7 @@ function go(r) { if (location.hash === '#' + r) route(); else location.hash = r;
 function route() {
   const h0 = (location.hash || '').slice(1), h = !h0 || h0 === 'dashboard' ? 'kpis' : h0;
   if (S.route === 'edit' && S.plan) flushSave();
-  const m = h.match(/^(edit|report)-(.+)$/), pm = h.match(/^p-([A-Za-z]+)$/);
+  const m = h.match(/^(edit|report|proj)-(.+)$/), pm = h.match(/^p-([A-Za-z]+)$/);
   if (m) { S.route = m[1]; S.param = m[2]; }
   else if (pm) { S.route = 'pillar'; S.param = pm[1]; }
   else { S.route = ['new', 'kpi', 'setup', 'monthly', 'hub', 'users', 'kpis', 'risks', 'library'].includes(h) ? h : 'kpis'; S.param = null; }
@@ -422,11 +422,11 @@ function route() {
   renderNav(); renderView();
   $('#view').scrollTop = 0;
 }
-const TITLES = { dashboard: 'Dashboard', new: 'สร้างแผนใหม่', edit: 'กรอกข้อมูลแผน', report: 'รายงานแผน', kpi: 'KPI Setting', setup: 'ตั้งค่าทั่วไป', monthly: 'รายงานผลรายเดือน', hub: 'Knowledge Hub', users: 'จัดการผู้ใช้', kpis: 'KPI Scoreboard', risks: 'TOP5 Risk', pillar: 'ยุทธศาสตร์' };
+const TITLES = { dashboard: 'Dashboard', new: 'สร้างแผนใหม่', edit: 'กรอกข้อมูลแผน', report: 'รายงานแผน', kpi: 'KPI Setting', setup: 'ตั้งค่าทั่วไป', monthly: 'รายงานผลรายเดือน', hub: 'Knowledge Hub', users: 'จัดการผู้ใช้', kpis: 'KPI Scoreboard', risks: 'TOP5 Risk', pillar: 'ยุทธศาสตร์' , proj: 'รายละเอียดโครงการ' };
 function renderView() {
   if (!S.inApp) return;
   const v = $('#view');
-  const fn = { dashboard: viewDashboard, new: viewNew, edit: viewEdit, report: viewReport, kpi: viewKpi, setup: viewSetup, monthly: viewMonthly, hub: viewHub, users: viewUsers, kpis: viewKpis, risks: viewRisks, pillar: viewPillar, library: viewLibrary }[S.route];
+  const fn = { dashboard: viewDashboard, new: viewNew, edit: viewEdit, report: viewReport, kpi: viewKpi, setup: viewSetup, monthly: viewMonthly, hub: viewHub, users: viewUsers, kpis: viewKpis, risks: viewRisks, pillar: viewPillar, library: viewLibrary, proj: viewProject }[S.route];
   v.innerHTML = `<div class="wrap">${fn()}</div>`;
   if (S.route === 'edit') wireEditor();
   if (typeof initMapZoom === 'function') initMapZoom(); if (typeof initSankey === 'function') initSankey(); if (typeof initCarousels === 'function') initCarousels();

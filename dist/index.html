@@ -1618,7 +1618,7 @@ button.bk:hover { border-color: var(--line-strong); }
 .pcs .pc:not(.on):hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
 .wrap { gap: 12px; }
 body.public .nav-foot { display: none; }
-body.public .kt-go, body.public .so-view { display: none !important; }
+body.public .kt-go { display: none !important; }
 body.public [data-act="ai-open"], body.public [data-act="go"][data-v="new"], body.public #scope { visibility: hidden; }
 body.public .journey, body.public .miss, body.public .cut-note { display: none !important; }
 
@@ -1914,6 +1914,79 @@ body.public .journey, body.public .miss, body.public .cut-note { display: none !
 .kd-rd { font-size: 13px; color: var(--muted); }
 .kd-rs { font-size: 12.5px; color: var(--muted); } .kd-rs b { color: var(--pc); }
 .kd-ry { font-size: 12.5px; background: var(--accent-soft); border-radius: 7px; padding: 4px 9px; } .kd-ry b { color: var(--accent); margin-right: 4px; }
+
+/* ---- ภาพรวมยุทธศาสตร์: แผงโครงการของกลยุทธ์ ---- */
+.so-card[aria-expanded="true"] { border-color: var(--pc); box-shadow: 0 0 0 2px color-mix(in srgb, var(--pc) 35%, transparent); }
+.so-open { margin: 10px 0 6px; padding: 14px; border: 1px solid color-mix(in srgb, var(--pc) 40%, var(--line)); border-left: 4px solid var(--pc); border-radius: 14px; background: color-mix(in srgb, var(--pc) 4%, var(--surface)); }
+.so-oh { display: flex; align-items: flex-start; gap: 10px; margin-bottom: 10px; }
+.so-oh > div { flex: 1; min-width: 0; } .so-oh p { margin: 2px 0 0; }
+.so-oh .so-dot { min-width: 40px; height: 28px; border-radius: 14px; font-size: 12px; }
+.pd-tiles { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 10px; }
+.pd-tile { display: grid; gap: 6px; padding: 12px 14px; border: 1px solid var(--line); border-radius: 12px; background: var(--surface); color: var(--fg); text-decoration: none; transition: border-color .15s, box-shadow .15s; }
+.pd-tile:hover { border-color: var(--pc); box-shadow: 0 6px 16px color-mix(in srgb, var(--pc) 16%, transparent); }
+.pd-tl { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.pd-go { margin-left: auto; color: var(--accent); font-size: 12px; font-weight: 600; display: inline-flex; align-items: center; gap: 2px; }
+.pd-go .ic { transform: rotate(-90deg); }
+.pd-bar { position: relative; height: 8px; border-radius: 999px; background: var(--surface-2); overflow: visible; }
+.pd-bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 999px; }
+.pd-bar em { position: absolute; top: -3px; bottom: -3px; width: 2px; background: var(--fg); opacity: .55; border-radius: 1px; }
+/* ---- หน้ารายละเอียดโครงการ ---- */
+.pd { display: grid; gap: 14px; }
+.pd-tools { display: flex; gap: 8px; justify-content: space-between; flex-wrap: wrap; }
+.pd-hero { position: relative; padding: 18px 20px 16px 24px; border: 1px solid var(--line); border-radius: 16px; background: linear-gradient(120deg, color-mix(in srgb, var(--pc) 9%, var(--surface)), var(--surface) 60%); overflow: hidden; }
+.pd-hero::before { content: ''; position: absolute; left: 0; top: 0; bottom: 0; width: 6px; background: var(--pc); }
+.pd-hero .eyebrow { color: var(--pc); font-weight: 600; font-size: 13px; }
+.pd-hero h1 { margin: 4px 0 12px; font-size: 24px; line-height: 1.35; }
+.pd-facts { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)) minmax(240px, 1.6fr); gap: 10px; }
+.pd-facts > div { display: grid; gap: 3px; align-content: start; padding: 10px 12px; border-radius: 10px; background: var(--surface); border: 1px solid var(--line); }
+.pd-facts small, .pd-kv small, .pd-box small, .pd-chain small { color: var(--muted); font-size: 12px; }
+.pd-pl { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; } .pd-pl b { font-size: 18px; }
+.pd-prog .pd-bar { margin-top: 4px; }
+.pd-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+.pd-c { padding: 16px 18px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); min-width: 0; }
+.pd-w { grid-column: 1 / -1; }
+.pd-c h2 { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin: 0 0 10px; font-size: 16px; }
+.pd-c h3 { margin: 12px 0 6px; font-size: 13px; color: var(--muted); }
+.pd-i { display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; background: var(--pc); color: #fff; font-size: 12px; font-weight: 700; }
+.pd-tx { margin: 0; white-space: pre-line; line-height: 1.7; font-size: 14px; }
+.pd-none { color: var(--muted); }
+.pd-ul { margin: 0; padding-left: 20px; line-height: 1.7; font-size: 14px; }
+.pd-chain { list-style: none; margin: 0; padding: 0; display: grid; gap: 0; }
+.pd-chain li { position: relative; display: grid; grid-template-columns: 30px 1fr; gap: 12px; padding: 0 0 12px; }
+.pd-chain li::before { content: ''; position: absolute; left: 14px; top: 28px; bottom: 0; width: 2px; background: var(--line); }
+.pd-chain li:last-child::before { display: none; } .pd-chain li:last-child { padding-bottom: 0; }
+.pd-chain .pd-n { display: grid; place-items: center; width: 30px; height: 30px; border-radius: 50%; background: var(--surface-2); color: var(--muted); font-weight: 700; font-size: 13px; z-index: 1; }
+.pd-chain li > div { display: grid; gap: 2px; padding: 6px 12px; border-radius: 10px; background: var(--surface-2); }
+.pd-chain li > div b { font-weight: 600; font-size: 14px; }
+.pd-chain li.off > div { background: transparent; border: 1px dashed var(--line); }
+.pd-chain li.pd-me .pd-n { background: color-mix(in srgb, var(--pc) 16%, var(--surface)); color: var(--pc); }
+.pd-chain li.pd-me > div { background: color-mix(in srgb, var(--pc) 7%, var(--surface)); }
+.pd-chain li.pd-self .pd-n { background: var(--pc); color: #fff; }
+.pd-chain li.pd-self > div { background: var(--pc); color: #fff; } .pd-chain li.pd-self small { color: rgba(255,255,255,.85); }
+.pd-mh { margin-bottom: 4px; } .pd-mh .pd-gt span { font-size: 11px; color: var(--muted); text-align: center; }
+.pd-gt { display: grid; grid-template-columns: repeat(12, 1fr); gap: 2px; }
+.pd-gt i { height: 14px; border-radius: 3px; background: var(--surface); border: 1px solid var(--line); }
+.pd-gt i.on { border-color: transparent; }
+.pd-gt i.on { background: var(--pc); }
+.pd-steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.pd-steps li, .pd-mh { display: grid; gap: 12px; align-items: center; }
+.pd-steps li { grid-template-columns: 30px minmax(0, 1fr) minmax(260px, 46%); padding: 8px 10px; border-radius: 10px; background: var(--surface-2); }
+.pd-mh { grid-template-columns: 30px minmax(0, 1fr) minmax(260px, 46%); padding: 0 10px; } .pd-mh::before { content: ''; }
+.pd-sn { display: grid; place-items: center; width: 26px; height: 26px; border-radius: 50%; background: var(--surface); border: 1px solid var(--line-strong); font-weight: 700; font-size: 12px; }
+.pd-steps li.ok .pd-sn { background: var(--ok, #1D9152); border-color: transparent; color: #fff; }
+.pd-sm { display: grid; gap: 2px; } .pd-sm b { font-weight: 600; font-size: 14px; }
+.pd-3 { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; }
+.pd-box { display: grid; gap: 6px; align-content: start; padding: 12px 14px; border-radius: 12px; background: var(--surface-2); }
+.pd-box small { font-weight: 700; color: var(--pc); letter-spacing: .02em; }
+.pd-oc { background: color-mix(in srgb, var(--pc) 8%, var(--surface)); }
+.pd-erm { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 14px; align-items: start; }
+.pd-sc { display: grid; gap: 2px; justify-items: center; text-align: center; padding: 14px 10px; border-radius: 14px; background: var(--surface-2); }
+.pd-sc b { font-size: 40px; line-height: 1.1; } .pd-sc span { font-weight: 700; }
+.pd-kvs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.pd-kv { display: grid; gap: 4px; align-content: start; padding: 10px 12px; border-radius: 10px; border: 1px solid var(--line); }
+.pd-rt td { vertical-align: top; } .pd-pre { white-space: pre-line; min-width: 200px; }
+@media (max-width: 1100px) { .pd-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); } .pd-prog { grid-column: 1 / -1; } .pd-3, .pd-kvs { grid-template-columns: 1fr; } }
+@media (max-width: 760px) { .pd-grid, .pd-erm { grid-template-columns: 1fr; } .pd-steps li, .pd-mh { grid-template-columns: 30px 1fr; } .pd-steps .pd-gt, .pd-mh .pd-gt { grid-column: 2; } }
 </style>
 
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
@@ -2167,7 +2240,7 @@ function missing(p) {
 
 /* ---- boot ---- */
 /* โหมดแสดงผลสาธารณะ (เช่น Vercel): ไม่มีระบบ Claude → อ่านข้อมูลจาก public-data.json ดูได้อย่างเดียว */
-const PUBLIC_ROUTES = ['kpis', 'report', 'library'];
+const PUBLIC_ROUTES = ['kpis', 'report', 'proj', 'library'];
 async function publicBoot() {
   let P = null;
   try { const r = await fetch('public-data.json', { cache: 'no-store' }); if (r.ok) P = await r.json(); } catch (e) {}
@@ -2421,7 +2494,7 @@ function workLinks() {
 }
 function renderNav() {
   { const bk = document.getElementById('back-kpi'); if (bk) bk.hidden = S.route === 'kpis'; }
-  const cur = S.route === 'edit' || S.route === 'report' ? 'new' : S.route === 'pillar' ? 'p-' + S.param : S.route;
+  const cur = S.route === 'proj' ? 'kpis' : S.route === 'edit' || S.route === 'report' ? (S.publicMode ? 'kpis' : 'new') : S.route === 'pillar' ? 'p-' + S.param : S.route;
   const drafts = S.plans.filter((p) => p.ownerId === S.uid && p.status !== 'done').length;
   const due = typeof pendingReports === 'function' ? pendingReports() : 0;
   const item = (n) => `<li><button class="nav-item" data-act="${n.ai ? 'ai-open' : n.act || 'go'}" data-v="${n.id}" ${!n.ai && !n.act && cur === n.id ? 'aria-current="page"' : ''} title="${esc(n.label)}">${ic(n.icon)}<span class="nav-label">${n.label}</span>${n.id === 'new' && drafts ? `<span class="badge" title="แผนที่ยังเป็นร่าง">ร่าง ${drafts}</span>` : ''}${n.id === 'monthly' && due ? `<span class="badge" title="แผนที่ยังไม่ส่งรายงานเดือนนี้">รอส่ง ${due}</span>` : ''}</button></li>`;
@@ -2446,7 +2519,7 @@ function go(r) { if (location.hash === '#' + r) route(); else location.hash = r;
 function route() {
   const h0 = (location.hash || '').slice(1), h = !h0 || h0 === 'dashboard' ? 'kpis' : h0;
   if (S.route === 'edit' && S.plan) flushSave();
-  const m = h.match(/^(edit|report)-(.+)$/), pm = h.match(/^p-([A-Za-z]+)$/);
+  const m = h.match(/^(edit|report|proj)-(.+)$/), pm = h.match(/^p-([A-Za-z]+)$/);
   if (m) { S.route = m[1]; S.param = m[2]; }
   else if (pm) { S.route = 'pillar'; S.param = pm[1]; }
   else { S.route = ['new', 'kpi', 'setup', 'monthly', 'hub', 'users', 'kpis', 'risks', 'library'].includes(h) ? h : 'kpis'; S.param = null; }
@@ -2462,11 +2535,11 @@ function route() {
   renderNav(); renderView();
   $('#view').scrollTop = 0;
 }
-const TITLES = { dashboard: 'Dashboard', new: 'สร้างแผนใหม่', edit: 'กรอกข้อมูลแผน', report: 'รายงานแผน', kpi: 'KPI Setting', setup: 'ตั้งค่าทั่วไป', monthly: 'รายงานผลรายเดือน', hub: 'Knowledge Hub', users: 'จัดการผู้ใช้', kpis: 'KPI Scoreboard', risks: 'TOP5 Risk', pillar: 'ยุทธศาสตร์' };
+const TITLES = { dashboard: 'Dashboard', new: 'สร้างแผนใหม่', edit: 'กรอกข้อมูลแผน', report: 'รายงานแผน', kpi: 'KPI Setting', setup: 'ตั้งค่าทั่วไป', monthly: 'รายงานผลรายเดือน', hub: 'Knowledge Hub', users: 'จัดการผู้ใช้', kpis: 'KPI Scoreboard', risks: 'TOP5 Risk', pillar: 'ยุทธศาสตร์' , proj: 'รายละเอียดโครงการ' };
 function renderView() {
   if (!S.inApp) return;
   const v = $('#view');
-  const fn = { dashboard: viewDashboard, new: viewNew, edit: viewEdit, report: viewReport, kpi: viewKpi, setup: viewSetup, monthly: viewMonthly, hub: viewHub, users: viewUsers, kpis: viewKpis, risks: viewRisks, pillar: viewPillar, library: viewLibrary }[S.route];
+  const fn = { dashboard: viewDashboard, new: viewNew, edit: viewEdit, report: viewReport, kpi: viewKpi, setup: viewSetup, monthly: viewMonthly, hub: viewHub, users: viewUsers, kpis: viewKpis, risks: viewRisks, pillar: viewPillar, library: viewLibrary, proj: viewProject }[S.route];
   v.innerHTML = `<div class="wrap">${fn()}</div>`;
   if (S.route === 'edit') wireEditor();
   if (typeof initMapZoom === 'function') initMapZoom(); if (typeof initSankey === 'function') initSankey(); if (typeof initCarousels === 'function') initCarousels();
@@ -3406,7 +3479,7 @@ function viewKpis() {
     <div class="sbs sbs-none"><span>No data</span><b>${ks.none}</b></div></div>`;
   if (S.publicMode) return `<div class="ph"><div class="ph-t"><h1>KPI Scoreboard</h1><span class="sub">ผล FY${y}${y === KYEARS[0] ? ' (ค่าฐาน)' : ''} เทียบเป้า · ${ks.n} ตัวชี้วัด</span></div><div class="kf">${yrs}${grp}</div></div>
   ${summary}${kpiBoard(pfs, { noHead: true, noSum: true })}
-  <div class="zgrid" style="margin-top:16px">${zcard('โครงการในแต่ละเสา BALANCE', 'ติดตามรายละเอียดและความคืบหน้าของแต่ละโครงการ · กดชื่อโครงการเพื่อดูรายละเอียด', stratOverview(), { span: 12 })}</div>`;
+  <div class="zgrid" style="margin-top:16px">${zcard('ภาพรวมยุทธศาสตร์', '18 กลยุทธ์ในแต่ละเสา BALANCE · กดการ์ดกลยุทธ์หรือชื่อโครงการเพื่อดูรายละเอียดและความคืบหน้า', stratOverview(), { span: 12 })}</div>`;
   return `<div class="ph"><div class="ph-t"><h1>KPI Scoreboard</h1><span class="sub">ผล FY${y}${y === KYEARS[0] ? ' (ค่าฐาน)' : ''} เทียบเป้า · กดการ์ดเพื่อดูผลเชิงลึก</span></div><div class="kf">${yrs}${grp}<button type="button" class="btn btn-primary btn-sm" data-act="exec-pdf" ${S.pdfBusy ? 'disabled' : ''} title="A4 แนวตั้ง 6 หน้า: ภาพรวม · BA · C · LA · N · E">${ic('download', 'ic-sm')}${S.pdfBusy ? 'กำลังสร้าง…' : 'รายงานผู้บริหาร (PDF)'}</button></div></div>
   ${hotBar()}${summary}${kpiBoard(pfs, { noHead: true, noSum: true })}
   <div class="zgrid" style="margin-top:16px">${zcard('ผลเชิงลึก', 'กองหน้า BA &nbsp;|&nbsp; กองกลาง LA · N &nbsp;|&nbsp; กองหลัง C · E — เนื้อหาเดียวกับหน้าเสาแต่ละด้านทางซ้าย', kDeep(), { span: 12, fold: 'kdeep', id: 'kdeep' })}</div>
@@ -4076,7 +4149,7 @@ document.addEventListener('click', (e) => {
   else if (a === 'od-revert') { S.opsDraft = null; S.opsDirty = false; S.odPreview = null; draftRerender(); }
   else if (a === 'od-public') {
     const plans = (S.allPlans || []).filter((p) => p.name && p.status !== 'draft').map((p) => { const q = Object.assign({}, p); delete q.ownerId; delete q.ownerName; return q; });
-    const ids = new Set(plans.map((p) => p.id)); const reports = Object.fromEntries(Object.entries(S.reports || {}).filter(([k]) => ids.has(k)));
+    const ids = new Set(plans.map((p) => p.id)); const reports = Object.fromEntries(Object.entries(S.reports || {}).filter(([k, r]) => ids.has(r?.planId || k.split('__')[0])).map(([k, r]) => { const q = Object.assign({}, r); delete q.by; delete q.byName; delete q.files; return [k, q]; }));
     const data = JSON.stringify({ exportedAt: Date.now(), org: cfg(), ops: S.ops || null, hr: S.hr || null, plans, reports });
     S.dl.save({ filename: 'public-data.json', data }).catch((e) => { if (e?.code !== 'declined') toast('ดาวน์โหลดไม่สำเร็จ', 'err'); });
   }
@@ -5568,7 +5641,7 @@ function soGroups(y) {
 function soCard(g) {
   const n = g.rs.length;
   const bar = n ? SO_ST.map((x) => g.cnt[x.k] ? `<i style="flex:${g.cnt[x.k]};background:${x.c}" title="${x.t} ${g.cnt[x.k]}"></i>` : '').join('') : '<i style="flex:1;background:var(--line)"></i>';
-  return `<button type="button" class="so-card" data-act="go" data-v="p-${esc(g.s.pillar)}" style="--pc:${g.col}" title="ดูเสา ${esc(g.s.pillar)}">
+  return `<button type="button" class="so-card" data-so-open="${esc(g.s.code)}" aria-expanded="${soState().open === g.s.code}" style="--pc:${g.col}" title="ดูโครงการในกลยุทธ์ ${esc(g.s.code)}">
     <span class="so-h"><span class="so-dot">${esc(g.s.code)}</span><span class="so-tt"><b>${esc(g.s.name)}</b><small>${n ? `${n} โครงการ` : 'ยังไม่มีโครงการ'}</small></span></span>
     <span class="so-bar">${bar}</span>
     <span class="so-lg">${SO_ST.map((x) => `<span title="${x.t}"><i style="background:${x.c}"></i>${g.cnt[x.k]}</span>`).join('')}</span>
@@ -5590,7 +5663,7 @@ function soTable(gs) {
     return head + g.rs.map((r) => {
       const st = SO_ST.find((x) => x.k === r.k);
       return `<tr>
-        <td class="so-pn"><a href="#report-${esc(r.p.id)}">${esc(r.p.name)}</a><small>${esc(unitName(r.p.unitId))}</small></td>
+        <td class="so-pn"><a href="#proj-${esc(r.p.id)}">${esc(r.p.name)}</a><small>${esc(unitName(r.p.unitId))}</small></td>
         <td>${soSteps(r)}</td>
         <td class="so-tx" title="${esc(r.p.output12 || r.p.output6 || '')}">${esc(soClip(r.p.output12 || r.p.output6) || '—')}</td>
         <td class="so-tx" title="${esc(r.p.outcome12 || '')}">${esc(soClip(r.p.outcome12) || '—')}</td>
@@ -5603,7 +5676,7 @@ function soTable(gs) {
 }
 
 function stratOverview() {
-  const o = soState(), C = cfg(); if (S.publicMode) o.view = 'table'; const gs = soGroups(o.year);
+  const o = soState(), C = cfg(), gs = soGroups(o.year);
   const tot = gs.reduce((a, g) => { a.n += g.rs.length; a.b += g.budget; SO_ST.forEach((x) => { a[x.k] = (a[x.k] || 0) + g.cnt[x.k]; }); return a; }, { n: 0, b: 0 });
   const tools = `<div class="so-tools">
     <label class="so-y"><span>ปีงบประมาณ</span><select class="select" data-so="year">${SO_YEARS.map((y) => `<option value="${y}" ${y === o.year ? 'selected' : ''}>${y}</option>`).join('')}</select></label>
@@ -5613,7 +5686,7 @@ function stratOverview() {
   </div>
   <div class="so-legend">${SO_ST.map((x) => `<span><i style="background:${x.c}"></i>${x.t} <b>${tot[x.k] || 0}</b></span>`).join('')}</div>`;
   const pils = C.pillars.map((pl) => pl.code).filter((c) => gs.some((g) => g.s.pillar === c));
-  const body = o.view === 'table' ? soTable(gs) : `<div class="so-rows">${pils.map((c) => `<div class="so-grid">${gs.filter((g) => g.s.pillar === c).map(soCard).join('')}</div>`).join('')}</div>`;
+  const body = o.view === 'table' ? soTable(gs) : `<div class="so-rows">${pils.map((c) => { const gg = gs.filter((g) => g.s.pillar === c); return `<div class="so-grid">${gg.map(soCard).join('')}</div>${o.open && gg.some((g) => g.s.code === o.open) ? soOpenPanel(o.open, o.year) : ''}`; }).join('')}</div>`;
   return `<div class="so" id="so">${tools}${body}</div>`;
 }
 function soRerender() { const el = $('#so'); if (el) el.outerHTML = stratOverview(); }
@@ -6189,5 +6262,113 @@ function xrDG() {
     ${P.map((p) => `<tr><td>${esc(p[0])}</td><td class="n"><b>${p[2].toFixed(2)}</b></td><td class="n">${p[3].toFixed(2)}</td><td class="n">${p[6].toFixed(2)}</td><td class="n">${p[7]}</td><td>${p[8].filter((s) => s[1] < 5).map((s) => `${esc(s[0])} (${s[1]})`).join(', ') || '—'}</td></tr>`).join('')}</tbody></table>
     <p class="xr-note">ปี 2569–2574 รอประกาศผล · เป้า KPI 6 ≥ 90 ทุกปี</p></section>`;
   return { html, p: ['ยังห่างกรมอันดับ 1 อยู่ 2.69 คะแนน · ห่างมากสุดด้านโครงสร้างพื้นฐาน (−7.75) และเทคโนโลยีดิจิทัล (−7.15)', 'Open Data อยู่ระดับ 3 ต่ำสุดในด้านย่อย'], r: ['ยกด้านย่อย 6 เรื่องให้ถึงระดับ 5 (Open Data, Digital Policy, Customer Experience, Process Optimization, Training, Reliable Infrastructure)', 'Quick win ปี 2569: Open Data และแผนดิจิทัลกรมให้ครอบคลุมแผนรัฐบาลดิจิทัล ≥ 10/12 ข้อ'] };
+}
+/* ===================== รายละเอียดโครงการ (อ่านง่าย ข้อความเต็ม) ===================== */
+const pjTxt = (v) => { v = String(v || '').trim(); return v ? `<p class="pd-tx">${esc(v)}</p>` : '<p class="pd-tx pd-none">ยังไม่ได้กรอก</p>'; };
+function pjStatus(p) {
+  const R = rowFor(p, curFm());
+  const k = R.status === 'done' ? 'done' : R.late ? 'late' : (R.status === 'doing' || (R.act || 0) > 0) ? 'ontrack' : 'todo';
+  return Object.assign(R, { k, st: SO_ST.find((x) => x.k === k) });
+}
+function pjBar(R) {
+  const a = R.act == null ? 0 : R.act, pl = R.plan == null ? null : R.plan;
+  return `<div class="pd-bar" title="ความคืบหน้า ${R.act == null ? 'ยังไม่รายงาน' : a + '%'}${pl != null ? ' · แผน ' + pl + '%' : ''}"><i style="width:${a}%;background:${R.st.c}"></i>${pl != null ? `<em style="left:${pl}%"></em>` : ''}</div>`;
+}
+function soOpenPanel(code, year) {
+  const s = stratOf(code); if (!s) return '';
+  const g = soGroups(year).find((x) => x.s.code === code) || { rs: [], budget: 0 };
+  const col = PCOL[s.pillar] || '#1A5BD6';
+  const tiles = g.rs.map((r) => {
+    const R = Object.assign(r, { st: SO_ST.find((x) => x.k === r.k) });
+    return `<a class="pd-tile" href="#proj-${esc(r.p.id)}" style="--pc:${col}">
+      <b>${esc(r.p.name)}</b><span class="muted small">${esc(unitName(r.p.unitId))} · งบ ${bahtFull(r.budget)} บาท</span>
+      ${pjBar(R)}
+      <span class="pd-tl"><span class="so-chip" style="--sc:${R.st.c}">${R.st.t}</span><span class="small">${R.act == null ? 'ยังไม่รายงาน' : 'ทำแล้ว ' + R.act + '%'}${R.plan != null ? ` · แผน ${R.plan}%` : ''}</span><span class="pd-go">ดูรายละเอียด ${ic('chevron', 'ic-sm')}</span></span></a>`;
+  }).join('');
+  return `<div class="so-open" style="--pc:${col}">
+    <div class="so-oh"><span class="so-dot">${esc(s.code)}</span><div><b>${esc(s.name)}</b><p class="muted small">${esc(s.desc || '')}</p></div>
+      ${!S.publicMode ? `<button type="button" class="btn btn-sm" data-act="go" data-v="p-${esc(s.pillar)}">หน้าเสา ${esc(s.pillar)}</button>` : ''}
+      <button type="button" class="icon-btn" data-so-open="" aria-label="ปิด">${ic('x')}</button></div>
+    ${g.rs.length ? `<div class="pd-tiles">${tiles}</div>` : `<p class="zempty">ยังไม่มีโครงการที่กรอกข้อมูลครบในปี ${year}</p>`}</div>`;
+}
+document.addEventListener('click', (e) => {
+  const b = e.target.closest('[data-so-open]'); if (!b) return;
+  const o = soState(); o.open = o.open === b.dataset.soOpen ? '' : b.dataset.soOpen; soRerender();
+  if (o.open) setTimeout(() => { const el = document.querySelector('.so-open'); if (el) el.scrollIntoView({ behavior: 'smooth', block: 'nearest' }); }, 30);
+});
+
+function viewProject() {
+  const g = needCfg(); if (g) return g;
+  const raw = S.plans.find((x) => x.id === S.param);
+  if (!raw) return S.plansLoaded ? `<div class="empty">${ic('alert')}<b>ไม่พบโครงการนี้</b><button class="btn" data-act="go" data-v="kpis">กลับ KPI Scoreboard</button></div>` : `<div class="skel" style="height:300px"></div>`;
+  const p = Object.assign(newPlan(raw.type, raw.category), raw);
+  const C = cfg(), pil = pillarOf(p.pillar), st = stratOf(p.strategy), col = PCOL[p.pillar] || '#1A5BD6', isK = p.type === 'kpi';
+  const R = pjStatus(p), last = R.last;
+  const kpis = (p.kpis || []).map(kpiOf).filter(Boolean);
+  const chals = st ? (st.challenges || []).map(chalOf).filter(Boolean) : [];
+  const drisks = (p.risks || []).map(riskOf).filter(Boolean);
+  const links = st ? (st.links || []).map(levelItem).filter(Boolean) : [];
+
+  /* เส้นทางความเชื่อมโยง: แผนระดับชาติ → เสา → กลยุทธ์ → KPI → โครงการ */
+  const lv = C.planLevels.map((L, i) => {
+    const it = links.filter((x) => x.level.id === L.id).map((x) => x.item.name);
+    return `<li class="${it.length ? '' : 'off'}"><span class="pd-n">${i + 1}</span><div><small>${esc(L.name)}</small>${it.length ? it.map((t) => `<b>${esc(t)}</b>`).join('') : '<span class="muted small">ไม่ได้เชื่อมโยงโดยตรง</span>'}</div></li>`;
+  }).join('');
+  const n0 = C.planLevels.length;
+  const chain = `<ol class="pd-chain">${lv}
+    <li class="pd-me"><span class="pd-n">${n0 + 1}</span><div><small>แผนยุทธศาสตร์กรมสรรพสามิต · เสา BALANCE</small><b>${pil ? `<span class="pill-p" style="background:${col}">${esc(pil.code)}</span> ยุทธศาสตร์ที่ ${pil.num} ${esc(pil.name_en)}` : '—'}</b>${pil?.goal ? `<span class="muted small">เป้าหมาย: ${esc(pil.goal)}</span>` : ''}</div></li>
+    <li class="pd-me"><span class="pd-n">${n0 + 2}</span><div><small>กลยุทธ์</small><b>${st ? `${esc(st.code)} ${esc(st.name)}` : '—'}</b>${st?.desc ? `<span class="muted small">${esc(st.desc)}</span>` : ''}</div></li>
+    <li class="pd-me"><span class="pd-n">${n0 + 3}</span><div><small>ตัวชี้วัดระดับกรม (KPI)</small>${kpis.length ? kpis.map((k) => `<b>KPI ${esc(kno(k))} ${esc(k.name_en || k.name)} <span class="muted small">เป้า ${esc(k.target)}</span></b>`).join('') : '<span class="muted small">—</span>'}</div></li>
+    <li class="pd-me pd-self"><span class="pd-n">${ic('check', 'ic-sm')}</span><div><small>โครงการนี้</small><b>${esc(p.name)}</b></div></li></ol>`;
+
+  const done = last?.steps || [];
+  const steps = (p.steps || []).filter((s) => s && String(s.name || '').trim());
+  const stepRows = steps.map((s, i) => {
+    const has = s.from >= 0, ok = !!done[i];
+    return `<li class="${ok ? 'ok' : ''}"><span class="pd-sn">${ok ? ic('check', 'ic-sm') : i + 1}</span><div class="pd-sm"><b>${esc(String(s.name).trim())}</b><span class="muted small">${has ? `${MONTHS[s.from]}${s.to > s.from ? ' – ' + MONTHS[s.to] : ''}` : 'ยังไม่กำหนดเดือน'} · สะสม ${(i + 1) * 20}%${ok ? ' · เสร็จแล้ว' : ''}</span></div>
+      <div class="pd-gt" aria-hidden="true">${MONTHS.map((_, j) => `<i class="${has && j >= s.from && j <= s.to ? 'on' : ''}"></i>`).join('')}</div></li>`;
+  }).join('');
+
+  const L = p.erm1.l, I = p.erm1.i, sc = riskScore(L, I), lvl = riskLevel(sc);
+  const reps = Object.values(S.reports || {}).filter((r) => (r.planId || '') === p.id).sort((a, b) => (a.m || 0) - (b.m || 0));
+  const kv = (t, v) => `<div class="pd-kv"><small>${t}</small>${pjTxt(v)}</div>`;
+
+  return `<div class="pd" style="--pc:${col}">
+  <div class="pd-tools"><button type="button" class="btn btn-sm" data-act="go" data-v="kpis">${ic('collapse', 'ic-sm')}ภาพรวมยุทธศาสตร์</button>
+    <button type="button" class="btn btn-sm" data-act="go" data-v="report-${esc(p.id)}">${ic('file', 'ic-sm')}ดูแบบฟอร์ม A4</button></div>
+  <header class="pd-hero">
+    <span class="eyebrow">${pil ? `ยุทธศาสตร์ที่ ${pil.num} ${esc(pil.name_en)}` : ''}${st ? ` · กลยุทธ์ ${esc(st.code)} ${esc(st.name)}` : ''}</span>
+    <h1>${esc(p.name)}</h1>
+    <div class="pd-facts">
+      <div><small>หน่วยงาน</small><b>${esc(unitName(p.unitId))}</b></div>
+      <div><small>ระยะเวลา (พ.ศ.)</small><b>${periodText(p)}</b></div>
+      <div><small>งบประมาณ</small><b>${p.budget != null && p.budget !== '' ? money(p.budget) + ' บาท' : '—'}</b></div>
+      <div><small>ประเภท</small><b>${esc(CAT[p.type]?.[p.category] || '—')}</b></div>
+      <div class="pd-prog"><small>ความคืบหน้า ณ ${MONTHS[curFm()]}</small><span class="pd-pl"><span class="so-chip" style="--sc:${R.st.c}">${R.st.t}</span><b>${R.act == null ? 'ยังไม่รายงาน' : R.act + '%'}</b>${R.plan != null ? `<span class="muted small">แผน ${R.plan}%</span>` : ''}${R.disb != null ? `<span class="muted small">เบิกจ่าย ${(R.disb * 100).toFixed(0)}%</span>` : ''}</span>${pjBar(R)}</div>
+    </div>
+  </header>
+
+  <div class="pd-grid">
+    <section class="pd-c"><h2><span class="pd-i">1</span>วัตถุประสงค์</h2>${pjTxt(p.objective)}</section>
+    <section class="pd-c"><h2><span class="pd-i">2</span>ทำไมต้องทำ: ความท้าทายที่ตอบโจทย์</h2>${chals.length ? `<ul class="pd-ul">${chals.map((c) => `<li>${esc(c.name)}</li>`).join('')}</ul>` : '<p class="pd-tx pd-none">—</p>'}
+      ${drisks.length ? `<h3>ช่วยลดความเสี่ยงระดับกรม</h3><ul class="pd-ul">${drisks.map((r) => `<li><b>${esc(r.id)}</b> ${esc(r.name)}</li>`).join('')}</ul>` : ''}</section>
+    <section class="pd-c pd-w"><h2><span class="pd-i">3</span>ความเชื่อมโยงแผนระดับต่างๆ <span class="muted small">อ่านจากบนลงล่าง: แผนระดับชาติ → แผนกรม → โครงการนี้</span></h2>${chain}</section>
+    ${isK ? `<section class="pd-c pd-w"><h2><span class="pd-i">4</span>ขั้นตอนดำเนินงาน ปีงบประมาณ 2570 <span class="muted small">แต่ละขั้น = 20% ของความคืบหน้า</span></h2>
+      <div class="pd-mh" aria-hidden="true"><span></span><div class="pd-gt">${MONTHS.map((m) => `<span>${m.split(' ')[0]}</span>`).join('')}</div></div>
+      ${steps.length ? `<ol class="pd-steps">${stepRows}</ol>` : '<p class="pd-tx pd-none">ยังไม่ได้กรอก</p>'}</section>
+    <section class="pd-c pd-w"><h2><span class="pd-i">5</span>ผลผลิตและผลลัพธ์</h2><div class="pd-3">
+      <div class="pd-box"><small>OUTPUT 6 เดือน (มี.ค. 70)</small>${pjTxt(p.output6)}</div>
+      <div class="pd-box"><small>OUTPUT 12 เดือน (ก.ย. 70)</small>${pjTxt(p.output12)}</div>
+      <div class="pd-box pd-oc"><small>OUTCOME 12 เดือน</small>${pjTxt(p.outcome12)}</div></div></section>
+    <section class="pd-c pd-w"><h2><span class="pd-i">6</span>การบริหารความเสี่ยงโครงการ (ERM)</h2>
+      <div class="pd-erm"><div class="pd-sc ${lvl ? 'rs-' + lvl.c : ''}">${lvl ? `<small>คะแนนความเสี่ยง</small><b>${sc}</b><span>ระดับ${lvl.t}</span><small>โอกาส ${L} × ผลกระทบ ${I}</small>` : '<small>ยังไม่ประเมิน</small>'}</div>
+      <div class="pd-kvs">${kv('ERM1 ความเสี่ยงของโครงการ', p.erm1.risk)}${p.erm1.cause ? kv('สาเหตุ', p.erm1.cause) : ''}${kv('การจัดการในปัจจุบัน', p.erm1.current)}${kv('ERM2 แผนสำรอง (Plan B)', p.erm2.planB)}${kv('ตัวชี้วัดความเสี่ยง (KRI)', p.erm2.kri)}
+        <div class="pd-kv"><small>เดือนที่ติดตาม KRI</small><p class="pd-tx">${p.erm2.months?.length ? [...p.erm2.months].sort((a, b) => a - b).map((m) => MONTHS[m]).join(', ') : '—'}</p></div></div></div></section>`
+    : `<section class="pd-c pd-w"><h2><span class="pd-i">4</span>ขอบเขตโครงการ</h2><p class="pd-tx pd-none">โครงการประเภทไม่ผูกตัวชี้วัด ไม่ต้องระบุขั้นตอน ผลผลิต และ ERM ระดับโครงการ</p></section>`}
+    <section class="pd-c pd-w"><h2><span class="pd-i">${isK ? 7 : 5}</span>รายงานผลรายเดือน</h2>
+      ${reps.length ? `<div class="so-tw"><table class="tbl pd-rt"><thead><tr><th>เดือน</th><th>สถานะ</th><th>ความคืบหน้า</th><th>ปัญหา / อุปสรรค</th><th class="num">เบิกจ่าย (บาท)</th></tr></thead><tbody>${reps.map((r) => { const a = actualPct(p, r); const s2 = r.status === 'done' ? 'เสร็จแล้ว' : r.status === 'doing' ? 'กำลังดำเนินการ' : 'ยังไม่เริ่ม';
+        return `<tr><td><b>${MONTHS[r.m] || '—'}</b>${a != null ? `<small class="muted"> · ${a}%</small>` : ''}</td><td>${s2}</td><td class="pd-pre">${esc(r.progress || '—')}</td><td class="pd-pre">${esc(r.problems || '—')}</td><td class="num">${r.spent != null && r.spent !== '' ? bahtFull(r.spent) : '—'}</td></tr>`; }).join('')}</tbody></table></div>`
+      : '<p class="pd-tx pd-none">ยังไม่มีรายงานผลรายเดือน</p>'}</section>
+  </div></div>`;
 }
 </script>

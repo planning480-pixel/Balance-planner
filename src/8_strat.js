@@ -33,7 +33,7 @@ function soGroups(y) {
 function soCard(g) {
   const n = g.rs.length;
   const bar = n ? SO_ST.map((x) => g.cnt[x.k] ? `<i style="flex:${g.cnt[x.k]};background:${x.c}" title="${x.t} ${g.cnt[x.k]}"></i>` : '').join('') : '<i style="flex:1;background:var(--line)"></i>';
-  return `<button type="button" class="so-card" data-act="go" data-v="p-${esc(g.s.pillar)}" style="--pc:${g.col}" title="ดูเสา ${esc(g.s.pillar)}">
+  return `<button type="button" class="so-card" data-so-open="${esc(g.s.code)}" aria-expanded="${soState().open === g.s.code}" style="--pc:${g.col}" title="ดูโครงการในกลยุทธ์ ${esc(g.s.code)}">
     <span class="so-h"><span class="so-dot">${esc(g.s.code)}</span><span class="so-tt"><b>${esc(g.s.name)}</b><small>${n ? `${n} โครงการ` : 'ยังไม่มีโครงการ'}</small></span></span>
     <span class="so-bar">${bar}</span>
     <span class="so-lg">${SO_ST.map((x) => `<span title="${x.t}"><i style="background:${x.c}"></i>${g.cnt[x.k]}</span>`).join('')}</span>
@@ -55,7 +55,7 @@ function soTable(gs) {
     return head + g.rs.map((r) => {
       const st = SO_ST.find((x) => x.k === r.k);
       return `<tr>
-        <td class="so-pn"><a href="#report-${esc(r.p.id)}">${esc(r.p.name)}</a><small>${esc(unitName(r.p.unitId))}</small></td>
+        <td class="so-pn"><a href="#proj-${esc(r.p.id)}">${esc(r.p.name)}</a><small>${esc(unitName(r.p.unitId))}</small></td>
         <td>${soSteps(r)}</td>
         <td class="so-tx" title="${esc(r.p.output12 || r.p.output6 || '')}">${esc(soClip(r.p.output12 || r.p.output6) || '—')}</td>
         <td class="so-tx" title="${esc(r.p.outcome12 || '')}">${esc(soClip(r.p.outcome12) || '—')}</td>
@@ -68,7 +68,7 @@ function soTable(gs) {
 }
 
 function stratOverview() {
-  const o = soState(), C = cfg(); if (S.publicMode) o.view = 'table'; const gs = soGroups(o.year);
+  const o = soState(), C = cfg(), gs = soGroups(o.year);
   const tot = gs.reduce((a, g) => { a.n += g.rs.length; a.b += g.budget; SO_ST.forEach((x) => { a[x.k] = (a[x.k] || 0) + g.cnt[x.k]; }); return a; }, { n: 0, b: 0 });
   const tools = `<div class="so-tools">
     <label class="so-y"><span>ปีงบประมาณ</span><select class="select" data-so="year">${SO_YEARS.map((y) => `<option value="${y}" ${y === o.year ? 'selected' : ''}>${y}</option>`).join('')}</select></label>
@@ -78,7 +78,7 @@ function stratOverview() {
   </div>
   <div class="so-legend">${SO_ST.map((x) => `<span><i style="background:${x.c}"></i>${x.t} <b>${tot[x.k] || 0}</b></span>`).join('')}</div>`;
   const pils = C.pillars.map((pl) => pl.code).filter((c) => gs.some((g) => g.s.pillar === c));
-  const body = o.view === 'table' ? soTable(gs) : `<div class="so-rows">${pils.map((c) => `<div class="so-grid">${gs.filter((g) => g.s.pillar === c).map(soCard).join('')}</div>`).join('')}</div>`;
+  const body = o.view === 'table' ? soTable(gs) : `<div class="so-rows">${pils.map((c) => { const gg = gs.filter((g) => g.s.pillar === c); return `<div class="so-grid">${gg.map(soCard).join('')}</div>${o.open && gg.some((g) => g.s.code === o.open) ? soOpenPanel(o.open, o.year) : ''}`; }).join('')}</div>`;
   return `<div class="so" id="so">${tools}${body}</div>`;
 }
 function soRerender() { const el = $('#so'); if (el) el.outerHTML = stratOverview(); }

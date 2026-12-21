@@ -284,7 +284,7 @@ document.addEventListener('click', (e) => {
   else if (a === 'od-revert') { S.opsDraft = null; S.opsDirty = false; S.odPreview = null; draftRerender(); }
   else if (a === 'od-public') {
     const plans = (S.allPlans || []).filter((p) => p.name && p.status !== 'draft').map((p) => { const q = Object.assign({}, p); delete q.ownerId; delete q.ownerName; return q; });
-    const ids = new Set(plans.map((p) => p.id)); const reports = Object.fromEntries(Object.entries(S.reports || {}).filter(([k]) => ids.has(k)));
+    const ids = new Set(plans.map((p) => p.id)); const reports = Object.fromEntries(Object.entries(S.reports || {}).filter(([k, r]) => ids.has(r?.planId || k.split('__')[0])).map(([k, r]) => { const q = Object.assign({}, r); delete q.by; delete q.byName; delete q.files; return [k, q]; }));
     const data = JSON.stringify({ exportedAt: Date.now(), org: cfg(), ops: S.ops || null, hr: S.hr || null, plans, reports });
     S.dl.save({ filename: 'public-data.json', data }).catch((e) => { if (e?.code !== 'declined') toast('ดาวน์โหลดไม่สำเร็จ', 'err'); });
   }
