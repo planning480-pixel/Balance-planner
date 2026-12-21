@@ -127,13 +127,13 @@ function missing(p) {
 
 /* ---- boot ---- */
 /* โหมดแสดงผลสาธารณะ (เช่น Vercel): ไม่มีระบบ Claude → อ่านข้อมูลจาก public-data.json ดูได้อย่างเดียว */
-const PUBLIC_ROUTES = ['kpis', 'risks', 'pillar', 'report', 'library'];
+const PUBLIC_ROUTES = ['kpis', 'report', 'library'];
 async function publicBoot() {
   let P = null;
   try { const r = await fetch('public-data.json', { cache: 'no-store' }); if (r.ok) P = await r.json(); } catch (e) {}
   if (!P || !P.org) return false;
   Object.assign(S, { publicMode: true, uid: 'public', isSuper: false, canAdmin: false, readOnly: true, cfg: planPatch(P.org), ops: P.ops || null, hr: P.hr || null,
-    cfgLoaded: true, profileLoaded: true, privLoaded: true, plansLoaded: true, reportsLoaded: true, allPlans: Array.isArray(P.plans) ? P.plans : [], plans: [], reports: {}, profiles: {},
+    cfgLoaded: true, profileLoaded: true, privLoaded: true, plansLoaded: true, reportsLoaded: true, allPlans: Array.isArray(P.plans) ? P.plans : [], plans: [], reports: P.reports && typeof P.reports === 'object' ? P.reports : {}, profiles: {},
     profile: { name: 'ผู้เยี่ยมชม', unitId: '' }, account: { name: 'ผู้เยี่ยมชม' }, publicAsOf: P.exportedAt || 0 });
   scopePlans();
   loadReal(); loadEng();
@@ -387,6 +387,12 @@ function renderNav() {
   const item = (n) => `<li><button class="nav-item" data-act="${n.ai ? 'ai-open' : n.act || 'go'}" data-v="${n.id}" ${!n.ai && !n.act && cur === n.id ? 'aria-current="page"' : ''} title="${esc(n.label)}">${ic(n.icon)}<span class="nav-label">${n.label}</span>${n.id === 'new' && drafts ? `<span class="badge" title="แผนที่ยังเป็นร่าง">ร่าง ${drafts}</span>` : ''}${n.id === 'monthly' && due ? `<span class="badge" title="แผนที่ยังไม่ส่งรายงานเดือนนี้">รอส่ง ${due}</span>` : ''}</button></li>`;
   const link = (l) => l.url ? `<li><a class="nav-item" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer" title="${esc(l.label)} (เปิดแท็บใหม่)">${ic('book')}<span class="nav-label">${esc(l.label)}</span></a></li>`
     : `<li><button class="nav-item" data-act="link-empty" title="${esc(l.label)}">${ic('book')}<span class="nav-label">${esc(l.label)}</span></button></li>`;
+  if (S.publicMode) {
+    $('#nav-list').innerHTML = item(NAV[0])
+      + `<li><button class="nav-item" data-act="go" data-v="library" ${cur === 'library' ? 'aria-current="page"' : ''} title="แผนระดับต่างๆ · คลังแผนและเอกสาร">${ic('book')}<span class="nav-label">แผนระดับต่างๆ</span></button></li>`
+      + item({ id: 'contacts', label: 'ติดต่อผู้ดูแลระบบ', icon: 'phone', act: 'contacts' });
+    return;
+  }
   $('#nav-list').innerHTML = NAV.filter((n) => (!n.superOnly || S.isSuper) && !(S.publicMode && ['new', 'monthly', 'ai'].includes(n.id))).map((n) => {
     if (!n.sec) return item(n) + (n.id === 'kpis' ? `<li><a class="nav-item" href="${esc(S.publicMode ? 'insight/' : (cfg().insightUrl || INSIGHT_URL))}" target="_blank" rel="noopener noreferrer" title="Excise Insight Update · สรุปข่าวและนโยบายรายสัปดาห์ (เปิดแท็บใหม่)">${ic('spark')}<span class="nav-label">Excise Insight Update</span></a></li>` : '');
     let h = `<li class="nav-sec"><span>${n.sec}</span></li>`;

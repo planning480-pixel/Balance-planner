@@ -68,7 +68,7 @@ function soTable(gs) {
 }
 
 function stratOverview() {
-  const o = soState(), C = cfg(), gs = soGroups(o.year);
+  const o = soState(), C = cfg(); if (S.publicMode) o.view = 'table'; const gs = soGroups(o.year);
   const tot = gs.reduce((a, g) => { a.n += g.rs.length; a.b += g.budget; SO_ST.forEach((x) => { a[x.k] = (a[x.k] || 0) + g.cnt[x.k]; }); return a; }, { n: 0, b: 0 });
   const tools = `<div class="so-tools">
     <label class="so-y"><span>ปีงบประมาณ</span><select class="select" data-so="year">${SO_YEARS.map((y) => `<option value="${y}" ${y === o.year ? 'selected' : ''}>${y}</option>`).join('')}</select></label>

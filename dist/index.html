@@ -1618,6 +1618,7 @@ button.bk:hover { border-color: var(--line-strong); }
 .pcs .pc:not(.on):hover { border-color: color-mix(in srgb, var(--accent) 45%, var(--line)); }
 .wrap { gap: 12px; }
 body.public .nav-foot { display: none; }
+body.public .kt-go, body.public .so-view { display: none !important; }
 body.public [data-act="ai-open"], body.public [data-act="go"][data-v="new"], body.public #scope { visibility: hidden; }
 body.public .journey, body.public .miss, body.public .cut-note { display: none !important; }
 
@@ -2166,13 +2167,13 @@ function missing(p) {
 
 /* ---- boot ---- */
 /* โหมดแสดงผลสาธารณะ (เช่น Vercel): ไม่มีระบบ Claude → อ่านข้อมูลจาก public-data.json ดูได้อย่างเดียว */
-const PUBLIC_ROUTES = ['kpis', 'risks', 'pillar', 'report', 'library'];
+const PUBLIC_ROUTES = ['kpis', 'report', 'library'];
 async function publicBoot() {
   let P = null;
   try { const r = await fetch('public-data.json', { cache: 'no-store' }); if (r.ok) P = await r.json(); } catch (e) {}
   if (!P || !P.org) return false;
   Object.assign(S, { publicMode: true, uid: 'public', isSuper: false, canAdmin: false, readOnly: true, cfg: planPatch(P.org), ops: P.ops || null, hr: P.hr || null,
-    cfgLoaded: true, profileLoaded: true, privLoaded: true, plansLoaded: true, reportsLoaded: true, allPlans: Array.isArray(P.plans) ? P.plans : [], plans: [], reports: {}, profiles: {},
+    cfgLoaded: true, profileLoaded: true, privLoaded: true, plansLoaded: true, reportsLoaded: true, allPlans: Array.isArray(P.plans) ? P.plans : [], plans: [], reports: P.reports && typeof P.reports === 'object' ? P.reports : {}, profiles: {},
     profile: { name: 'ผู้เยี่ยมชม', unitId: '' }, account: { name: 'ผู้เยี่ยมชม' }, publicAsOf: P.exportedAt || 0 });
   scopePlans();
   loadReal(); loadEng();
@@ -2426,6 +2427,12 @@ function renderNav() {
   const item = (n) => `<li><button class="nav-item" data-act="${n.ai ? 'ai-open' : n.act || 'go'}" data-v="${n.id}" ${!n.ai && !n.act && cur === n.id ? 'aria-current="page"' : ''} title="${esc(n.label)}">${ic(n.icon)}<span class="nav-label">${n.label}</span>${n.id === 'new' && drafts ? `<span class="badge" title="แผนที่ยังเป็นร่าง">ร่าง ${drafts}</span>` : ''}${n.id === 'monthly' && due ? `<span class="badge" title="แผนที่ยังไม่ส่งรายงานเดือนนี้">รอส่ง ${due}</span>` : ''}</button></li>`;
   const link = (l) => l.url ? `<li><a class="nav-item" href="${esc(l.url)}" target="_blank" rel="noopener noreferrer" title="${esc(l.label)} (เปิดแท็บใหม่)">${ic('book')}<span class="nav-label">${esc(l.label)}</span></a></li>`
     : `<li><button class="nav-item" data-act="link-empty" title="${esc(l.label)}">${ic('book')}<span class="nav-label">${esc(l.label)}</span></button></li>`;
+  if (S.publicMode) {
+    $('#nav-list').innerHTML = item(NAV[0])
+      + `<li><button class="nav-item" data-act="go" data-v="library" ${cur === 'library' ? 'aria-current="page"' : ''} title="แผนระดับต่างๆ · คลังแผนและเอกสาร">${ic('book')}<span class="nav-label">แผนระดับต่างๆ</span></button></li>`
+      + item({ id: 'contacts', label: 'ติดต่อผู้ดูแลระบบ', icon: 'phone', act: 'contacts' });
+    return;
+  }
   $('#nav-list').innerHTML = NAV.filter((n) => (!n.superOnly || S.isSuper) && !(S.publicMode && ['new', 'monthly', 'ai'].includes(n.id))).map((n) => {
     if (!n.sec) return item(n) + (n.id === 'kpis' ? `<li><a class="nav-item" href="${esc(S.publicMode ? 'insight/' : (cfg().insightUrl || INSIGHT_URL))}" target="_blank" rel="noopener noreferrer" title="Excise Insight Update · สรุปข่าวและนโยบายรายสัปดาห์ (เปิดแท็บใหม่)">${ic('spark')}<span class="nav-label">Excise Insight Update</span></a></li>` : '');
     let h = `<li class="nav-sec"><span>${n.sec}</span></li>`;
@@ -3397,6 +3404,9 @@ function viewKpis() {
     <div class="sbs sbs-warn"><span>Near target</span><b>${ks.warn}</b></div>
     <div class="sbs sbs-bad"><span>Below target</span><b>${ks.bad}</b></div>
     <div class="sbs sbs-none"><span>No data</span><b>${ks.none}</b></div></div>`;
+  if (S.publicMode) return `<div class="ph"><div class="ph-t"><h1>KPI Scoreboard</h1><span class="sub">ผล FY${y}${y === KYEARS[0] ? ' (ค่าฐาน)' : ''} เทียบเป้า · ${ks.n} ตัวชี้วัด</span></div><div class="kf">${yrs}${grp}</div></div>
+  ${summary}${kpiBoard(pfs, { noHead: true, noSum: true })}
+  <div class="zgrid" style="margin-top:16px">${zcard('โครงการในแต่ละเสา BALANCE', 'ติดตามรายละเอียดและความคืบหน้าของแต่ละโครงการ · กดชื่อโครงการเพื่อดูรายละเอียด', stratOverview(), { span: 12 })}</div>`;
   return `<div class="ph"><div class="ph-t"><h1>KPI Scoreboard</h1><span class="sub">ผล FY${y}${y === KYEARS[0] ? ' (ค่าฐาน)' : ''} เทียบเป้า · กดการ์ดเพื่อดูผลเชิงลึก</span></div><div class="kf">${yrs}${grp}<button type="button" class="btn btn-primary btn-sm" data-act="exec-pdf" ${S.pdfBusy ? 'disabled' : ''} title="A4 แนวตั้ง 6 หน้า: ภาพรวม · BA · C · LA · N · E">${ic('download', 'ic-sm')}${S.pdfBusy ? 'กำลังสร้าง…' : 'รายงานผู้บริหาร (PDF)'}</button></div></div>
   ${hotBar()}${summary}${kpiBoard(pfs, { noHead: true, noSum: true })}
   <div class="zgrid" style="margin-top:16px">${zcard('ผลเชิงลึก', 'กองหน้า BA &nbsp;|&nbsp; กองกลาง LA · N &nbsp;|&nbsp; กองหลัง C · E — เนื้อหาเดียวกับหน้าเสาแต่ละด้านทางซ้าย', kDeep(), { span: 12, fold: 'kdeep', id: 'kdeep' })}</div>
@@ -4066,7 +4076,8 @@ document.addEventListener('click', (e) => {
   else if (a === 'od-revert') { S.opsDraft = null; S.opsDirty = false; S.odPreview = null; draftRerender(); }
   else if (a === 'od-public') {
     const plans = (S.allPlans || []).filter((p) => p.name && p.status !== 'draft').map((p) => { const q = Object.assign({}, p); delete q.ownerId; delete q.ownerName; return q; });
-    const data = JSON.stringify({ exportedAt: Date.now(), org: cfg(), ops: S.ops || null, hr: S.hr || null, plans });
+    const ids = new Set(plans.map((p) => p.id)); const reports = Object.fromEntries(Object.entries(S.reports || {}).filter(([k]) => ids.has(k)));
+    const data = JSON.stringify({ exportedAt: Date.now(), org: cfg(), ops: S.ops || null, hr: S.hr || null, plans, reports });
     S.dl.save({ filename: 'public-data.json', data }).catch((e) => { if (e?.code !== 'declined') toast('ดาวน์โหลดไม่สำเร็จ', 'err'); });
   }
   else if (a === 'od-save') {
@@ -5592,7 +5603,7 @@ function soTable(gs) {
 }
 
 function stratOverview() {
-  const o = soState(), C = cfg(), gs = soGroups(o.year);
+  const o = soState(), C = cfg(); if (S.publicMode) o.view = 'table'; const gs = soGroups(o.year);
   const tot = gs.reduce((a, g) => { a.n += g.rs.length; a.b += g.budget; SO_ST.forEach((x) => { a[x.k] = (a[x.k] || 0) + g.cnt[x.k]; }); return a; }, { n: 0, b: 0 });
   const tools = `<div class="so-tools">
     <label class="so-y"><span>ปีงบประมาณ</span><select class="select" data-so="year">${SO_YEARS.map((y) => `<option value="${y}" ${y === o.year ? 'selected' : ''}>${y}</option>`).join('')}</select></label>
