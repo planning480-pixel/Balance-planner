@@ -1,35 +1,35 @@
 {
-  "week": "51/2569",
-  "range": "14 – 20 ธ.ค. 2569",
+  "week": "52/2569",
+  "range": "21 – 27 ธ.ค. 2569",
   "url": "https://claude.ai/artifact/A6aFeSRLYqU44TJZ1k3X69",
   "items": [
     {
       "cat": "รถยนต์",
       "icon": "car",
-      "title": "ครม. ไฟเขียวรถเก่าแลกใหม่–มอไซค์ช่วยไทยพลัส 12,800 ล้าน เริ่ม 4 ม.ค. 70",
-      "date": "15 ธ.ค. 69",
-      "url": "https://www.thairath.co.th/news/politic/2978462"
+      "title": "รถเก่าแลกใหม่ช่วยไทยพลัส ระบบคืบ 90% ค่ายรถ 6 ราย เริ่ม 4 ม.ค. 70",
+      "date": "21 ธ.ค. 69",
+      "url": "https://www.bangkokbiznews.com/news/news-update/1265651"
     },
     {
       "cat": "รถจักรยานยนต์",
       "icon": "car",
-      "title": "เช็กเงื่อนไขมอเตอร์ไซค์ช่วยไทยพลัส ลด 17,000 บาท ระยะแรก 2 แสนคัน",
-      "date": "17 ธ.ค. 69",
-      "url": "https://www.posttoday.com/smart-city/753419"
-    },
-    {
-      "cat": "เครื่องดื่ม",
-      "icon": "cup",
-      "title": "ครม. เคาะภาษีอาหารเสริมชนิดน้ำ 3–14% พ่วงภาษีความหวาน 0–5 บาท/ลิตร",
-      "date": "15 ธ.ค. 69",
-      "url": "https://www.bangkokbiznews.com/economics/1264888"
+      "title": "มอไซค์ไฟฟ้าช่วยไทยพลัส ลด 17,000 บาท 9 ค่ายพร้อมร่วม",
+      "date": "21 ธ.ค. 69",
+      "url": "https://www.posttoday.com/smart-life/753625"
     },
     {
       "cat": "ยาสูบ",
       "icon": "smoke",
-      "title": "บุหรี่เถื่อน ต.ค.–พ.ย. 69 จับ 5,034 คดี ยึด 1,171,211 ซอง",
-      "date": "18 ธ.ค. 69",
-      "url": "https://naewna.com/n/breaking/271490"
+      "title": "ชงภาษีบุหรี่อัตราเดียว ปิด \"หน้าผาภาษี\" รัฐเสียราว 1–2 หมื่นล้าน/ปี",
+      "date": "21 ธ.ค. 69",
+      "url": "https://www.dailynews.co.th/news/6454286/"
+    },
+    {
+      "cat": "ยุทธศาสตร์",
+      "icon": "shield",
+      "title": "อธิบดีประกาศเป้ารายได้ปีงบ 70 ที่ 611,220 ล้าน (Strategy Demo Day)",
+      "date": "22 ธ.ค. 69",
+      "url": "https://www.naewna.com/n/todays-columns/business-columns/284880/"
     }
   ]
 }
